@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>og</title>
+<style>
+  /* 接近白的画布、墨色字、荧光笔一样的淡黄带。右边是这个站的一张画（tools/og-art.svg），左下是标志（public/favicon.svg）和站名。
+     字都从参数来（src/data/og.js），这里不写任何一个站的字 */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { position: relative; background: #fafaf8; color: #111; font-family: "Avenir Next", sans-serif; }
+  :lang(zh) body { font-family: "PingFang SC", sans-serif; } :lang(zh-hant) body { font-family: "PingFang TC", sans-serif; }
+  :lang(ja) body { font-family: "Hiragino Sans", sans-serif; } :lang(ko) body { font-family: "Apple SD Gothic Neo", sans-serif; } :lang(ru) body { font-family: "Helvetica Neue", sans-serif; }
+  .art { position: absolute; right: 0; top: 0; width: 460px; height: 640px; }
+  .copy { position: absolute; left: 80px; top: 64px; bottom: 124px; width: 680px; display: flex; flex-direction: column; justify-content: center; }
+  .group { margin-bottom: 24px; font-size: 28px; font-weight: 600; color: #6d6b67; }
+  h1 { font-weight: 700; line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; overflow-wrap: anywhere; }
+  h1 em { font-style: normal; background: linear-gradient(transparent 60%, #fce6c4 60%, #fce6c4 94%, transparent 94%); padding: 0 .04em; }
+  :lang(zh) h1, :lang(ja) h1, :lang(ko) h1 { word-break: keep-all; font-weight: 600; }
+  .sub { margin-top: 28px; line-height: 1.42; color: #3d3c39; text-wrap: pretty; }
+  .brand { position: absolute; left: 80px; bottom: 52px; display: flex; align-items: center; gap: 14px; font-size: 25px; font-weight: 600; }
+  .brand img { width: 30px; height: 30px; }
+</style>
+</head>
+<body>
+<div class="copy"><p class="group" id="group"></p><h1 id="h1"></h1><p class="sub" id="sub"></p></div>
+<img class="art" src="og-art.svg" alt="">
+<div class="brand"><img src="../public/favicon.svg" alt=""><span id="brand"></span></div>
+<script>
+  const q = new URLSearchParams(location.search), $ = (id) => document.getElementById(id);
+  document.documentElement.lang = q.get("lang");
+  $("brand").textContent = q.get("brand");
+  const h1 = $("h1"), sub = $("sub"), box = document.querySelector(".copy");
+  if (q.get("kind") === "site") {
+    $("group").remove();
+    const em = document.createElement("em"); em.textContent = q.get("l2");
+    h1.append(q.get("l1"), document.createElement("br"), em);
+    sub.textContent = q.get("sub");
+  } else {
+    $("group").textContent = q.get("group");
+    // 只在词和词之间换行：中日韩按词切开放换行点
+    let prev = null;
+    for (const s of new Intl.Segmenter(q.get("lang"), { granularity: "word" }).segment(q.get("title"))) { if (prev?.isWordLike && s.isWordLike) h1.append(document.createElement("wbr")); h1.append(s.segment); prev = s; }
+    sub.textContent = q.get("one");
+  }
+  // 从大往小试，直到标题和一句话都放得下
+  const fits = () => box.scrollHeight <= box.clientHeight && h1.scrollWidth <= box.clientWidth;
+  for (let size = 92; size >= 40; size -= 2) { h1.style.fontSize = size + "px"; sub.style.fontSize = Math.max(25, Math.min(36, size * .5)) + "px"; if (fits()) break; }
+  window.fits = fits;
+</script>
+</body>
+</html>

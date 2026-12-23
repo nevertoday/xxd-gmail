@@ -1,0 +1,14 @@
+// 纯静态，Cloudflare Workers 静态资源。发布：npm run release（步骤见 docs/MAINTAINING.md「发布」）。name 和域名要和 src/data/site.js 一致
+// not_found_handling：找不到页面时用最近的 404.html，/en/ 下用英文那张（scripts/sitemap.mjs 摆好位置）
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "xxd-gmail-site",
+  "compatibility_date": "2026-09-04",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+  },
+  "routes": [{ "pattern": "gmail.xiaoxiaodong.ai", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+}

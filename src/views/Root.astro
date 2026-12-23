@@ -1,0 +1,18 @@
+---
+// 根路径的语言（中文）还没翻好时的首页：直接跳到英文版。线上由 dist/_redirects 跳（scripts/sitemap.mjs 写），这一页是兜底和本地预览用的
+import { link, SOURCE } from "../data/nav.js";
+import { ui } from "../data/text.js";
+const to = link("/", SOURCE), T = ui(SOURCE).root;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{T.title}</title>
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0;url=${to}`} />
+    <link rel="canonical" href={new URL(to, Astro.site)} />
+  </head>
+  <body><p>{T.p}<a href={to}>{T.a}</a></p></body>
+</html>

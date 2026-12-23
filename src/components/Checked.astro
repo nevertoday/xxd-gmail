@@ -1,0 +1,10 @@
+---
+// 「哪天对照官方页面核对过」的小标签。值来自页面 frontmatter 的 checked（"2026-12-22"，要加引号），每篇都要写。
+import { langOf } from "../data/nav.js";
+import { ui } from "../data/text.js";
+import { fmt } from "../l10n/load.js";
+interface Props { date?: string }
+const { date } = Astro.props;
+const T = ui(langOf(Astro.url.pathname)).site;
+---
+{date && <span class="xxd-badge checked" tabindex="0" data-tooltip={T.checkedTip}>{fmt(T.checked, { date })}</span>}

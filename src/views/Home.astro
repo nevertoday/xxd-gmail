@@ -1,0 +1,87 @@
+---
+// 首页：一句话说清好处和一张图 → 你是不是也这样 → 新手三课 → 用熟以后 → 适不适合你 → 官方资料 → 提问。
+// 文字在 src/data/copy.js 的 home，图在 figs.js。带 todo 的（还没写好）不出现。
+// 每一课末尾的检查点 id 固定是 lesson-<n>（见 docs/MAINTAINING.md）：读者都勾上以后，这里的课名后面出现「做完了」。
+import Site from "../layouts/Site.astro";
+import Contact from "../components/Contact.astro";
+import Fig from "../components/Fig.astro";
+import { LESSONS, lessonHref, STEPS, stepHref, HOWTO_FLAT, howtoHref, wikiHref, link, langOf, ROOT, SITE, t } from "../data/nav.js";
+import { ui, wikiFor } from "../data/text.js";
+
+/** 首页那张图（figs.js 里的 id） */
+const HERO = "one-account";
+const lang = langOf(Astro.url.pathname);
+const S = ui(lang), C = S.home;
+const later = [
+  ["BookOpen", C.laterGuide, STEPS.filter((s) => !s.todo).map((s) => [t(s, "title", lang), stepHref(s, lang)])],
+  ["Wrench", C.laterHowto, HOWTO_FLAT.filter((h) => !h.todo).map((h) => [t(h, "title", lang), howtoHref(h.slug, lang)])],
+  ["Search", C.laterWiki, wikiFor(lang).filter((w) => !w.todo).map((w) => [w.title, wikiHref(w.slug, lang)])],
+] as [string, string, [string, string][]][];
+const headings = [["h-pain", C.painH], ["h-lessons", C.lessonsH], ["h-later", C.laterH], ["h-fit", C.fitH], ["h-official", C.officialH]].map(([slug, text]) => ({ slug, text, depth: 2 }));
+---
+<Site title={S.brand.name} headings={headings}>
+  <div class="home">
+    <h1>{C.h1}</h1>
+    <p class="home__lead">{C.lead[0]}<mark>{C.lead[1]}</mark>{C.lead[2]}</p>
+    <div class="home__cta">
+      <a class="xxd-btn" data-variant="primary" id="home-cta" href={lessonHref(LESSONS[0], lang)} data-href={lessonHref(LESSONS[0], lang)} data-label={C.cta} data-resume={S.progress.resume} data-next={S.progress.next}><span>{C.cta}</span><i data-xxd-icon="ArrowRight" data-size="16"></i></a>
+      <a class="xxd-btn" data-variant="ghost" href={link("/howto/", lang)}>{C.ctaMore}</a>
+    </div>
+    <Fig id={HERO} />
+    <p class="home__note">{C.note}</p>
+
+    <section aria-labelledby="h-pain">
+      <h2 id="h-pain">{C.painH}</h2>
+      <ul class="pain">{C.PAIN.map((p) => <li>{p}</li>)}</ul>
+      <p class="pain__end">{C.painEnd}</p>
+    </section>
+
+    <section aria-labelledby="h-lessons">
+      <h2 id="h-lessons">{C.lessonsH}</h2>
+      <p>{C.lessonsP}</p>
+      <ol class="xxd-steps roadmap" data-vertical aria-label={C.lessonsLabel}>
+        {LESSONS.filter((s) => !s.todo).map((s) => (
+          <li class="xxd-steps__item" data-lesson-check={`${lang === ROOT ? "" : lang + "-"}lesson-${s.n}`}>
+            <span class="xxd-steps__mark" aria-hidden="true">{s.n}</span>
+            <span class="xxd-steps__text">
+              <a class="xxd-steps__title xxd-steps__link" href={lessonHref(s, lang)}>{t(s, "title", lang)}</a><span class="xxd-badge roadmap__done">{C.lessonDone}</span><span class="xxd-steps__desc">{t(s, "minutes", lang)} · {t(s, "sum", lang)}</span>
+            </span>
+          </li>
+        ))}
+      </ol>
+      <p class="roadmap__all" hidden><i data-xxd-icon="CircleCheck" data-size="18"></i>{C.lessonsAllDone}</p>
+      <button class="progress-reset" id="progress-reset" type="button" hidden data-label={S.progress.reset} data-sure={S.progress.resetSure} data-cleared={S.progress.resetDone}>{S.progress.reset}</button>
+    </section>
+
+    <section aria-labelledby="h-later">
+      <h2 id="h-later">{C.laterH}</h2>
+      <p>{C.laterP}</p>
+      <div class="flow">
+        {later.map(([icon, name, items]) => (
+          <div class="flow__box later">
+            <p class="flow__title"><i data-xxd-icon={icon} data-size="16"></i>{name}</p>
+            <ul class="later__names">{items.map(([title, to]) => <li><a href={to}>{title}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="h-fit">
+      <h2 id="h-fit">{C.fitH}</h2>
+      <div class="fit">
+        <div class="route"><h3><i data-xxd-icon="CircleCheck" data-size="18"></i>{C.yesH}</h3><ul>{C.YES.map((y) => <li>{y}</li>)}</ul></div>
+        <div class="route"><h3><i data-xxd-icon="CircleX" data-size="18"></i>{C.noH}</h3><ul>{C.NO.map((y) => <li>{y}</li>)}</ul></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-official">
+      <h2 id="h-official">{C.officialH}</h2>
+      <p>{C.officialP}</p>
+      <ul class="home__official">
+        {Object.entries(SITE.officials).map(([k, url]) => <li><a class="xxd-link" href={url}>{S.officials[k][0]}</a>{S.site.colon}{S.officials[k][1]}</li>)}
+      </ul>
+    </section>
+
+    <Contact />
+  </div>
+</Site>

@@ -1,0 +1,209 @@
+---
+// 外壳：顶栏（搜索、主题、语言、提问入口）、左侧导航（新手三课、完整教程、查资料）、正文、右侧目录。界面全部用 xxd-ui-kit：
+// 顶栏 xxd-topbar、标志 xxd-logo、左侧 xxd-sidebar（How-to 分组是子菜单）、目录 xxd-toc（跟着滚动高亮）。
+// 语言看路径（langOf）。通用的界面字在 src/data/ui.js，这个站自己的话在 copy.js，名字、域名、官方链接在 site.js。
+import { SITE, LESSONS, lessonHref, STEPS, stepHref, HOWTO, HOWTO_FLAT, howtoHref, wikiHref, link, file, REPO, AUTHOR_X, REPO_PUBLIC, ROOT, LANGS, langInfo, langOf, noSpace, hasPage, stripLang, langHref, t } from "../data/nav.js";
+import { ui, wikiFor, faqFor } from "../data/text.js";
+import { fmt } from "../l10n/load.js";
+import { OG_SIZE, siteOg } from "../data/og.js";
+import { plain } from "../lib/md.js";
+import { MARK_PATHS } from "../lib/mark.js";
+import { existsSync, readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { join } from "node:path";
+
+interface Props {
+  title: string;
+  description?: string;
+  headings?: { slug: string; text: string; depth: number }[];
+  /** 这一页自己的分享大图（public/ 下的路径，pageOg() 的返回值）；不传就用全站那张 */
+  og?: string;
+}
+const lang = langOf(Astro.url.pathname);
+const info = langInfo(lang);
+const S = ui(lang), L = S.site, B = S.brand;
+const shortUrl = (u) => u.replace(/^https:\/\/(github\.com\/)?|\/$/g, "");
+// 顶栏菜单：第一项就是旁边那个图标去的地方（仓库公开时是本站仓库，否则是作者的 X），后面是官方资料
+const ask = REPO_PUBLIC ? { href: REPO, label: L.repo, item: L.askGh } : { href: AUTHOR_X, label: L.authorX, item: L.askX };
+const menu = [[ask.href, ...ask.item], ...Object.entries(SITE.officials).map(([k, url]) => [url, ...S.officials[k]])];
+const foot = fmt(B.foot, { help: `<a href="${Object.values(SITE.officials)[0]}">${B.footHelp}</a>`, date: SITE.checked })
+  + (noSpace(lang) ? "" : " ") + (REPO_PUBLIC ? fmt(L.footGh, { github: `<a href="${REPO}">GitHub</a>` }) : fmt(L.footX, { x: `<a href="${AUTHOR_X}">${L.authorX}</a>` }));
+// 语言菜单：每种语言里的同一页；那种语言没有这一页就去它的首页
+const langLinks = LANGS.map((l) => ({ ...l, href: langHref(Astro.url.pathname, l.code) }));
+const rel = stripLang(Astro.url.pathname);
+// hreflang：这一页的每个语言版本都列（包括自己），没有这一页的语言不列；404 不列，也不让搜索引擎收
+const is404 = /^\/404\/?$/.test(rel);
+const alternates = is404 ? [] : langLinks.filter((l) => hasPage(l.code, rel));
+// 外观面板的文字：中文、英文用 UI Kit 自带的，其他语言传进去
+// 顶栏的三个下拉都从触发按钮的末端垂下来。UI Kit 的定位按物理方向算，从右往左的语言里「末端」是左边
+const menuAt = info.dir === "rtl" ? "bottom-start" : "bottom-end";
+const lookOpts = JSON.stringify(lang === "zh" || lang === "en" ? { locale: info.html, labels: { cornersDesc: L.appearance.cornersDesc } } : { locale: "en", labels: L.appearance });
+const { title, description = B.desc, headings = [], og: ogPath } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const cur = (href) => (href.replace(/\/$/, "") || "/") === path;
+// 检查点的存储键：和 Checkpoint.astro 一样，根路径的语言不带前缀，其他语言带（各语言的进度互不串）
+const ck = (id) => (lang === ROOT ? id : `${lang}-${id}`);
+const toc = headings.filter((h) => h.depth === 2); // 只列二级标题：标签页里的小标题不进目录
+// 搜索（只收写好的）：新手三课每一课、教程每一步、每篇 How-to、每个 Wiki 条目、每条常见问题（xxd 的命令面板，⌘K 打开）
+const searchIndex = JSON.stringify([
+  ...LESSONS.filter((x) => !x.todo).map((x) => ({ label: `${x.n}. ${t(x, "title", lang)}`, hint: L.lessons, keywords: t(x, "sum", lang), href: lessonHref(x, lang) })),
+  ...STEPS.filter((x) => !x.todo).map((x) => ({ label: `${x.n}. ${t(x, "title", lang)}`, hint: L.main, keywords: t(x, "sum", lang), href: stepHref(x, lang) })),
+  ...HOWTO_FLAT.filter((x) => !x.todo).map((x) => ({ label: t(x, "title", lang), hint: `${S.howto.name} · ${t(x.grp, "group", lang)}`, keywords: t(x, "sum", lang), href: howtoHref(x.slug, lang) })),
+  ...wikiFor(lang).filter((x) => !x.todo).map((x) => ({ label: x.title, hint: L.wiki, keywords: plain(x.one), href: wikiHref(x.slug, lang) })),
+  ...faqFor(lang).flatMap((g) => g.items.map(([q, a], i) => ({ label: q, hint: `${L.faq} · ${g.title}`, keywords: plain(a), href: link(`/faq/#${g.id}-${i + 1}`, lang) }))),
+]);
+// 静态文件带内容指纹（?v=），改了就换地址：/xxd/* 缓存一天、site.css 一小时，不会出现新页面配旧样式
+const ver = (f) => { try { return createHash("sha256").update(readFileSync(join(process.cwd(), "public", f))).digest("hex").slice(0, 10); } catch { return "0"; } };
+const asset = (f) => `${file("/" + f)}?v=${ver(f)}`;
+// 分享大图：页面传了 og、而且那张图已经截了（public/ 里有）就用它，否则用这种语言全站那张；图在 public/ 里才输出 og:image。
+// 图由 npm run og 生成（src/data/og.js）
+const inPublic = (f) => existsSync(join(process.cwd(), "public", f));
+const ogFile = ogPath && inPublic(ogPath) ? ogPath : siteOg(lang);
+const og = inPublic(ogFile) ? new URL(file(ogFile), Astro.site) : null;
+const GITHUB_MARK = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>';
+---
+
+<!doctype html>
+<html lang={info.html} dir={info.dir ?? "ltr"} data-site={SITE.key}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === B.name ? title : `${title} · ${B.name}`}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={file("/favicon.svg")} type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={B.name} />
+    <meta property="og:title" content={title === B.name ? title : `${title} · ${B.name}`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+    {og && <meta property="og:image" content={og} />}
+    {og && <meta property="og:image:width" content={String(OG_SIZE.width)} />}
+    {og && <meta property="og:image:height" content={String(OG_SIZE.height)} />}
+    {is404 && <meta name="robots" content="noindex" />}
+    {alternates.map((l) => <link rel="alternate" hreflang={l.html} href={new URL(l.href, Astro.site)} />)}
+    <meta name="twitter:card" content={og ? "summary_large_image" : "summary"} />
+    {og && <meta name="twitter:image" content={og} />}
+    <style is:inline>@layer theme, base, xxd, components, utilities, site;</style>
+    <script is:inline>document.documentElement.classList.add("js")</script>
+    <script is:inline src={asset("xxd/boot.js")} data-key={`${SITE.key}-site`} data-default-theme="system"></script>
+    <link rel="stylesheet" href={asset("xxd/xxd.css")} />
+    <link rel="stylesheet" href={asset("site.css")} />
+    <script is:inline src={asset("xxd/icons.js")}></script>
+    <script is:inline src={asset("xxd/xxd.js")}></script>
+  </head>
+  <body class="xxd-page">
+    <a class="xxd-sr-only-focusable" href="#main">{L.skip}</a>
+    <header class="xxd-topbar site-top">
+      <button class="xxd-btn site-menu" data-variant="ghost" data-icon-only aria-label={L.menu} id="site-menu" aria-controls="site-nav" aria-expanded="false"><i data-xxd-icon="Menu" data-size="18"></i></button>
+      <a class="xxd-logo site-brand" href={link("/", lang)}><svg class="site-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect class="site-mark__bg" width="20" height="20" />{MARK_PATHS.map((d) => <path class="site-mark__bar" fill-rule="evenodd" d={d} />)}</svg><span class="site-brand__name" title={B.name}>{B.name}</span></a>
+      <span class="site-top__spacer"></span>
+      <!-- 顶栏和下面三栏用同一套网格（见 site.css）：标志对齐侧栏文字；搜索框占满正文栏，两端对齐正文；外观、语言、提问入口占满目录栏，两端对齐目录文字。
+           .site-top__end 在宽屏是 display: contents（两样各进各的栏），目录收起后变成正文栏里的一行 -->
+      <div class="site-top__end">
+      <button class="site-search" id="site-search" type="button" aria-label={L.search}><i data-xxd-icon="Search" data-size="16"></i><span>{L.search}</span><kbd class="xxd-kbd">⌘K</kbd></button>
+      <div class="site-tools">
+        <!-- 外观：UI Kit 的外观按钮，图标是现在的主题（亮是太阳、暗是月亮）；点开挂 UI Kit 的外观设置组（主题 · 圆角 · 主色），和小小东其他产品同一套、同一份存储；boot.js 在首帧前应用 -->
+        <button class="xxd-btn xxd-appearance-btn" data-size="sm" data-variant="ghost" data-icon-only type="button" data-xxd-popover="site-look-pop" aria-label={L.look} data-tooltip={L.look} data-tooltip-placement="bottom">
+          <i class="xxd-appearance-btn__sun" data-xxd-icon="Sun" data-size="16"></i>
+          <i class="xxd-appearance-btn__moon" data-xxd-icon="Moon" data-size="16"></i>
+        </button>
+        <div class="xxd-popover xxd-appearance-pop" id="site-look-pop" popover data-placement={menuAt} data-opts={lookOpts}></div>
+        <!-- 语言：菜单里列出全部语言，当前的那个打勾；中文、英文是全站，其他语言有首页和新手入门 -->
+        <button class="xxd-btn site-lang" data-size="sm" data-variant="ghost" type="button" data-xxd-menu="site-lang-menu" aria-label={L.lang} data-tooltip={L.lang} data-tooltip-placement="bottom"><i data-xxd-icon="Languages" data-size="16"></i><span class="site-lang__name">{info.name}</span></button>
+        <div class="xxd-menu site-lang-menu" id="site-lang-menu" role="menu" popover data-placement={menuAt}>
+          {langLinks.map((l) => <a class="xxd-menu__item" role="menuitemradio" aria-checked={l.code === lang ? "true" : "false"} href={l.href} hreflang={l.html} lang={l.html}>{l.name}</a>)}
+        </div>
+        <!-- 提问入口：点图标直接去（仓库公开时是本站的 GitHub，否则是作者的 X，见 nav.js 的 REPO_PUBLIC）；旁边的小箭头展开，可以去官方资料 -->
+        <div class="xxd-btn-group site-gh">
+          {REPO_PUBLIC
+            ? <a class="xxd-btn" data-size="sm" data-variant="ghost" data-icon-only href={ask.href} aria-label={ask.label} data-tooltip={ask.label} data-tooltip-placement="bottom-end" set:html={GITHUB_MARK} />
+            : <a class="xxd-btn" data-size="sm" data-variant="ghost" data-icon-only href={ask.href} aria-label={ask.label} data-tooltip={ask.label} data-tooltip-placement="bottom-end"><i data-xxd-icon="MessagesSquare" data-size="16"></i></a>}
+          <button class="xxd-btn site-gh__more" data-size="sm" data-variant="ghost" data-icon-only type="button" data-xxd-menu="site-gh-menu" aria-label={L.more} data-tooltip={L.more} data-tooltip-placement="bottom-end"><i data-xxd-icon="ChevronDown" data-size="14"></i></button>
+        </div>
+        <div class="xxd-menu site-gh-menu" id="site-gh-menu" role="menu" popover data-placement={menuAt}>
+          {menu.map(([href, name, note], i) => (
+            <a class="xxd-menu__item site-gh-menu__item" role="menuitem" href={href} aria-current={i === 0 ? "true" : undefined}>
+              <span class="site-gh-menu__name">{name}{i === 0 && <span class="site-gh-menu__tag">{L.moreDefault}</span>}</span>
+              <span class="site-gh-menu__path">{shortUrl(href)}</span>
+              <span class="site-gh-menu__note">{note}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+      </div>
+    </header>
+
+    <div class="site-body">
+      <nav class="xxd-sidebar site-nav" id="site-nav" aria-label={L.navLabel} data-done-label={S.progress.done}>
+        <div class="xxd-sidebar__body">
+          <section class="xxd-sidebar__group">
+            <h2 class="xxd-sidebar__label">{L.start}</h2>
+            <a class="xxd-sidebar__item" href={link("/", lang)} aria-current={cur(link("/", lang)) ? "page" : undefined}><span>{L.home}</span></a>
+          </section>
+          <section class="xxd-sidebar__group">
+            <h2 class="xxd-sidebar__label">{L.lessons}</h2>
+            {LESSONS.filter((s) => !s.todo).map((s) => (
+              <a class="xxd-sidebar__item" href={lessonHref(s, lang)} aria-current={cur(lessonHref(s, lang)) ? "page" : undefined} data-check={ck(`lesson-${s.n}`)}>
+                <span class="site-nav__num">{s.n}</span><span>{t(s, "title", lang)}</span>
+              </a>
+            ))}
+          </section>
+          <section class="xxd-sidebar__group">
+            <h2 class="xxd-sidebar__label">{L.main}</h2>
+            {STEPS.filter((s) => !s.todo).map((s) => (
+              <a class="xxd-sidebar__item" href={stepHref(s, lang)} aria-current={cur(stepHref(s, lang)) ? "page" : undefined} data-check={ck(`guide-${s.n}`)}>
+                <span class="site-nav__num">{s.n}</span><span>{t(s, "title", lang)}</span>
+              </a>
+            ))}
+          </section>
+          <section class="xxd-sidebar__group">
+            <h2 class="xxd-sidebar__label">{L.ref}</h2>
+            <a class="xxd-sidebar__item" href={link("/howto/", lang)} aria-current={cur(link("/howto/", lang)) ? "page" : undefined}><span>{L.howto}</span></a>
+            {HOWTO.map((g, i) => {
+              const items = g.items.filter((it) => !it.todo);
+              const open = items.some((it) => cur(howtoHref(it.slug, lang)));
+              return items.length > 0 && (
+                <>
+                  <button class="xxd-sidebar__item site-nav__sub" type="button" aria-expanded={String(open)} data-sidebar-sub={`site-nav-g${i}`}><span>{t(g, "group", lang)}</span></button>
+                  <div class="xxd-sidebar__sub" id={`site-nav-g${i}`} hidden={!open}>
+                    {items.map((it) => <a class="xxd-sidebar__item" href={howtoHref(it.slug, lang)} aria-current={cur(howtoHref(it.slug, lang)) ? "page" : undefined}><span>{t(it, "title", lang)}</span></a>)}
+                  </div>
+                </>
+              );
+            })}
+            <a class="xxd-sidebar__item" href={link("/wiki/", lang)} aria-current={cur(link("/wiki/", lang)) ? "page" : undefined}><span>{L.wiki}</span></a>
+            <a class="xxd-sidebar__item site-nav__faq" href={link("/faq/", lang)} aria-current={cur(link("/faq/", lang)) ? "page" : undefined}><span>{L.faq}</span><span class="site-nav__ping" aria-hidden="true"></span></a>
+          </section>
+        </div>
+      </nav>
+
+      <!-- 翻页以后侧栏停在原来的位置：离开时记下滚到哪，新页面画出来之前放回去；当前这一项不在视野里就滚到它 -->
+      <script is:inline>
+        (() => {
+          const nav = document.getElementById("site-nav"), key = document.documentElement.dataset.site + "-nav-y";
+          const box = [nav, ...nav.querySelectorAll("*")].find((el) => el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY)) || nav;
+          try { const y = sessionStorage.getItem(key); if (y) box.scrollTop = +y; } catch {}
+          const cur = nav.querySelector('[aria-current="page"]');
+          if (cur) { const a = cur.getBoundingClientRect(), b = box.getBoundingClientRect(); if (a.top < b.top || a.bottom > b.bottom) cur.scrollIntoView({ block: "center" }); }
+          addEventListener("pagehide", () => { try { sessionStorage.setItem(key, String(box.scrollTop)); } catch {} });
+        })();
+      </script>
+
+      <main id="main" class="site-main">
+        <slot />
+        <footer class="site-foot"><p set:html={foot} /></footer>
+      </main>
+
+      {toc.length > 1 && (
+        <nav class="site-toc" aria-label={L.toc}>
+          <p class="xxd-toc__title">{L.toc}</p>
+          <ul class="xxd-toc" data-spy>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+        </nav>
+      )}
+    </div>
+    <div class="site-nav-scrim" id="site-nav-scrim"></div>
+
+    <script type="application/json" id="site-search-index" data-opts={JSON.stringify({ placeholder: B.searchPh, empty: L.searchEmpty })} data-base={import.meta.env.BASE_URL} data-sections={link("/search-sections.json", lang)} set:html={searchIndex} />
+    <script is:inline src={asset("site.js")}></script>
+  </body>
+</html>

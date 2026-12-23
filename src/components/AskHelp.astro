@@ -1,0 +1,20 @@
+---
+// 每页末尾：卡住了，一键复制一段把问题说清楚的话，发给信得过的人或者 AI 助手。文字在 src/data/copy.js 的 askHelp；检查点由 public/site.js 接进去。
+import { langOf } from "../data/nav.js";
+import { ui } from "../data/text.js";
+import { fmt } from "../l10n/load.js";
+interface Props { title: string; tldr?: string }
+const T = ui(langOf(Astro.url.pathname)).askHelp;
+const copy = ui(langOf(Astro.url.pathname)).copy.copy;
+const url = (Astro.site ? Astro.site.href.replace(/\/$/, "") : "") + Astro.url.pathname;
+const { title, tldr = "" } = Astro.props;
+const prompt = fmt(T.prompt, { title, url, tldr }).split("\n").filter((l) => tldr || !l.includes("{tldr}")).join("\n");
+---
+<details class="xxd-collapse askhelp" data-checks={T.checks}>
+  <summary>{T.summary}</summary>
+  <p>{T.lead}</p>
+  <div class="xxd-code-block copy-block">
+    <div class="xxd-code__head">{T.title}<button class="xxd-btn" data-variant="ghost" data-size="xs" data-copy-target="#askhelp-text code" aria-label={copy}><i data-xxd-icon="Copy" data-size="14"></i>{copy}</button></div>
+    <pre class="xxd-code" id="askhelp-text" tabindex="0"><code data-lang="text">{prompt}</code></pre>
+  </div>
+</details>

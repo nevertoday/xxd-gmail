@@ -1,0 +1,41 @@
+{
+  "lessons": {
+    "1-your-account": {
+      "title": "Create your own account",
+      "minutes": "About 15 minutes",
+      "sum": "You have your own Gmail address, and you know which account it belongs to."
+    },
+    "2-lock-it": {
+      "title": "Lock it",
+      "minutes": "About 15 minutes",
+      "sum": ""
+    },
+    "3-lost-phone": {
+      "title": "Practise losing your phone",
+      "minutes": "About 15 minutes",
+      "sum": ""
+    }
+  },
+  "steps": {
+    "0-what-it-holds": {
+      "title": "What your account holds",
+      "minutes": "About 6 minutes",
+      "sum": "You can say what one Google Account opens, and why losing it is worse than losing your mail."
+    }
+  },
+  "howtoGroups": {
+    "mail": "Everyday mail"
+  },
+  "howto": {
+    "hide-addresses": {
+      "title": "Email many people without showing their addresses",
+      "sum": "Everyone gets the message, and nobody sees who else got it."
+    }
+  },
+  "glossary": {
+    "google-account": {
+      "label": "Google Account",
+      "tip": "The account you sign in to Google with. Gmail is one of the services inside it."
+    }
+  }
+}

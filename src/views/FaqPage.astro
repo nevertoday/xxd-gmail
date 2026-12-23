@@ -1,0 +1,27 @@
+---
+import Site from "../layouts/Site.astro";
+import Q from "../components/Q.astro";
+import Contact from "../components/Contact.astro";
+import { faqFor, ui } from "../data/text.js";
+import { fmt } from "../l10n/load.js";
+import { ASK, SITE, langOf } from "../data/nav.js";
+import { inline } from "../lib/md.js";
+const lang = langOf(Astro.url.pathname);
+const groups = faqFor(lang);
+const headings = groups.map((g) => ({ slug: g.id, text: g.title, depth: 2 }));
+const T = ui(lang).faq;
+---
+<Site title={T.h} headings={headings}>
+  <article class="xxd-prose">
+    <h1>{T.h}</h1>
+    <p>{T.p[0]}<a href={ASK}>{T.p[1]}</a>{T.p[2]}<kbd class="xxd-kbd">⌘K</kbd>{T.p[3]}</p>
+    {groups.map((g) => (
+      <>
+        <h2 id={g.id}>{g.title}</h2>
+        {g.items.map(([q, a], i) => <Q q={q} group={g.id} id={`${g.id}-${i + 1}`}><p set:html={inline(a)} /></Q>)}
+      </>
+    ))}
+    <p class="wiki__see checked-note">{fmt(ui(lang).site.checked, { date: SITE.checked })}</p>
+    <Contact />
+  </article>
+</Site>

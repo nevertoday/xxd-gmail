@@ -3,4 +3,6 @@ dist/
 .astro/
 .wrangler/
 .DS_Store
+._*
 .env*
+__pycache__/

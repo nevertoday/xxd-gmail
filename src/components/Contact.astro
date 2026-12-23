@@ -1,0 +1,21 @@
+---
+// 首页、常见问题末尾的「提问和讨论」卡片（xxd 分层卡片 LayerCard）。仓库没公开时按钮去作者的 X；
+// 公开以后（nav.js 的 REPO_PUBLIC）按钮去 GitHub，X 是旁边一个安静的文字链接。下面洗色的一条提醒先去掉密钥、邮箱这些。
+import { langOf, link, REPO, REPO_PUBLIC, AUTHOR_X } from "../data/nav.js";
+import { ui } from "../data/text.js";
+const lang = langOf(Astro.url.pathname);
+const onFaq = Astro.url.pathname.replace(/\/$/, "").endsWith("/faq");
+const T = ui(lang).contact;
+---
+<section class="xxd-layer contact" aria-labelledby="h-contact">
+  <div class="xxd-layer__primary contact__body">
+    <h2 id="h-contact">{T.h}</h2>
+    <p>{T.p}</p>
+    {!onFaq && <p class="contact__faq">{T.faq[0]}<a href={link("/faq/", lang)}>{T.faq[1]}</a>{T.faq[2]}</p>}
+    <div class="contact__btns">
+      <a class="xxd-btn" href={REPO_PUBLIC ? `${REPO}/issues/new` : AUTHOR_X} rel="noopener"><i data-xxd-icon="MessagesSquare" data-size="16"></i>{REPO_PUBLIC ? T.btnGh : T.btnX}</a>
+      {REPO_PUBLIC && <a class="xxd-link contact__x" href={AUTHOR_X} rel="noopener">{T.x}<i data-xxd-icon="ArrowUpRight" data-size="14"></i></a>}
+    </div>
+  </div>
+  <p class="xxd-layer__secondary contact__note"><i data-xxd-icon="EyeOff" data-size="14"></i>{T.privacy}</p>
+</section>

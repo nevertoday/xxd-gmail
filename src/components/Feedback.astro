@@ -1,0 +1,28 @@
+---
+// 每页末尾一行：这一页没看懂、照做不成，去哪里说。仓库没公开时去作者的 X；公开以后（nav.js 的 REPO_PUBLIC）去 GitHub，带好页面信息的模板。
+import { link, langOf, noSpace, REPO, REPO_PUBLIC, AUTHOR_X } from "../data/nav.js";
+import { ui } from "../data/text.js";
+interface Props { page: string }
+const lang = langOf(Astro.url.pathname);
+const { page } = Astro.props;
+const url = (Astro.site ? Astro.site.href.replace(/\/$/, "") : "") + Astro.url.pathname;
+// issue 模板一律用英文（维护者看得懂）；页面上的字跟页面语言走
+const issue = [`[Feedback] ${page}`, `Page: ${url}
+
+What was unclear / what looked different on your screen:
+
+Device and browser or app:
+
+What you wanted to do:
+
+(Please leave out passwords, codes, phone numbers and full email addresses.)
+`];
+const T = ui(lang).feedback;
+// 中文、日文：问号后面直接接，不空格
+const sp = noSpace(lang) ? "" : " ";
+const href = REPO_PUBLIC ? `${REPO}/issues/new?title=${encodeURIComponent(issue[0])}&body=${encodeURIComponent(issue[1])}` : AUTHOR_X;
+---
+<aside class="feedback">
+  <i data-xxd-icon="MessagesSquare" data-size="16"></i>
+  <span>{T.lead}{sp}<a class="xxd-link" href={href} rel="noopener">{REPO_PUBLIC ? T.gh : T.x}</a>{T.faq[0]}<a class="xxd-link" href={link("/faq/", lang)}>{T.faq[1]}</a>{T.end}</span>
+</aside>

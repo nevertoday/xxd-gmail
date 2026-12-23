@@ -1,0 +1,7 @@
+---
+// 根路径是中文首页；中文还没翻好（src/l10n/langs.js 里没有 live）时，跳到英文版
+import Home from "@/views/Home.astro";
+import Root from "@/views/Root.astro";
+import { ROOT_LIVE } from "@/l10n/langs.js";
+---
+{ROOT_LIVE ? <Home /> : <Root />}

@@ -1,0 +1,25 @@
+{
+  "name": "xxd-gmail",
+  "private": true,
+  "license": "MIT",
+  "description": "Unofficial beginner's guide to Gmail and the Google Account behind it. UI: xxd-ui-kit.",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --port 4551",
+    "build": "astro build && node scripts/l10n-dist.mjs && node scripts/sitemap.mjs && node scripts/search-sections.mjs && node scripts/base-links.mjs",
+    "preview": "astro preview --port 4551",
+    "og": "node tools/build_og.mjs",
+    "l10n": "node scripts/l10n.mjs",
+    "check": "node scripts/check-all.mjs",
+    "release": "npm run build && npm run check && node scripts/check-release.mjs && wrangler deploy"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "7.0.3",
+    "astro": "7.2.8",
+    "micromark": "4.0.3",
+    "micromark-extension-gfm": "3.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.127.1"
+  }
+}

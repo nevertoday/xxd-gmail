@@ -1,0 +1,10 @@
+{
+  "mails": ["yourname@gmail.com", "your.name@gmail.com", "yourname+shop@gmail.com", "yourname+shopping@gmail.com", "friend@example.com", "you@example.com"],
+  "ban": [
+    ["没有实测过，不能这么说", "\\bwe (tested|tried|measured|found that)\\b|\\bin our test"],
+    ["价格会变，只说去哪查", "[$€£¥]\\s?\\d"],
+    ["替官方说话", "\\bofficial (guide|site) (of|from|by) (google|gmail)\\b"],
+    ["网页腔", "\\bclick here\\b"],
+    ["旧主题", "three\\.?js|webgl|\\b3d\\b"]
+  ]
+}

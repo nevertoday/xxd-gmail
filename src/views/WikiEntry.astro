@@ -1,0 +1,50 @@
+---
+// 一个 Wiki 条目：一句话、打个比方、在这个产品里、（可选）清单、常见误区、动手操作、相关条目。
+// 页尾一行小字：全站资料核对到哪一天（site.js 的 checked）。
+import Site from "../layouts/Site.astro";
+import { wikiFor, wikiGroupName, ui } from "../data/text.js";
+import { wikiHref, howtoHref, stepHref, HOWTO_FLAT, STEPS, SITE, link, langOf, t } from "../data/nav.js";
+import { fmt } from "../l10n/load.js";
+import { inline, plain } from "../lib/md.js";
+import { pageOg } from "../data/og.js";
+interface Props { slug: string }
+const lang = langOf(Astro.url.pathname);
+const all = wikiFor(lang);
+const w = all.find((x) => x.slug === Astro.props.slug);
+const group = wikiGroupName(w.group, lang);
+const see = (w.see ?? []).map((s) => { const x = all.find((y) => y.slug === s); if (!x) throw new Error(`Wiki 里没有 ${s}`); return x; }).filter((x) => !x.todo);
+const howto = w.howto && HOWTO_FLAT.find((h) => h.slug === w.howto && !h.todo);
+const step = w.step !== undefined && STEPS.find((s) => s.n === w.step && !s.todo);
+const U = ui(lang), T = U.wikiEntry;
+const headings = [
+  { slug: "like", text: U.wiki.like, depth: 2 },
+  { slug: "here", text: U.wiki.here, depth: 2 },
+  ...(w.list ? [{ slug: "list", text: w.listTitle ?? T.list, depth: 2 }] : []),
+  { slug: "myths", text: T.myths, depth: 2 },
+];
+---
+<Site title={`${w.title} · ${U.site.wiki}`} description={plain(w.one)} headings={headings} og={pageOg("wiki", w.slug, lang)}>
+  <article class="xxd-prose wiki">
+    <ol class="xxd-breadcrumbs" data-size="sm"><li><a href={link("/wiki/", lang)}>{U.site.wiki}</a></li><li>{group}</li><li aria-current="page">{w.title}</li></ol>
+    <h1>{w.title}</h1>
+    <p class="wiki__one" set:html={inline(w.one)} />
+    <h2 id="like">{U.wiki.like}</h2>
+    <p set:html={inline(w.like)} />
+    <h2 id="here">{U.wiki.here}</h2>
+    {[w.here].flat().map((p) => <p set:html={inline(p)} />)}
+    {w.list && (
+      <>
+        <h2 id="list">{w.listTitle ?? T.list}</h2>
+        <table>
+          <thead><tr><th>{w.listHead?.[0] ?? T.head[0]}</th><th>{w.listHead?.[1] ?? T.head[1]}</th></tr></thead>
+          <tbody>{w.list.map(([a, b]) => <tr><td set:html={inline(a)} /><td set:html={inline(b)} /></tr>)}</tbody>
+        </table>
+      </>
+    )}
+    <h2 id="myths">{T.myths}</h2>
+    <ul>{w.myths.map((m) => <li set:html={inline(m)} />)}</ul>
+    {(howto || step) && <p>{T.try}{step && <a href={stepHref(step, lang)}>{fmt(T.step, { n: step.n })}{t(step, "title", lang)}</a>}{howto && step && T.sep}{howto && <a href={howtoHref(howto.slug, lang)}>{t(howto, "title", lang)}</a>}</p>}
+    {see.length > 0 && <p class="wiki__see">{T.see}{see.map((x, i) => <>{i > 0 && T.sep}<a href={wikiHref(x.slug, lang)}>{x.title}</a></>)}</p>}
+    <p class="wiki__see checked-note">{fmt(U.site.checked, { date: SITE.checked })}</p>
+  </article>
+</Site>

@@ -1,0 +1,18 @@
+---
+// 术语：虚线下划线，悬停或键盘聚焦时出一句话解释；点一下进对应的 Wiki 条目（outline.js 的 GLOSSARY 里没写 wiki 的，只有解释，不是链接）。
+// 英文页不写 text 就显示 label；其他语言的页面都要写 text，照句子变形
+import { GLOSSARY, wikiHref, langOf } from "../data/nav.js";
+import { termOf } from "../data/text.js";
+import { WIKI } from "../data/wiki.js";
+interface Props { k: string; text?: string }
+const { k, text } = Astro.props;
+const g = GLOSSARY[k];
+if (!g) throw new Error(`GLOSSARY 里没有「${k}」`);
+const entry = WIKI.find((w) => w.slug === g.wiki);
+if (g.wiki && !entry) throw new Error(`术语「${k}」指向的 Wiki 条目 ${g.wiki} 不存在`);
+const lang = langOf(Astro.url.pathname);
+const T = termOf(k, lang);
+---
+{entry && !entry.todo
+  ? <a class="term" href={wikiHref(g.wiki, lang)} data-tooltip={T.tip}>{text ?? T.label}</a>
+  : <span class="term" tabindex="0" data-tooltip={T.tip}>{text ?? T.label}</span>}

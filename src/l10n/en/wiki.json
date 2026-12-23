@@ -1,0 +1,18 @@
+{
+  "groups": {
+    "Your account": "Your account"
+  },
+  "entries": {
+    "google-account": {
+      "title": "Google Account",
+      "one": "A Google Account is what you sign in to. Gmail is one of the services you can open with it.",
+      "like": "Think of a building with one front door. The account is the key to that door. Gmail is one room inside. Lose the key and you lose every room, not just one.",
+      "here": [
+        "The same sign-in also opens YouTube, Google Play, Google Drive and Photos."
+      ],
+      "myths": [
+        "“I only use Gmail, so I only have a Gmail account.” If you have a Gmail address, you have a Google Account."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "one-account": {
+    "root": {
+      "t": "One Google Account",
+      "d": "one address, one password"
+    },
+    "kids": [
+      "Gmail",
+      "Drive",
+      "Photos",
+      "YouTube",
+      "Maps",
+      "Sites where you use “Sign in with Google”"
+    ],
+    "cap": "Your Gmail address is also the name of your Google Account. One sign-in opens all of these."
+  }
+}
