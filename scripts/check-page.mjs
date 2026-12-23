@@ -34,6 +34,8 @@ await Promise.all(files.map(async (f) => {
   for (const k of ["tldr", "description"]) if (!meta[k]) bad.push(`${f}：frontmatter 缺 ${k}`);
   if (/待写|待定|TBD|TODO/.test(src)) bad.push(`${f}：还留着占位字`);
   if ((body.match(/<mark[\s>]/g) ?? []).length > 1) bad.push(`${f}：<mark> 最多一处`);
+  // MDX 把单独成行的标签当成块，不包 <p>，和前后的段落就没有间距
+  for (const m of body.matchAll(/^<(mark|strong)>.*<\/\1>$/gm)) bad.push(`${f}：单独成行的 <${m[1]}> 外面要套 <p>：${m[0].slice(0, 50)}`);
   for (const c of COMPONENTS) if (new RegExp(`<${c}[\\s/>]`).test(body) !== new RegExp(`^import ${c} from "@/components/${c}\\.astro";`, "m").test(body)) bad.push(`${f}：<${c}> 用了没 import、import 了没用，或者没写成 import ${c} from "@/components/${c}.astro"（各语言目录深浅不同，一律用 @/）`);
   for (const m of body.matchAll(/<Term\s+k="([^"]+)"/g)) if (!GLOSSARY[m[1]]) bad.push(`${f}：<Term k="${m[1]}"> 不在 outline.js 的 GLOSSARY 里`);
   for (const m of body.matchAll(/<Fig\s+id="([^"]+)"/g)) if (!FIGS[m[1]]) bad.push(`${f}：<Fig id="${m[1]}"> 不在 figs.js 里`);

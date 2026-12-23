@@ -1,7 +1,7 @@
 // 查英文原文的用词。这个站自己的规矩在 docs/words.json，换站时改那一份：
 //   ban   不该出现的说法：[说明, 正则, 标志]
 //   mails 例子里可以写的邮箱（其余看着像邮箱的都算真实地址）
-// 通用的规矩：没有破折号；没有像真的电话号码、验证码；同一句话不出现在 3 篇以上正文里（照模板复制，读者翻几页就看出来了）。
+// 通用的规矩：没有破折号；没有像真的电话号码、验证码；同一句话不出现在 3 篇以上正文里（照模板复制，读者翻几页就看出来了）。编号步骤不算：同一个操作在各篇里就该用同一句话。
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 const RULES = JSON.parse(readFileSync("docs/words.json", "utf8"));
@@ -19,7 +19,7 @@ for (const file of files) readFileSync(file, "utf8").split("\n").forEach((line, 
 });
 const where = new Map();
 for (const file of mdx) {
-  const body = readFileSync(file, "utf8").replace(/^---\n[\s\S]*?\n---\n/, "").split("\n").filter((l) => !/^\s*import |^#{1,6}\s/.test(l)).join("\n");
+  const body = readFileSync(file, "utf8").replace(/^---\n[\s\S]*?\n---\n/, "").split("\n").filter((l) => !/^\s*import |^#{1,6}\s|^\s*\d+\.\s/.test(l)).join("\n");
   for (const x of new Set(body.split(/\n\s*\n/).flatMap((p) => p.split(/(?<=[.!?])\s+/)).map((x) => x.replace(/\s+/g, " ").trim()).filter((x) => x.length >= 30))) where.set(x, [...(where.get(x) ?? []), file]);
 }
 for (const [x, f] of where) if (f.length > 3) problems.push(`套话：${f.length} 篇正文里都有「${x}」`);

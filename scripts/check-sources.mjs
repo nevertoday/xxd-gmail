@@ -34,9 +34,9 @@ for (const [line] of src.matchAll(/^\|.*\|$/gm)) {
   if (cells.length < 3 || cells.slice(0, 3).some((x) => !x)) problems.push(`表格里这一行不齐：${line.slice(0, 70)}`);
 }
 if (!ids.size && !rows) problems.push("docs/SOURCES.md 里没有任何依据");
-const known = new Set([...src.matchAll(/https:\/\/[^\s)|`」、，。]+/g)].map((m) => m[0].replace(/[?#].*$/, "").replace(/\/$/, "")));
+const known = new Set([...src.matchAll(/https:\/\/[^\s)>|`」、，。]+/g)].map((m) => m[0].replace(/[?#].*$/, "").replace(/\/$/, "")));
 for (const u of [...Object.values(SITE.officials), SITE.author, SITE.repo]) known.add(u.replace(/[?#].*$/, "").replace(/\/$/, ""));
-for (const f of [...mdx.map((p) => `src/pages/en/${p}.mdx`), "src/data/wiki.js", "src/data/faq.js"].filter(existsSync)) for (const m of readFileSync(f, "utf8").matchAll(/\]\((https:\/\/[^)\s]+)\)|href="(https:\/\/[^"]+)"/g)) {
+for (const f of [...mdx.map((p) => `src/pages/en/${p}.mdx`), "src/data/wiki.js", "src/data/faq.js"].filter(existsSync)) for (const m of readFileSync(f, "utf8").replace(/^\s*\/\/.*$/gm, "").matchAll(/\]\((https:\/\/[^)\s]+)\)|href="(https:\/\/[^"]+)"/g)) {
   const u = (m[1] ?? m[2]).replace(/[?#].*$/, "").replace(/\/$/, "");
   if (!known.has(u)) problems.push(`${f}：外链 ${u} 不在 docs/SOURCES.md 里`);
 }

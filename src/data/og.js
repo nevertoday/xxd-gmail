@@ -1,7 +1,7 @@
 // 分享大图（og:image）：每张卡一条，path 是它在 public/ 下的路径，query 是填进 tools/og.html 的参数。
 // 每种语言：全站一张，每课、每步、每篇 How-to、每个 Wiki 条目各一张，都是 1280×640 的 JPG，放在 public/og/<语言>/。
 // 英文全站那张另存一份 PNG 到 assets/social.png，以后给 GitHub 仓库的 Social preview 用。
-// 带 todo 的（还没写好）不截。tools/build_og.py 照这张表截图（npm run og），scripts/check-site.mjs 照它查卡在不在、是不是最新。
+// 带 todo 的（还没写好）不截。tools/build_og.mjs 照这张表截图（npm run og），scripts/check-site.mjs 照它查卡在不在、是不是最新。
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";

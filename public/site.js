@@ -10,8 +10,8 @@
 
   // 搜索：⌘K / 点按钮，用 xxd 的命令面板
   const pages = JSON.parse(document.getElementById("site-search-index").textContent);
-  // 页面上的引号是弯的，键盘打出来的多半是直的：两种都能搜到
-  const kw = (p) => { const k = [p.label, p.keywords].flat().join(" "); return /[’‘“”]/.test(k) ? `${k} ${k.replace(/[’‘]/g, "'").replace(/[“”]/g, '"')}` : p.keywords; };
+  // 页面上的引号是弯的，法语标点前是不断行空格，键盘打出来的多半是直引号和普通空格：两种都能搜到
+  const kw = (p) => { const k = [p.label, p.keywords].flat().join(" "); return /[’‘“”„‚\u00a0\u202f]/.test(k) ? `${k} ${k.replace(/[’‘‚]/g, "'").replace(/[“”„]/g, '"').replace(/[\u00a0\u202f]/g, " ")}` : p.keywords; };
   const items = pages.map((p) => ({ label: p.label, hint: p.hint, keywords: kw(p), run: () => { location.href = p.href; } }));
   const opts = JSON.parse(document.getElementById("site-search-index").dataset.opts);
   const btn = document.getElementById("site-search");

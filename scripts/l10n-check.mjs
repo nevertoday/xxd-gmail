@@ -5,7 +5,9 @@
 //   （Copy、Checkpoint、Fig、Tabs 的 id，Callout 的 type，Term 的 k）；每个 Term 都要写 text="…"；代码块、行内代码、链接同上；
 //   正文里不能有裸的 < { }；<mark> 不比英文多；能编译。
 // 汉字：中日文以外不能有汉字；日语里六个汉字以上却没有假名的句子算没翻干净；繁体里不能有只有简体才用的字，简体里不能有只有繁体才用的常见字。
-// 除了俄语，不能用破折号。
+// 除了俄语，不能用破折号。引号：不能有直引号；中文、日文用「」，德文用 „…“，不混进别的。
+// 屏幕上的字（**加粗**）：照 docs/l10n/glossary/<语言>.md 里 On-screen names 那张表，一页里该有几个就有几个。表里没有的英文名要先补进表。
+// 单独成行的 <mark>、<strong> 外面要套 <p>，不然和前后没有间距。
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { compile } from "@mdx-js/mdx";
@@ -27,13 +29,34 @@ const count = (s, re) => (String(s).match(re) || []).length;
 /** 多重集合差：a 里有、b 里没有的 */
 const minus = (a, b) => { const left = [...b]; return a.filter((x) => { const i = left.indexOf(x); if (i < 0) return true; left.splice(i, 1); return false; }); };
 
-/** 一段译文的用字：空、破折号、汉字 */
+const QUOTE = { zh: /["“”]/, "zh-hant": /["“”]/, ja: /["“”]/, de: /["”«»]/ };
+/** 用词表里屏幕上的字：英文 → 这种语言（一格里可以用「 / 」写两种官方都用的写法） */
+function screenNames(lang) {
+  const p = `docs/l10n/glossary/${lang}.md`, t = existsSync(p) ? readFileSync(p, "utf8").split(/^## On-screen names.*$/m)[1] : "";
+  return new Map([...(t ?? "").matchAll(/^\| ([^|]+?) \| ([^|]+?) \|/gm)].filter((m) => !/^(-+|English)$/.test(m[1])).map((m) => [m[1], m[2].split(" / ")]));
+}
+const boldOf = (s) => [...String(s).matchAll(/\*\*([^*\n]+)\*\*/g)].map((m) => m[1].trim());
+function compareNames(en, tr, names) {
+  const out = [], left = boldOf(tr);
+  if (!names.size) return out;
+  for (const n of boldOf(en)) {
+    const want = names.get(n);
+    if (!want) { out.push(`用词表的 On-screen names 里没有「${n}」`); continue; }
+    const i = left.findIndex((x) => want.includes(x));
+    if (i < 0) out.push(`on-screen name **${n}** 要写成 **${want.join("** 或 **")}**`); else left.splice(i, 1);
+  }
+  return [...out, ...left.map((x) => `多出来的加粗 **${x}**：屏幕上没有这个字，或者写法和用词表不一样`)];
+}
+
+/** 一段译文的用字：空、破折号、引号、汉字 */
 function wording(tr, en, lang) {
   const out = [], s = String(tr);
   const slots = /\[\[[^\[\]]+\]\]/g;
   if (count(en, slots) !== count(s, slots)) out.push(`[[…]] 的空有 ${count(s, slots)} 个，英文是 ${count(en, slots)} 个`);
   const dash = s.search(/—|\s–\s/);
   if (lang !== "ru" && dash >= 0) out.push(`有破折号：${flat(s.slice(Math.max(0, dash - 20)))}`);
+  const words = s.replace(/`[^`]*`/g, "").replace(/<[^>]*>/g, ""), q = words.match(QUOTE[lang] ?? /"/) ?? words.match(/(?<=\p{L})'(?=\p{L})/u);
+  if (q) out.push(`引号或撇号写法不对（${q[0]}）：${flat(words.slice(Math.max(0, q.index - 15)), 36)}`);
   const han = lang === "zh-hant" ? s.match(SIMP) : lang === "zh" ? s.match(TRAD)
     : lang === "ja" ? s.split(/[。！？\n]/).filter((x) => count(x, /[㐀-鿿]/g) >= 6 && !KANA.test(x)).map((x) => flat(x, 24))
     : s.match(HAN_RUN);
@@ -50,7 +73,7 @@ function compareLinks(en, tr, lang) {
 }
 
 class Report {
-  constructor(lang) { this.lang = lang; this.full = isLive(lang); this.errors = []; this.missing = []; this.same = new Map(); }
+  constructor(lang) { this.lang = lang; this.names = screenNames(lang); this.full = isLive(lang); this.errors = []; this.missing = []; this.same = new Map(); }
   err(where, msg) { this.errors.push(`${where}：${msg}`); }
   miss(where) { if (this.full) this.err(where, "缺"); else this.missing.push(where); }
   /** 和英文一字不差：同一个文件只列前 3 处 */
@@ -74,7 +97,7 @@ function walkData(R, file, en, tr, path) {
   if (typeof en !== "string") { if (tr !== en) R.err(at, `应该和英文一样：${en}`); return; }
   const ph = (s) => (s.match(/\{\w+\}/g) || []).sort().join(" ");
   if (ph(en) !== ph(tr)) R.err(at, `占位不一样：英文 ${ph(en) || "没有"}，这里 ${ph(tr) || "没有"}`);
-  for (const p of [...compareLinks(linksOf(en), linksOf(tr), R.lang), ...wording(tr, en, R.lang)]) R.err(at, p);
+  for (const p of [...compareLinks(linksOf(en), linksOf(tr), R.lang), ...compareNames(en, tr, R.names), ...wording(tr, en, R.lang)]) R.err(at, p);
   const lost = minus(codeSpans(en), codeSpans(tr));
   if (lost.length) R.err(at, `行内代码要原样保留：${lost.join("、")}`);
   if (tr === en && isProse(en)) R.untranslated(file, at, "");
@@ -127,6 +150,8 @@ async function checkPage(R, rel) {
   if (lost.length) R.err(at(1), `行内代码要原样保留：${lost.join("、")}`);
   for (const p of compareLinks(E.links.map((l) => l.url), T.links.map((l) => l.url), lang)) R.err(at(1), p);
   for (const b of T.bare) R.err(at(b.line), `正文里有裸的 ${b.ch}`);
+  for (const p of compareNames(enSrc, trSrc, R.names)) R.err(at(1), p);
+  trSrc.split("\n").forEach((l, i) => { if (/^<(mark|strong)>.*<\/\1>$/.test(l)) R.err(at(i + 1), `单独成行的 <mark> 或 <strong> 外面要套 <p>：${flat(l, 30)}`); });
   const marks = (r) => r.tags.filter((t) => t.name === "mark" && !t.closing).length;
   if (marks(T) > marks(E)) R.err(at(1), `有 ${marks(T)} 处 <mark>，英文是 ${marks(E)} 处`);
   const enParas = new Set(E.paragraphs.map((p) => p.raw));
