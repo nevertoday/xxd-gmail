@@ -1,0 +1,62 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: alias
+checked: "2026-12-22"
+for: anyone who signs up for shops, newsletters and trials
+tldr: Add a plus sign and a word before the @. The mail still reaches you, and a filter can sort it.
+description: Use plus addresses in Gmail to sort sign-ups and see where unwanted mail comes from, and know what they can't do.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+When you give the same address to fifty sites and advertising starts, you can't tell which of them passed it on. Give each one a slightly different address, and the mail itself tells you.
+
+## How it works
+
+Gmail ignores a plus sign and everything after it, up to the @.
+
+<Fig id="alias-parts" />
+
+If your address is `yourname@gmail.com`, then mail to `yourname+shop@gmail.com` and `yourname+shopping@gmail.com` also reaches you. You don't have to create these addresses. Just type one into the form.
+
+## Sort the mail
+
+1. In Gmail on a computer, open the search options in the search box.
+2. In the **To** field, enter the full address with the plus sign.
+3. Click **Create filter**.
+4. Choose a <Term k="label" />, or let the mail skip the inbox. Then click **Create filter**.
+
+<Callout type="ok">
+Order something, or ask for a newsletter. The mail arrives with the label already on it.
+</Callout>
+
+If advertising from strangers arrives at `yourname+shop@gmail.com`, you know where they got it. One more filter sends everything to that address to Trash.
+
+## What it can't do
+
+- <strong>It doesn't hide you.</strong> Anyone can remove the plus part and see your real address.
+- <strong>Some sites refuse it.</strong> Their forms don't accept a plus sign.
+- <strong>It isn't a second account.</strong> Everything arrives in the same inbox, under the same password.
+
+<Callout type="warn">
+Write down which address you used for sites that matter. When you call them, they will ask for exactly that one. For your bank, use your plain address.
+</Callout>
+
+## Questions people ask
+
+<Q q="Can I also use dots for this?">
+
+Mail with extra dots reaches you too. But a word such as “shop” is much easier to recognise and to filter.
+
+</Q>
+
+<Q q="Can I send mail from a plus address?">
+
+Gmail can send from other addresses that you own. You add them in **Settings**, then **See all settings**, then **Accounts and Import**, under “Send mail as”.
+
+</Q>
+
+<Checkpoint id="alias" items={["You used a plus address for one sign-up", "A filter puts a label on that mail", "Your bank still has your plain address"]} />

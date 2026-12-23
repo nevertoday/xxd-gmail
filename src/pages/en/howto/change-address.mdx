@@ -1,0 +1,106 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: change-address
+checked: "2026-12-22"
+for: anyone who chose an address years ago and regrets it
+tldr: Some accounts can now switch to a new @gmail.com address and keep everything. Look for the option before you make plans.
+description: Google's current rules for changing an address that ends in @gmail.com, what stays, what can break, and what to do if you don't have the option.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+For many years the answer was no: an address ending in @gmail.com could not be changed. Many pages on the web still say so. Google's help page now describes how to do it. But not every account has the option.
+
+## Do you have the option?
+
+1. On a computer, go to `myaccount.google.com/google-account-email` and sign in.
+2. Select **Personal info**, then **Email**, then **Google Account email**.
+3. Look for **Change Google Account email**.
+
+If you don't see it, Google says it might not be possible for your account. The help page names no way to ask for it. In that case, go to “If you don't have the option” below.
+
+If your address comes from work or school, only the administrator can change it.
+
+## What the change does
+
+- Your new address becomes the main one. The old one stays on the account as an <Term k="alternate-email" />.
+- Mail to both addresses arrives in the same inbox.
+- You can sign in with either one.
+- Your mail, photos and files stay.
+- Nobody else can ever get your old address.
+
+## The limits
+
+- After a change, you can't create another new @gmail.com address for 12 months.
+- You can do it three times in all. So one account can have four such addresses at most.
+- You can go back to the old address at any time.
+- You can't delete the new address again.
+
+So choose the new name as if it were the last one.
+
+## Before you press the button
+
+Google names some things that can cause trouble:
+
+- <strong>Sites where you use “Sign in with Google”.</strong> Some may not recognise you. Add a password there first, if the site allows it.
+- <strong>A Chromebook.</strong> Copy the files stored on it first. You will have to remove your account from it and add it again.
+- <strong>Chrome Remote Desktop.</strong> You have to set up the connections again.
+- <strong>Settings in some apps.</strong> They may go back to how they were at the start.
+- <strong>Cards in Google Pay.</strong> You may have to add them again.
+
+Google also recommends making a backup. [Back up, and plan for later](/en/guide/6-backup/) shows how.
+
+## Make the change
+
+1. Select **Change Google Account email**.
+2. Enter the new name. It can't be one that someone uses or used in the past.
+3. Select **Change email**, then **Yes, change email**, and follow the steps.
+
+<Callout type="ok">
+Your account shows the new address. The old one is listed as an alternate email.
+</Callout>
+
+Some odd effects go away after a few hours. If something important stays broken, you can switch back.
+
+The old address will still appear in some places, for example in calendar events made before the change.
+
+## If you don't have the option
+
+You can create a second account with a better address and move step by step:
+
+1. Create it: [Create your own account](/en/start/1-your-account/).
+2. In the old Gmail, forward new mail to the new address. [Bring your old mail into Gmail](/en/howto/move-mail/) explains this.
+3. Change the address at your bank, your doctor and other important places first.
+4. Keep the old account. Sign in now and then, so that it stays active.
+
+If only your <strong>name</strong> is wrong, you don't need any of this. The name that people see can be changed in your account, without a new address.
+
+<Callout type="no">
+Don't delete the old account to “free” the address. Nobody can register a deleted address for a new account, and that includes you.
+</Callout>
+
+## Questions people ask
+
+<Q q="Can I add or remove a dot in my address?">
+
+You don't need to. Mail reaches you with or without dots. How the address is shown in your account can't be changed in this way.
+
+</Q>
+
+<Q q="Does everyone have to learn my new address?">
+
+No. The old one keeps working. Tell people when it suits you.
+
+</Q>
+
+<Quiz
+  q="You changed your address last month and already dislike the new one. What can you do now?"
+  options={["Create a third address today", "Go back to the old address", "Delete the new address"]}
+  answer={2}
+  why="Going back is possible at any time. A further new address has to wait 12 months, and a new address can't be deleted."
+/>
+
+<Checkpoint id="change-address" items={["You know if your account has the option", "You know which sites you sign in to with Google", "If you made the change, mail to both addresses arrives"]} />

@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hacked
+checked: "2026-12-22"
+for: anyone who sees mail, devices or changes that are not theirs
+tldr: Get in, change the password, throw out unknown devices, then check every setting a thief could have changed.
+description: Steps to take back a hacked Google Account, including the Gmail settings people forget to check.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Many people change the password and think it is over. A week later mail is still leaving the account, because the stranger had set up forwarding. A new password is the first step, not the last.
+
+These are signs to take seriously:
+
+- a sign-in or a device you don't know
+- friends get strange mail from you
+- you stop receiving mail, or messages are missing
+- your recovery phone or email was changed
+
+<Fig id="close-doors" />
+
+## 1. Get in
+
+If your password still works, sign in at `myaccount.google.com`. If it doesn't, use Google's recovery page. How to do that well is in [Get back in after forgetting your password](/en/howto/forgot-password/). Be quick: if a thief changed your recovery details, Google may still send codes to the old ones for 7 days.
+
+## 2. Change the password
+
+In **Security & sign-in**, select **Password**. Choose one you have never used. Then change it at every site where you used the same one, starting with your bank.
+
+## 3. Throw out who doesn't belong
+
+1. Under **Your devices**, select **Manage all devices**. Sign out everything you don't know.
+2. Under **Recent security events**, answer **No, it wasn't me** for every event that wasn't you.
+3. Check the recovery phone, the recovery email, the recovery contacts and the passkeys. Remove what isn't yours.
+4. Remove linked apps you don't know. See [Remove apps that can reach your account](/en/howto/third-party/).
+
+## 4. Check the Gmail settings
+
+This is the part people forget. In Gmail on a computer, click **Settings**, then **See all settings**, and look at each of these:
+
+- <strong>Forwarding.</strong> Is your mail being sent to an address you don't know?
+- <strong>Filters and blocked addresses.</strong> A filter can hide or delete mail from your bank.
+- <strong>Delegation.</strong> Was another person given access to your mailbox?
+- <strong>Send mail as, and your name.</strong> Are they still yours?
+- <strong>Vacation responder.</strong> Is there an automatic reply that you didn't write?
+
+Look in the Sent folder and in Trash too. They can show what the person did.
+
+<Callout type="ok">
+Every address, device, app and rule in your account is one that you put there.
+</Callout>
+
+## 5. Close the door for good
+
+Turn on 2-Step Verification and print new backup codes: [Lock it, and add ways back in](/en/start/2-lock-it/).
+
+## 6. Think outside the account
+
+- Tell your bank if card or bank details were in your mail or saved in the account.
+- Tell your contacts that messages from you may have been fake.
+- Check your computer for harmful software. If it stays there, it can read the new password too.
+
+<Callout type="no">
+Don't answer someone who writes to you and offers to “hack it back”. That is often the second scam.
+</Callout>
+
+## Questions people ask
+
+<Q q="Should I delete the account and start again?">
+
+Not now. While the account exists, you can see what was opened, saved or paid. Google suggests using Security Checkup to look at that before you delete anything.
+
+</Q>
+
+<Q q="How did they get in?">
+
+Often through a fake page, a password that leaked somewhere else, or harmful software. You may never find out. The steps above are the same.
+
+</Q>
+
+<Checkpoint id="hacked" items={["The password is new, here and wherever you used the old one", "No unknown device, app, recovery detail or passkey is left", "Forwarding, filters and delegation are checked", "2-Step Verification is on"]} />

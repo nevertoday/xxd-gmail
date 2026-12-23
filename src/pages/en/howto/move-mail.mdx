@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: move-mail
+checked: "2026-12-22"
+for: anyone changing from another mail service, or from an old Gmail address
+tldr: Import the old messages once, forward the new ones, then change your address at important places.
+description: Bring old mail and contacts into Gmail, make new mail follow you, and close the old mailbox only when nothing depends on it.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+The mistake is to close the old mailbox as soon as the new one works. Months later you need a new password for some site, and the link goes to an address that no longer exists. Moving has three parts, and closing is the last.
+
+## 1. Bring the old messages over
+
+This is a one-time copy. It doesn't keep the two mailboxes the same afterwards.
+
+1. In the old mailbox, look in the settings for POP access and turn it on. If you can't find it, ask your provider.
+2. Open the new Gmail on a computer.
+3. Click **Settings**, then **See all settings**.
+4. Open **Accounts and import**.
+5. Click **Import mail and contacts** and follow the steps.
+6. Click **Start import**.
+
+Two limits: folders and labels don't come along, and an Outlook account can't be added to Gmail on the web. For Outlook, add the account in the Gmail app on your phone.
+
+<Callout type="ok">
+Old messages appear in the new inbox. With a large mailbox this takes a while.
+</Callout>
+
+If the old mailbox is also a Gmail account, you can make an extra copy with Google Takeout. See [Back up, and plan for later](/en/guide/6-backup/).
+
+## 2. Make new messages follow you
+
+Set up forwarding in the <strong>old</strong> mailbox. In most services it is in the settings under “Forwarding”. If the old one is Gmail:
+
+1. Open the old Gmail on a computer. Click **Settings**, then **See all settings**.
+2. Open **Forwarding and POP/IMAP**.
+3. Click **Add a forwarding address** and enter the new address.
+4. Open the message that arrives in the new mailbox, and click the link in it.
+5. Go back to the settings. Select **Forward a copy of incoming mail to**, and keep Gmail's copy in the inbox.
+6. Click **Save Changes**.
+
+Spam isn't forwarded. Look into the Spam folder of the old mailbox now and then.
+
+<Callout type="warn">
+You may read that Gmail on the web can collect mail from another mailbox by itself. That ends in January 2027. See [Keep reading another mailbox after January 2027](/en/howto/other-inbox/).
+</Callout>
+
+## 3. Tell the places that matter
+
+Start with the ones that can lock you out or cost you money: bank, tax office, insurance, doctor, phone company, online shops with your card. Then friends. Then everything else, whenever a message comes in at the old address.
+
+## 4. Wait before you close
+
+Keep the old mailbox for a year. In that time everything that comes once a year will have arrived. Whatever still comes in at the old address shows you what you forgot.
+
+## Questions people ask
+
+<Q q="Can I answer from my old address in the new Gmail?">
+
+Yes. Google confirmed in December 2026 that “Send mail as” stays, also for addresses that aren't Gmail. You find it in **Settings** under **Accounts and import**.
+
+</Q>
+
+<Q q="What about my contacts?">
+
+The import can bring them too. From another Google account, open Google Contacts on a computer, select them and click **Export**. Then import the file in the new account.
+
+</Q>
+
+<Quiz
+  q="The import is finished. Do messages that arrive at the old address tomorrow also come to Gmail?"
+  options={["Yes, the import keeps running for ever", "Only if you set up forwarding"]}
+  answer={2}
+  why="The import is a copy made once. Google keeps it going for only a short time after that. Forwarding is what makes new mail follow you."
+/>
+
+<Checkpoint id="move-mail" items={["Old messages are in the new mailbox", "A test message to the old address arrives in the new one", "Your bank has the new address", "The old mailbox is still open"]} />

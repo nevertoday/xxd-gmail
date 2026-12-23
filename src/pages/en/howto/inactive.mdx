@@ -1,0 +1,76 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: inactive
+checked: "2026-12-22"
+for: anyone with a second account, or an old one
+tldr: Sign in and do something at least once in two years. Once a year is easier to remember.
+description: What Google counts as using an account, when an unused one may be deleted, and how to keep it with one reminder a year.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+The account with the photos from ten years ago is often the one that nobody opens. Google may delete a personal account, and everything in it, when it has not been used for two years.
+
+## What counts as using it
+
+You have to be signed in to that account. Then any of these is enough:
+
+- read or send an email
+- use Google Drive
+- watch a video on YouTube
+- share a photo
+- download an app
+- search with Google
+- use “Sign in with Google” on another site
+
+It counts for the account, not for the phone. If you have three accounts on one phone, use each of them.
+
+## Keep it with one reminder
+
+1. Sign in to the old account today. If you can't, use [Get back in after forgetting your password](/en/howto/forgot-password/).
+2. Open one email. That is enough for now.
+3. Check that the <strong>recovery email</strong> is one you really read. Google sends its warnings to the account itself and to that address.
+4. Put a yearly date in your calendar: “Open the old account”.
+
+<Callout type="ok">
+You are signed in to the old account, and your calendar will remind you next year.
+</Callout>
+
+## Google's exceptions
+
+Some accounts count as active even without this. For example, an account with a running Google subscription, with money on a gift card, or one that was used to buy a book or a film. An account that manages a child's account with Family Link also counts.
+
+Don't rely on an exception if the content matters to you. One sign-in a year is safer.
+
+## Better than keeping it
+
+If you only want the photos and the mail, get them out. [Back up, and plan for later](/en/guide/6-backup/) shows how to download everything. Then it no longer matters what happens to the old account.
+
+<Callout type="warn">
+A full account has a rule of its own. If you stay above your storage limit for two years, Google may delete content, even if you sign in every day. See [Make room when storage is full](/en/howto/storage-full/).
+</Callout>
+
+## Questions people ask
+
+<Q q="Does this apply to a work or school account?">
+
+No. This rule is for personal accounts. For the others, ask the administrator what happens to accounts that aren't used.
+
+</Q>
+
+<Q q="My account was deleted. Can I get it back?">
+
+Perhaps, if it was not long ago. Try Google's recovery page soon. After some time it is no longer possible.
+
+</Q>
+
+<Quiz
+  q="Your phone has two Google Accounts. You read mail in one of them every day. Is the other one safe?"
+  options={["Yes, they are on the same phone", "No. Each account has to be used"]}
+  answer={2}
+  why="Google looks at the account, not at the device. Switch to the other one now and then, and open an email there."
+/>
+
+<Checkpoint id="inactive" items={["You signed in to every account you want to keep", "Each one has a recovery email that you read", "You have a yearly reminder"]} />

@@ -1,0 +1,57 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: bought-accounts
+checked: "2026-12-22"
+for: anyone who was offered a ready-made account, or already uses one
+tldr: The seller created it, so the seller can take it back. Create your own, and move what matters.
+description: Why bought and borrowed Google Accounts stop working, what is at risk, and how to move to an account of your own.
+---
+import Callout from "@/components/Callout.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+import Quiz from "@/components/Quiz.astro";
+
+A ready-made account costs little and works at once. Then, some months later, it asks for a code that goes to a phone you have never seen. Your mail, your photos and the apps you paid for are behind that question.
+
+## What can go wrong
+
+- <strong>The seller knows the answers.</strong> They know the first password, the birthday and perhaps the recovery phone. Google's recovery page helps the person who can answer. That is the seller.
+- <strong>It may be stolen.</strong> The real owner can ask Google to give it back.
+- <strong>It may have been made by a program.</strong> Google says not to use programs to create fake accounts. It finds accounts made for abuse and disables them.
+- <strong>It may have a past.</strong> If somebody sent spam with it, you inherit the trouble.
+
+Google also says you shouldn't use another person's account unless that person has clearly allowed it. And you can't sell any part of its services.
+
+Changing the password and the phone number makes it safer, but it doesn't make it yours. You still can't know who else has old recovery details, or how the account was made.
+
+## You already use one
+
+Don't panic, and don't wait. Move while it still works:
+
+1. Create your own account: [Create your own account](/en/start/1-your-account/).
+2. Lock it: [Lock it, and add ways back in](/en/start/2-lock-it/).
+3. Change your address at your bank and at every important site to the new one.
+4. Copy what is yours. [Back up, and plan for later](/en/guide/6-backup/) shows how to download it.
+5. Stop using the old account. Remove your card and your personal data from it.
+
+Apps and films paid for with the old account stay with that account. Compare that with the price of losing everything on a day you didn't choose.
+
+<Callout type="warn">
+Never use a bought account for your bank, your taxes, your work or your only copy of your photos.
+</Callout>
+
+## If you wanted one because sign-up failed
+
+Then the real problem is the sign-up. Read [Get past a phone number that is refused](/en/howto/phone-verify-fails/). It takes longer than buying, but you do it only once.
+
+<Quiz
+  q="You bought an account and changed the password, the phone and the email in it. Is it yours now?"
+  options={["Yes, all the details are mine", "No. Someone else created it and knows its history"]}
+  answer={2}
+  why="Recovery looks at more than the current details. You can't check who made the account, or what was done with it."
+/>
+
+<Callout type="ok">
+Your important sites have an address that you created yourself, and nothing of yours is left in the bought account.
+</Callout>
+
+<Checkpoint id="bought-accounts" items={["Your bank and important sites use an address you created yourself", "Your own data is copied out of the bought account", "Your card is removed from it"]} />

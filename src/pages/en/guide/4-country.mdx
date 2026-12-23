@@ -1,0 +1,87 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 4
+checked: "2026-12-22"
+tldr: Google links your account to a country by where you use it. It has nothing to do with the country in Google Play.
+description: What the country of a Google Account decides, how to see yours, how to ask for a change, and why Google Play is separate.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+People change this country because an app is missing in the store, and nothing happens. They changed the wrong thing. There are two countries, and they do different jobs.
+
+<Fig id="two-countries" />
+
+## What the country of your account decides
+
+Google links every account to a country or region in its Terms of Service. It decides three things:
+
+- which Google company provides the service and handles your data
+- which version of the terms applies to you
+- which local rules Google follows for you
+
+For example, people in the European Economic Area and Switzerland are served by Google Ireland Limited. For the rest of the world it is Google LLC in the United States.
+
+## How Google chooses it
+
+You don't pick it on the sign-up form.
+
+- <strong>For a new account</strong>, it is where you created the account.
+- <strong>After the first year</strong>, it is where you usually use Google. That means where you spent the most time in the last year.
+
+A holiday or a business trip doesn't normally change it. If you move, it can take about a year to change by itself.
+
+## See yours
+
+1. Sign in to your Google Account.
+2. Open `policies.google.com/terms`.
+3. Look for **Country version** near the top.
+
+<Callout type="ok">
+The name of a country. If you are signed out, you see the country you are in at that moment, so sign in first.
+</Callout>
+
+## Ask for a change
+
+If the country is wrong, you can send Google a request. Google lists common reasons for a wrong country: you live and work on two sides of a border, or you use a VPN that hides where you are.
+
+1. Go to [Google's page about regions](https://policies.google.com/faq).
+2. Find the question about why your account is associated with a region.
+3. Follow the link there to request a change. You have to sign in.
+
+<Callout type="warn">
+The form itself opens only after you sign in, so it was not checked for this guide. This page can't tell you what it asks or how long an answer takes. Google calls it a request, so don't count on a yes.
+</Callout>
+
+Give your true place of residence. Don't use a VPN to look as if you live somewhere else. It is one of the reasons Google itself gives for a wrong country.
+
+## If you came here because of an app
+
+Then you want the <strong>Google Play country</strong>. It has its own rules:
+
+- You must be in the new country, and have a payment method from there.
+- You have to wait at least 90 days between changes. In some cases there are more limits.
+- Money left in your Play balance stays with the old country.
+- Members of a Google family group can't change it.
+
+Google explains it in [How to change your Google Play country](https://support.google.com/googleplay/answer/7431675).
+
+## Questions people ask
+
+<Q q="I moved last month. Do I have to do something?">
+
+Not for the account country. It can follow by itself in about a year. If you want it sooner, send the request. More urgent is your phone number: read [Before you change your phone or number](/en/guide/5-new-phone/).
+
+</Q>
+
+<Quiz
+  q="You moved to another country and an app isn't in the store. Which country matters?"
+  options={["The country of the Google Account", "The country of Google Play", "The language of the phone"]}
+  answer={2}
+  why="The store follows the Play country. The account country is about terms and about which Google company serves you."
+/>
+
+<Checkpoint id="guide-4" items={["You can say what each of the two countries decides", "You have seen the country version of your own terms", "You know that a request can be refused"]} />

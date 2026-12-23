@@ -1,0 +1,109 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 2
+checked: "2026-12-22"
+tldr: Add a recovery email and phone, turn on 2-Step Verification, create a passkey, and print your backup codes.
+description: "Lesson two: set up everything that keeps a stranger out of your Google Account and lets you back in."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Right now one password opens your account. If a stranger learns it, they are in. If you forget it, you may be out. This lesson fixes both, and it only works in advance: <mark>you can't add recovery details while you are locked out.</mark>
+
+<Fig id="ways-in" />
+
+Do this on a computer or a phone that is yours. All five settings are on one page.
+
+## Open the right page
+
+1. Go to `myaccount.google.com`.
+2. Select **Security & sign-in**.
+3. Find the part called **How you sign in to Google**.
+
+Google may ask for your password again. That is normal on this page.
+
+## 1. Add a recovery email
+
+Select **Recovery email** and enter another address of yours. Use one that you open regularly, and not the Gmail address itself.
+
+If you have no other address, ask yourself who could help you on a bad day. Step 5 below has an answer for that too.
+
+## 2. Add a recovery phone
+
+Select **Recovery phone** and enter your own mobile number. It should receive text messages, belong only to you, and stay with you.
+
+<Callout type="warn">
+Don't enter the number of a friend, a shop or your employer here. Whoever holds that phone can receive your codes.
+</Callout>
+
+## 3. Turn on 2-Step Verification
+
+Select **Turn on 2-Step Verification** and follow the steps. From now on a password alone is not enough. Google asks for a second proof, for example a <Term k="google-prompt" /> on your phone.
+
+Two rules go with it:
+
+- If a prompt appears and you are not signing in, tap **No**.
+- Never read a code to anyone. Google says it will not call you to check a code.
+
+## 4. Create a passkey
+
+A <Term k="passkey" /> lets you sign in with your fingerprint, your face or your screen lock. You can't type it into a fake page, because there is nothing to type.
+
+1. On your own phone or computer, go to `myaccount.google.com/signinoptions/passkeys`.
+2. Select **Create a passkey** and unlock the device when it asks.
+
+<Callout type="no">
+Never create a passkey on a shared device. Anyone who can unlock that device can then open your account, even after you sign out.
+</Callout>
+
+## 5. Print your backup codes
+
+<Term k="backup-codes" text="Backup codes" /> are for the day the phone is gone. Each one works once.
+
+1. Under **How you sign in to Google**, select **2-Step Verification**.
+2. Under **Backup codes**, select **Continue**, then **Get backup codes**.
+3. Select **Print codes**, or copy them by hand.
+4. Put the paper where you keep your passport. Not in your phone case, and not only as a photo on the phone.
+
+<Callout type="ok">
+A sheet with 10 codes, 8 digits each. If you ever make a new set, the old sheet stops working. Throw it away.
+</Callout>
+
+If you also have a person you trust completely, add them as a <Term k="recovery-contact" />. They can confirm that it is you. They can't open your account or see your mail.
+
+## Some of this needs a week
+
+New recovery details and new sign-in methods can take up to 7 days before Google relies on them. This protects you: a thief who changes your phone number can't use it at once. It also means that setting this up on the way to the airport is too late.
+
+<Quiz
+  q="Someone calls and says: “This is Google. Read me the code we just sent you.” What do you do?"
+  options={["Read the code, because the caller knew my name", "Ask for their employee number first", "Hang up, and read the code to nobody"]}
+  answer={3}
+  why="Google doesn't call you to check a code. The caller is trying to sign in as you and needs that code to finish."
+/>
+
+## If you get stuck
+
+<Q q="I can't find one of these settings.">
+
+Google says that not every option is available in every region, on every account or on every device. Set up the ones you have. If your address comes from work or school, an administrator decides.
+
+</Q>
+
+<Q q="Do I still need my password after creating a passkey?">
+
+Yes. A passkey is added next to the password. It doesn't remove your password or any other method. You can still choose to sign in with the password.
+
+</Q>
+
+<Q q="Should I also use an authenticator app?">
+
+You can. An app such as Google Authenticator makes codes without internet or mobile service, which helps when you travel. It is an extra. Do the five steps first.
+
+</Q>
+
+<Checkpoint id="lesson-2" items={["The recovery email and phone are yours, and up to date", "2-Step Verification is on", "You have a passkey on a device that only you use", "Your backup codes are on paper, and not kept with your phone"]} />

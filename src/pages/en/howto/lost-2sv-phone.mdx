@@ -1,0 +1,69 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: lost-2sv-phone
+checked: "2026-12-22"
+for: anyone whose phone is lost, stolen or broken
+tldr: Get in with a backup code or another device, sign the lost phone out, then change your password.
+description: What to do in the first hour after losing the phone you use for 2-Step Verification, and how to sign in without it.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+A lost phone is two problems. You can't get your codes, and someone else may be holding a device that is signed in to your account. Solve them in this order: first get in, then shut the phone out.
+
+## 1. Get in
+
+Go to `accounts.google.com` on a computer or a borrowed device. If it isn't yours, use a private window. Enter your address and password. When Google asks for the second step, select **Try another way**, and use the first thing on this list that you have:
+
+1. a device that is still signed in, such as a tablet or your computer at home
+2. a <Term k="backup-codes" text="backup code" />
+3. a <Term k="passkey" /> on another device, or a hardware security key
+4. another phone number that you added to 2-Step Verification earlier
+5. a computer where you once ticked **Don't ask again on this computer**
+
+Nothing there? Ask your phone company for a new SIM card with your old number. When texts arrive on it, you can receive codes again.
+
+If that doesn't work either, use Google's recovery page. The steps are in [Get back in after forgetting your password](/en/howto/forgot-password/). With 2-Step Verification on, Google may need several days to check that it is you.
+
+## 2. Shut the phone out
+
+Do this as soon as you are in:
+
+1. Go to `google.com/devices`.
+2. Select the lost phone, then **Sign out**. If it is there several times, sign out of each one.
+3. Change your Google password.
+4. Under **Passkeys and security keys**, remove the passkey that was on the phone.
+
+<Callout type="ok">
+The lost phone no longer appears as signed in.
+</Callout>
+
+## 3. Outside Google
+
+- Ask your phone company to block the lost SIM card.
+- Tell your bank if you used the phone to pay.
+- If the phone was stolen, report it to the police. An insurer may ask for the report.
+
+## 4. Prepare for the next time
+
+- Create a new set of backup codes. The old set stops working.
+- Set up prompts and a passkey on the new phone.
+- Practise once: [Practise losing your phone](/en/start/3-lost-phone/).
+
+## Questions people ask
+
+<Q q="Can the person who has my phone open my account?">
+
+Yes, if they can unlock the phone. That is why the screen lock matters, and why signing the phone out comes before everything else.
+
+</Q>
+
+<Q q="The phone is only broken, not stolen.">
+
+Then you don't have to hurry. Get in with another method and set up the new phone. Sign the broken one out before you hand it in for repair or recycling.
+
+</Q>
+
+<Checkpoint id="lost-2sv-phone" items={["You got in without the lost phone", "The lost phone is signed out", "The password is new", "You have a new set of backup codes"]} />

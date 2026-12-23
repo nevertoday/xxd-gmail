@@ -3,15 +3,52 @@ layout: "@/layouts/Guide.astro"
 step: 0
 checked: "2026-12-22"
 tldr: One account opens many things. Protect the account, not only the mail.
-description: What a Google Account opens, and why it matters more than the inbox.
+description: What a Google Account opens, what happens when you lose it, and how to see what yours holds.
 ---
+import Callout from "@/components/Callout.astro";
 import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
 import Checkpoint from "@/components/Checkpoint.astro";
 
-Your <Term k="google-account" /> opens Gmail. It also opens YouTube, Google Play, Google Drive and Photos.
+People say “I only have some old mail in there”. Then they lose the account, and their photos, their contacts and the login to twenty other sites go with it. Take a few minutes to see what yours really holds.
 
-## What this means
+## One key, many doors
 
-If you lose the account, you lose all of them at once.
+Your <Term k="google-account" /> is what you sign in to. Behind it are Gmail, Drive, Photos, YouTube, Google Play, Calendar and more.
 
-<Checkpoint id="guide-0" items={["You can name three things your account opens"]} />
+<Fig id="one-account" />
+
+If Google disables the account, or you can't get in, all of these close together. When you delete it, you lose the mail, files, calendars and photos in it, and also the apps and films you bought with it.
+
+## The doors that are not Google's
+
+Two kinds of doors are easy to forget:
+
+- <strong>Sites with a “Sign in with Google” button.</strong> There you have no separate password. Without the Google Account, you can't use that button.
+- <strong>Sites that know you by your Gmail address.</strong> When you forget a password there, they send the reset link to your mail. Whoever reads your mail can reset those passwords.
+
+This is why your email password matters more than almost any other password you have.
+
+## See what yours holds
+
+1. Go to `myaccount.google.com` and select **Data & privacy**. Look at which Google services you use.
+2. Go to `myaccount.google.com/linkedapps`. These are apps and sites from other companies that are connected to your account.
+3. Search your inbox for the word “password”. The senders you see are places where your Gmail address opens a door.
+
+<Callout type="ok">
+A list that is longer than you expected. Write down the three things on it that you would miss most.
+</Callout>
+
+## Personal, work and school accounts
+
+This guide is about personal accounts. If your address comes from a company or a school, an administrator looks after it. That administrator may be able to open it or switch it off. Don't keep your private photos or your only copy of a document there.
+
+<Quiz
+  q="A thief can read your Gmail, but doesn't know the password of your online shop. Is the shop safe?"
+  options={["Yes, because the passwords are different", "No. The thief can ask the shop for a new password, and the link comes to your mail"]}
+  answer={2}
+  why="Many sites trust your inbox. That is why the inbox needs the best lock."
+/>
+
+<Checkpoint id="guide-0" items={["You can name three things your account opens, apart from mail", "You have looked at the list of linked apps", "You know if your account is personal, or belongs to a work or school"]} />

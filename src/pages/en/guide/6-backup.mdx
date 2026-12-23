@@ -1,0 +1,89 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 6
+checked: "2026-12-22"
+tldr: Download a copy with Google Takeout, and tell Inactive Account Manager who should get what.
+description: Make your own copy of your Google data, keep the account active, and decide what happens to it if you can no longer use it.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Your mail and photos are with Google, and nowhere else. If you lose the account, there is no second copy. And if something happens to you, your family can't simply sign in: Google doesn't hand out passwords, not even then.
+
+<Fig id="later" />
+
+## 1. Make your own copy
+
+Google Takeout packs your data into files that you can download.
+
+1. Go to `takeout.google.com` and sign in.
+2. All services that hold your data are selected. Take away the ones you don't need. For a start, keep your mail, your contacts and your photos.
+3. Select **Next step**.
+4. Choose how to get it. **Send download link via email** is the simplest.
+5. Select **Create export**.
+6. Wait for the email. It can take minutes or days, depending on how much you have.
+7. Download the files to your own computer or an external drive.
+
+<Callout type="ok">
+One or more ZIP files. Open the file called archive_browser.html to see what is inside.
+</Callout>
+
+Three things to know:
+
+- The link works for about 7 days. After that you ask for a new export.
+- An export is a copy. Nothing is deleted from your account.
+- If you save it to Google Drive, it uses your storage, and it is still inside the account you want to protect.
+
+<Callout type="warn">
+These files hold all your mail, readable by anyone who opens them. Don't download them on a shared computer. Keep the drive where you keep important papers.
+</Callout>
+
+You can also choose **Scheduled exports**: one every 2 months for a year. Remember to download each one.
+
+## 2. Keep the account alive
+
+Google may delete a personal account that nobody has used for two years, with everything in it. Reading one email while signed in counts as use. If you have a second account that you rarely open, read [Keep an account you rarely use](/en/howto/inactive/).
+
+## 3. Decide what happens later
+
+Inactive Account Manager is Google's tool for the day you stop using the account, for any reason.
+
+1. Go to `myaccount.google.com/inactive`.
+2. Choose how long Google should wait before it acts.
+3. Choose up to 10 people who should be told.
+4. For each person, choose if they only get a message, or also some of your data. You can give different people different things.
+5. Add a mobile number for each person who gets data. Google uses it to make sure that the right person downloads it.
+
+These people hear nothing while you set it up. They get a message only when the plan starts. So tell them yourself, or they may take that message for a fake.
+
+Google also says that this plan doesn't cancel its own rules about inactive and full accounts.
+
+## Without a plan
+
+Family members can send Google a request after a death. Google checks each one with care. In some cases it closes the account or gives out some content. It never gives out passwords. It is slow, at a time when nobody wants more forms.
+
+## Questions people ask
+
+<Q q="Should I leave my password in a sealed envelope?">
+
+That is your decision, but it has a weak point. With 2-Step Verification on, the password alone isn't enough, and codes can be out of date. The plan in your account still works when your password has changed.
+
+</Q>
+
+<Q q="How often should I make a copy?">
+
+Ask yourself how much you could bear to lose. For most people, twice a year is a good start. Do it together with the security check in [Security settings, one by one](/en/guide/3-security/).
+
+</Q>
+
+<Quiz
+  q="You exported everything to Google Drive. Is that a backup against losing the account?"
+  options={["Yes, because it is in the cloud", "No. If the account is closed to you, so is that Drive"]}
+  answer={2}
+  why="A backup has to be somewhere the problem can't reach. Download it, or send it to a different service."
+/>
+
+<Checkpoint id="guide-6" items={["You have one export on your own computer or drive, and you have opened it", "You have a plan in Inactive Account Manager, or decided that you don't want one", "The people in the plan know about it"]} />

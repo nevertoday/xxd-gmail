@@ -1,0 +1,96 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 3
+checked: "2026-12-22"
+tldr: Put your phone in a drawer, sign in on a computer with a backup code, and write a short list for the real day.
+description: "Lesson three: a safe exercise. Sign in to your Google Account without your phone, before you ever have to."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Copy from "@/components/Copy.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+People find out that their codes are missing on the day they need them. You are going to find out today, at home, while you are still signed in.
+
+<Fig id="drill" />
+
+You need a computer, your password, and the sheet of <Term k="backup-codes" /> from [lesson 2](/en/start/2-lock-it/).
+
+<Callout type="warn">
+Keep your normal browser window signed in during the whole exercise. Don't remove any device, number or method. If something goes wrong, you still have an open door.
+</Callout>
+
+## Part one: sign in without the phone
+
+1. Put your phone in a drawer. You may not use it until you have finished.
+2. On the computer, open a private window. Browsers call it Incognito, InPrivate or private browsing.
+3. Go to `accounts.google.com` and enter your address.
+4. Enter your password. If it asks for a passkey first, select **Try another way** and look for the password.
+5. When it asks for the second step, select **Try another way**.
+6. Select **Enter one of your 8-digit backup codes** and type one code from your sheet.
+
+<Callout type="ok">
+You are signed in, and your phone never left the drawer.
+</Callout>
+
+Cross out the code you used. It will not work again. Then close the private window.
+
+## Part two: look at what you would shut out
+
+In your normal window:
+
+1. Go to `myaccount.google.com` and select **Security & sign-in**.
+2. Under **Your devices**, select **Manage all devices**.
+3. Find your phone in the list and open it. Look for **Sign out**. <strong>Don't select it today.</strong>
+
+This is the first thing to do when a phone is really lost. Now you know where it is.
+
+## Part three: write the list
+
+Copy this, change the marked words, and keep it with your backup codes. Don't write your password on the same sheet.
+
+<Copy id="lost-phone-list" code={`If my phone is gone:
+1. Sign in on [[the computer at home]] with a backup code.
+2. Go to google.com/devices and sign out the lost phone.
+3. Change my Google password.
+4. Remove the passkey that was on the phone.
+5. Ask [[my phone company]] to block the SIM and move my number to a new one.
+6. Call [[my bank]] if I used the phone to pay.`} />
+
+## When the real day comes
+
+Do the list in that order. The full version is in [Sign in when your phone is lost](/en/howto/lost-2sv-phone/).
+
+If you have no code, no second device and no passkey, only Google's own recovery page is left. It can take days, and nobody can promise that it works. No paid service can do it for you. Google says it doesn't work with any company that offers this.
+
+<Quiz
+  q="You used one backup code today. What should you do with the other nine?"
+  options={["Keep the sheet. The other codes still work", "Throw it away. One use cancels the whole sheet", "Take a photo of it with the phone, in case the paper is lost"]}
+  answer={1}
+  why="Only the code you used is spent. The whole sheet stops working only when you create a new set. A photo on the phone is no help when the phone is what you lost."
+/>
+
+## If you get stuck
+
+<Q q="It never asked me for a second step.">
+
+You probably signed in with a passkey, which already counts as both steps, or this computer was marked as trusted. Try again in a new private window, and select **Try another way** when it offers the passkey.
+
+</Q>
+
+<Q q="The option for backup codes isn't there.">
+
+Check in your normal window that 2-Step Verification is on, and that you created the codes. A method you have just added may need up to 7 days. Wait a week and do the exercise again.
+
+</Q>
+
+<Q q="The code is refused.">
+
+Each code works once, and a new set cancels the old one. Make sure that you hold the latest sheet. If you are not sure, create a new set now, while you are signed in.
+
+</Q>
+
+<Checkpoint id="lesson-3" items={["You signed in once without touching your phone", "You crossed out the code you used", "You know where to sign a lost phone out", "Your list is on paper, together with your codes"]} />

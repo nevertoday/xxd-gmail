@@ -1,0 +1,70 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: third-party
+checked: "2026-12-22"
+for: anyone who has ever clicked “Sign in with Google” or “Allow”
+tldr: Open your linked apps page, and remove what you don't use or don't know.
+description: See which apps and sites are connected to your Google Account, what each kind of link means, and how to remove one safely.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Three years ago you tried an app that sorts your mail. You deleted it from the phone the same day. But the permission is still there, and the app may still be able to read your mail. Deleting an app doesn't take back what you allowed.
+
+## Open the list
+
+Go to `myaccount.google.com/linkedapps`.
+
+You will find different kinds of links:
+
+| Kind | What it means |
+| --- | --- |
+| Sign in with Google | The site knows your name, email and picture. You use Google to sign in there |
+| Access to your Google Account | The app can use some of your data, for example your calendar or your mail |
+| Linked account | Google has some access to your account at another company |
+
+The second kind deserves the most attention.
+
+## Remove access
+
+1. Select **Access to your Google Account**.
+2. Select an app, then **See details**. Read what it can reach.
+3. If you don't need it, select **Remove access** and confirm.
+
+Go through the list from top to bottom. For each <Term k="linked-app" /> ask: do I use it, do I know who makes it, and does it need this?
+
+<Callout type="warn">
+Removing access doesn't delete what the app has already copied. If that matters, write to the company and ask it to delete your data.
+</Callout>
+
+## Before you remove “Sign in with Google”
+
+If you remove this link, Google stops signing you in to that site. Your account and data there stay, but you may not get in any more.
+
+So first open the site, and look in its settings for a way to add a password. Test the password. Then select **Stop using Sign in with Google**.
+
+<Callout type="ok">
+A short list. You know every name on it.
+</Callout>
+
+## Next time an app asks
+
+Read the page before you select **Allow**. A torch app doesn't need your mail. If it asks for more than it needs, don't allow it, and look for another app.
+
+## Questions people ask
+
+<Q q="An app misuses my data. What can I do?">
+
+Remove its access first. On the details page of the app there is also **Report this app**.
+
+</Q>
+
+<Q q="Is “Sign in with Google” dangerous?">
+
+It is convenient, and the site doesn't get your Google password. The price is that you depend on one account. If you lose it, you lose the way into those sites too.
+
+</Q>
+
+<Checkpoint id="third-party" items={["You looked at every app that has access to your account", "You removed those you don't use or don't know", "Before removing a sign-in link, you made sure that you can get in another way"]} />

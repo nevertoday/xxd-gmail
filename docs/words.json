@@ -1,5 +1,5 @@
 {
-  "mails": ["yourname@gmail.com", "your.name@gmail.com", "yourname+shop@gmail.com", "yourname+shopping@gmail.com", "friend@example.com", "you@example.com"],
+  "mails": ["yourname@gmail.com", "your.name@gmail.com", "yourname+shop@gmail.com", "yourname+shopping@gmail.com", "friend@example.com", "you@example.com", "support@example.com"],
   "ban": [
     ["没有实测过，不能这么说", "\\bwe (tested|tried|measured|found that)\\b|\\bin our test"],
     ["价格会变，只说去哪查", "[$€£¥]\\s?\\d"],

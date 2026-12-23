@@ -6,14 +6,14 @@
       "sum": "You have your own Gmail address, and you know which account it belongs to."
     },
     "2-lock-it": {
-      "title": "Lock it",
-      "minutes": "About 15 minutes",
-      "sum": ""
+      "title": "Lock it, and add ways back in",
+      "minutes": "About 10 minutes",
+      "sum": "A stolen password is no longer enough to get in, and you have ways back in that don't need your phone."
     },
     "3-lost-phone": {
       "title": "Practise losing your phone",
       "minutes": "About 15 minutes",
-      "sum": ""
+      "sum": "You have signed in once without your phone, and you have a short list for the day it really happens."
     }
   },
   "steps": {
@@ -21,21 +21,162 @@
       "title": "What your account holds",
       "minutes": "About 6 minutes",
       "sum": "You can say what one Google Account opens, and why losing it is worse than losing your mail."
+    },
+    "1-sign-up": {
+      "title": "Sign up, and the phone number check",
+      "minutes": "About 10 minutes",
+      "sum": "You know what each question on the sign-up form is for, and what to do when a phone number is refused."
+    },
+    "2-tidy-inbox": {
+      "title": "Tidy your inbox",
+      "minutes": "About 20 minutes",
+      "sum": "Newsletters you don't read stop coming, and mail that matters gets its own label by itself."
+    },
+    "3-security": {
+      "title": "Security settings, one by one",
+      "minutes": "About 15 minutes",
+      "sum": "You have looked at each security setting once, and you know what it protects."
+    },
+    "4-country": {
+      "title": "The country of your account",
+      "minutes": "About 8 minutes",
+      "sum": "You can see which country your account belongs to, and you know how to ask for a change."
+    },
+    "5-new-phone": {
+      "title": "Before you change your phone or number",
+      "minutes": "About 12 minutes",
+      "sum": "You move to a new phone or number without losing your way in."
+    },
+    "6-backup": {
+      "title": "Back up, and plan for later",
+      "minutes": "About 12 minutes",
+      "sum": "You have your own copy of your mail, and you have decided who gets what if you stop using the account."
     }
   },
   "howtoGroups": {
+    "signin": "Getting in",
+    "safety": "Keeping others out",
+    "address": "Your address",
     "mail": "Everyday mail"
   },
   "howto": {
+    "phone-verify-fails": {
+      "title": "Get past a phone number that is refused",
+      "sum": "You know what the message means, and what you can do next."
+    },
+    "forgot-password": {
+      "title": "Get back in after forgetting your password",
+      "sum": "You fill in Google's recovery form in the way that gives you the best chance."
+    },
+    "lost-2sv-phone": {
+      "title": "Sign in when your phone is lost",
+      "sum": "You get in with another method, then shut the lost phone out."
+    },
+    "hacked": {
+      "title": "Take back an account someone else got into",
+      "sum": "You close every way in that the other person may have left open."
+    },
+    "who-signed-in": {
+      "title": "See who has signed in to your account",
+      "sum": "You can tell your own devices from a stranger's, and sign a device out."
+    },
+    "third-party": {
+      "title": "Remove apps that can reach your account",
+      "sum": "Only the apps you still use have access."
+    },
+    "phishing": {
+      "title": "Spot a fake email",
+      "sum": "You check four things before you believe a message."
+    },
+    "bought-accounts": {
+      "title": "Why a bought account is not yours",
+      "sum": "You know what can go wrong with a bought account, and what to do if you already use one."
+    },
+    "change-address": {
+      "title": "Change your @gmail.com address",
+      "sum": "You know if your account can do it, what changes, and what stays."
+    },
+    "alias": {
+      "title": "Use a different address for each sign-up",
+      "sum": "You can see who passed your address on, and filter that mail in one go."
+    },
+    "inactive": {
+      "title": "Keep an account you rarely use",
+      "sum": "The account counts as active, and Google can reach you if it doesn't."
+    },
     "hide-addresses": {
       "title": "Email many people without showing their addresses",
       "sum": "Everyone gets the message, and nobody sees who else got it."
+    },
+    "storage-full": {
+      "title": "Make room when storage is full",
+      "sum": "Mail arrives again, and you know what was taking the space."
+    },
+    "move-mail": {
+      "title": "Bring your old mail into Gmail",
+      "sum": "Your old messages are in Gmail, and new ones follow you."
+    },
+    "other-inbox": {
+      "title": "Keep reading another mailbox after January 2027",
+      "sum": "Mail from your other address keeps reaching you after Gmail stops collecting it."
     }
   },
   "glossary": {
     "google-account": {
       "label": "Google Account",
       "tip": "The account you sign in to Google with. Gmail is one of the services inside it."
+    },
+    "recovery-email": {
+      "label": "recovery email",
+      "tip": "Another email address of yours. Google uses it to reach you when you can't sign in."
+    },
+    "recovery-phone": {
+      "label": "recovery phone",
+      "tip": "Your own mobile number. Google can send a code to it when you are locked out."
+    },
+    "recovery-contact": {
+      "label": "recovery contact",
+      "tip": "A person you trust who can confirm that it is really you. They can't open your account."
+    },
+    "two-step": {
+      "label": "2-Step Verification",
+      "tip": "After the password, Google asks for a second proof, such as a tap on your phone."
+    },
+    "passkey": {
+      "label": "passkey",
+      "tip": "A way to sign in with your fingerprint, your face or your screen lock instead of a password."
+    },
+    "backup-codes": {
+      "label": "backup codes",
+      "tip": "A set of one-time codes that you keep on paper. Each works once, without your phone."
+    },
+    "google-prompt": {
+      "label": "Google prompt",
+      "tip": "A message on your phone that asks if it is you signing in. You tap Yes or No."
+    },
+    "alternate-email": {
+      "label": "alternate email",
+      "tip": "Another address on the same account that you can also sign in with."
+    },
+    "label": {
+      "label": "label",
+      "tip": "A name you put on messages so that you can find them together. One message can have several."
+    },
+    "filter": {
+      "label": "filter",
+      "tip": "A rule that Gmail applies to new mail for you."
+    },
+    "phishing": {
+      "label": "phishing",
+      "tip": "A message or page that pretends to be someone you trust, to steal your details."
+    },
+    "linked-app": {
+      "label": "linked app",
+      "tip": "An app or site from another company that is connected to your Google Account."
+    },
+    "session": {
+      "label": "session",
+      "tip": "One period of being signed in, in one browser or app. One device can have several."
     }
   }
 }

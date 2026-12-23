@@ -1,0 +1,65 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: who-signed-in
+checked: "2026-12-22"
+for: anyone who wonders if somebody else is reading their mail
+tldr: Look at your devices list, and at Details in the bottom right corner of Gmail. Sign out what isn't yours.
+description: How to read the list of devices and the sign-in history of your Google Account without being scared by normal entries.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Someone who reads your mail doesn't always leave a trace in the inbox. But the account keeps a list. There are two places to look, and both also show harmless things that look strange.
+
+## The list of devices
+
+1. Go to `google.com/devices`.
+2. Look at each entry: which device, which place, which time.
+3. Select an entry to see more.
+
+You see where you are signed in now, and where you were in the last few weeks.
+
+## The sign-in history in Gmail
+
+1. Open Gmail on a computer.
+2. Scroll down. In the bottom right corner, click **Details**.
+
+A page opens with the last 10 IP addresses and rough locations that used your mailbox. It also shows how the mail was read: in a browser, on a phone, or through another mail app.
+
+## Strange, but usually normal
+
+- <strong>The same phone three times.</strong> Each browser or app can be its own <Term k="session" />.
+- <strong>A town nearby, not yours.</strong> The place is only roughly right. For a phone it can be the location of your phone company.
+- <strong>A time when you were asleep.</strong> Apps fetch mail by themselves.
+- <strong>A device you reset last month.</strong> It can stay in the list for a while.
+
+## Not normal
+
+- a kind of device that you have never owned
+- a country you have not been to, when you don't use a VPN
+- a mail app that you never set up
+
+<Callout type="tip">
+Not sure? Sign that entry out. If it was yours, you just sign in again. That costs you one minute.
+</Callout>
+
+## Sign a device out
+
+Select the device in the list, then **Sign out**. If the same device name appears several times, sign out of all of them.
+
+If you found a real stranger, don't stop here. Change your password and go on with [Take back an account someone else got into](/en/howto/hacked/).
+
+<Callout type="ok">
+You can say for every entry whose it is.
+</Callout>
+
+<Quiz
+  q="Your own phone is in the list twice. What does that mean?"
+  options={["Someone has copied your phone", "Most likely, two apps or browsers on it are signed in", "Your account was hacked"]}
+  answer={2}
+  why="The list counts sessions, not only devices. Look at the details, and sign out the one you aren't sure about."
+/>
+
+<Checkpoint id="who-signed-in" items={["You looked at the list of devices and at Details in Gmail", "You signed out every device you no longer use", "Nothing in the list is a mystery"]} />

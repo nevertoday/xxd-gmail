@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 2
+checked: "2026-12-22"
+need: a computer. Filters are made there
+tldr: Unsubscribe from what you don't read, block what won't stop, and let a filter label the mail that matters.
+description: Stop newsletters, block senders, and use labels and filters in Gmail so that important mail is easy to find.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+A full inbox isn't only ugly. The message from the bank is in there too, under forty offers. When you stop reading carefully, you miss the real one, or you believe a fake one.
+
+Do these four things in order. Each one makes the next one smaller.
+
+## 1. Stop the newsletters
+
+Gmail keeps a list of everyone who sends you regular mail.
+
+1. On your computer, open Gmail.
+2. On the left, click **More**, then **Manage subscriptions**.
+3. Next to a sender you no longer read, click **Unsubscribe**.
+
+Gmail asks the sender to take you off the list. That can take a few days. Until then, new mail from that sender goes to Spam. Some senders make you finish on their own website.
+
+<Callout type="warn">
+Unsubscribe only from senders you know. If a message looks fake, don't touch any link in it, not even “unsubscribe”. Report it as spam.
+</Callout>
+
+## 2. Block who won't stop
+
+Open a message from the sender. At the top right, click the three dots next to Reply, then **Block**. All their future mail goes to Spam.
+
+Blocking isn't the same as unsubscribing. You stay on their list. You just don't see the mail in your inbox.
+
+## 3. Make a few labels
+
+A <Term k="label" /> is a name that you put on messages. It isn't a folder: one message can have two labels, and it can still be in your inbox.
+
+1. In Gmail on your computer, find **Labels** on the left. Next to it, click **Create new label**.
+2. Enter a name, for example Bills.
+3. Click **Create**.
+
+Start with three: Bills, Family, Travel. With twenty labels you will stop using them.
+
+<Callout type="warn">
+When you delete a message, it is gone from every label and from the inbox. A label isn't a second copy.
+</Callout>
+
+## 4. Let a filter do the work
+
+A <Term k="filter" /> looks at new mail and does what you told it to.
+
+<Fig id="sorting" />
+
+1. Tick the box next to a message, for example your electricity bill.
+2. At the top, click the three dots, then **Filter messages like these**.
+3. Check what the filter looks for. Usually it is the sender's address.
+4. Click **Create filter**.
+5. Choose what should happen: apply the label Bills. Then click **Create filter** again.
+
+You can change or delete filters later. Click **Settings**, then **See all settings**, then **Filters and Blocked Addresses**.
+
+<Callout type="ok">
+The next bill arrives with its label already on it. Click the label on the left, and you see all bills together.
+</Callout>
+
+Be careful with filters that delete or forward. A filter keeps running long after you forget it. If mail goes missing, look at your filters first.
+
+## If the mailbox is full
+
+Mail stops arriving when your storage is full. See [Make room when storage is full](/en/howto/storage-full/).
+
+<Quiz
+  q="You blocked a shop. Are you still on its mailing list?"
+  options={["No. Blocking removes you from the list", "Yes. The mail still comes, but it goes to Spam"]}
+  answer={2}
+  why="Blocking happens in your mailbox. Only unsubscribing asks the sender to stop."
+/>
+
+<Checkpoint id="guide-2" items={["You unsubscribed from at least five senders", "You have two or three labels, not twenty", "One filter puts a label on mail that matters", "You know where the list of your filters is"]} />

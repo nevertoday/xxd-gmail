@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 3
+checked: "2026-12-22"
+tldr: Go through the security page once from top to bottom, and run Security Checkup at the end.
+description: What each setting on the Google Account security page does, which ones to turn on first, and what to check twice a year.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Most people see the security page for the first time after something bad has happened. In a panic, every word on it looks alarming. Walk through it once on a quiet day, and you will know what is normal.
+
+If you have done [Lock it, and add ways back in](/en/start/2-lock-it/), most of the work is behind you. Here you learn what each part is for.
+
+Open `myaccount.google.com` and select **Security & sign-in**.
+
+## How you sign in to Google
+
+| Setting | What it is for |
+| --- | --- |
+| Password | The first proof. Long, and used nowhere else |
+| 2-Step Verification | Asks for a second proof after the password |
+| Passkeys and security keys | Sign in by unlocking your own device |
+| Recovery phone | Google can send you a code or a warning |
+| Recovery email | Google can reach you when Gmail is closed to you |
+| Recovery contacts | People who can confirm that it is you |
+
+You may not see all of these. Google says some depend on your region, your account or your device.
+
+## Not all second steps are equally strong
+
+Any second step is better than none. But they are not the same:
+
+- <strong>Strongest: a passkey or a hardware security key.</strong> A fake page can't steal it.
+- <strong>Good: a <Term k="google-prompt" /> on your phone.</strong> It shows the device and the place of the person signing in. Read it before you tap.
+- <strong>Weaker: a code by text or call.</strong> Google says these can be attacked through your phone number. Use it if you have nothing better.
+- <strong>For emergencies: <Term k="backup-codes" /> on paper.</strong>
+
+Have two that don't depend on the same phone.
+
+## Recent security events
+
+This list shows sign-ins and changes, such as a new recovery phone. For each one ask: was that me? If not, select **No, it wasn't me** and follow the steps.
+
+## Your devices
+
+Here you see where your account is signed in, or was signed in during the last few weeks. One phone may appear several times. That is normal, because each browser or app counts as its own <Term k="session" />. More in [See who has signed in to your account](/en/howto/who-signed-in/).
+
+## Apps and sites from other companies
+
+Every <Term k="linked-app" /> is one more door. Close the ones you don't use. More in [Remove apps that can reach your account](/en/howto/third-party/).
+
+## Finish with Security Checkup
+
+Go to `myaccount.google.com/security-checkup`. Google looks at your settings and tells you what to fix. The colour says how serious it is:
+
+- blue is a tip
+- yellow is important
+- red is urgent
+- a green shield means that nothing needs doing now
+
+<Callout type="tip">
+Put a date in your calendar twice a year, for example when the clocks change. Ask three questions: is the phone number still mine, can I still open the recovery email, and where are my backup codes?
+</Callout>
+
+## If you see a warning
+
+Google can switch off a sign-in method that looks suspicious, and warn you. You then have 30 days to say that it was you who added it. After that it is removed. So read these warnings, but don't use the link in the message. Open `myaccount.google.com` yourself.
+
+If something here is not yours, go straight to [Take back an account someone else got into](/en/howto/hacked/).
+
+<Quiz
+  q="Your only second step is a prompt on your phone. What should you add first?"
+  options={["A text code to the same phone", "Backup codes on paper", "A longer password"]}
+  answer={2}
+  why="A text code needs the same phone. When it is lost, both are gone. The paper is somewhere else."
+/>
+
+<Checkpoint id="guide-3" items={["You have two second steps that don't depend on the same phone", "You know every device in the list", "Security Checkup shows nothing yellow or red", "The next check is in your calendar"]} />

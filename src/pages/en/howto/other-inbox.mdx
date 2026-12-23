@@ -1,0 +1,82 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: other-inbox
+checked: "2026-12-22"
+for: anyone who reads a Yahoo, Outlook or other mailbox inside Gmail in a browser
+tldr: Gmail on the web stops collecting mail from other providers in January 2027. Set up forwarding at the other provider, or use the Gmail app.
+description: What ends in January 2027 with Gmailify and POP, what is not affected, and how to keep getting mail from your other address.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+No error message will ring a bell. The mail from your other address just stops appearing in Gmail, and you may think that nobody is writing.
+
+## What ends
+
+In January 2027 Google removes two things from Gmail:
+
+- <strong>“Check mail from other accounts”.</strong> Gmail on the web fetched mail from another provider for you. The technical name is POP.
+- <strong>Gmailify.</strong> It gave a mailbox at another provider some Gmail features, such as spam protection.
+
+New set-ups are already closed. Existing ones work until the end.
+
+## What doesn't change
+
+- Messages that were already collected stay in Gmail.
+- “Send mail as” stays. You can go on sending from your other address.
+- Other mail apps, such as Outlook, Apple Mail or Thunderbird, can still open your Gmail.
+- The Gmail app on Android, iPhone and iPad can still show your other mailbox.
+- The one-time import of old mail is still there.
+
+Google had planned to end “Send mail as” for other providers too. In December 2026 it changed that plan. Older articles may still say the opposite.
+
+## Does it affect you?
+
+1. Open Gmail on a computer.
+2. Click **Settings**, then **See all settings**.
+3. Open **Accounts and import**.
+4. Look at **Check mail from other accounts**.
+
+If an address is listed there, you need to act. If it's empty, you have nothing to do.
+
+## Choose what to do instead
+
+<Fig id="other-inbox" />
+
+<strong>You want everything in one inbox.</strong> Set up forwarding at the other provider. Look for “Forwarding” in its settings, and enter your Gmail address.
+
+<strong>You mostly read on the phone.</strong> Add the other mailbox to the Gmail app: tap your picture at the top right, then **Add another account**. You can see all mail together under **All inboxes**.
+
+<strong>You don't mind two places.</strong> Open the website or the app of the other provider.
+
+With forwarding, the two mailboxes don't know about each other. If you delete a message in Gmail, it stays in the other one. So look in there now and then, or it will fill up.
+
+<Callout type="ok">
+Write to your other address from a friend's phone or another account. The message appears where you now expect it.
+</Callout>
+
+## Questions people ask
+
+<Q q="Is my own Gmail address affected?">
+
+No. Mail to your @gmail.com address arrives as before. This is only about mail from other providers.
+
+</Q>
+
+<Q q="My provider doesn't offer forwarding.">
+
+Then add that mailbox to the Gmail app on your phone. On a computer, use the provider's own website or a mail program.
+
+</Q>
+
+<Quiz
+  q="You read your Yahoo mail in the Gmail app on your phone. What happens in January 2027?"
+  options={["It stops", "It goes on working", "You must create a new Yahoo address"]}
+  answer={2}
+  why="The end is about Gmail in a web browser. The app connects in another way, and Google says that stays. Special Gmailify features, such as Gmail's spam protection, no longer apply to that mailbox."
+/>
+
+<Checkpoint id="other-inbox" items={["You looked at “Check mail from other accounts”", "You chose one of the three ways", "A test message to your other address reached you"]} />

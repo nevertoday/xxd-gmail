@@ -1,0 +1,80 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: storage-full
+checked: "2026-12-22"
+for: anyone who sees “storage full”, or whose mail stopped
+tldr: Empty Trash and Spam first. Then look for big attachments, videos and phone backups.
+description: Why Gmail stops when Google storage is full, how to free space quickly without losing what matters, and how to keep it free.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+When your storage is full, Gmail doesn't only get slow. You can't send, and messages to you go back to the sender. The invitation or the invoice never arrives, and nobody tells you.
+
+## Your mail may not be the problem
+
+Gmail, Drive and Photos share one space. Phone backups count too, and on Android also WhatsApp backups. So a few long videos can stop your mail.
+
+Go to `one.google.com/storage/management` to see how much you have, and what uses it.
+
+## Free some space now
+
+1. In Gmail on a computer, open **Trash** on the left. Click **Empty Trash now**.
+2. Open **Spam**. Click **Delete all spam messages now**.
+3. Empty the trash in Drive and in Photos too, if you use them.
+
+Things in Trash still use space until they are gone for good. Look through them before you empty it.
+
+<Callout type="warn">
+After this you can't get them back. If you aren't sure about something, download it first.
+</Callout>
+
+## Find the big things
+
+Type one of these into the search box in Gmail:
+
+| Search | Finds |
+| --- | --- |
+| `has:attachment larger:10M` | mail with large attachments |
+| `older_than:2y has:attachment` | mail with attachments, older than two years |
+
+Delete what you don't need, then empty Trash again.
+
+In Drive, select **Storage** on the left. Files are listed with the biggest first. For Photos, look for long videos and screenshots.
+
+On Android, WhatsApp backups can be large. In WhatsApp, turn off **Include videos** in the chat backup settings. Change this first. If you only delete the backup, the next one will be just as big.
+
+<Callout type="ok">
+The number on the storage page goes down. Google says it can take 48 to 72 hours after you delete many files at once.
+</Callout>
+
+## If you leave it full
+
+If you stay above the limit for two years, Google may delete your content in Gmail, Drive and Photos. It says it will tell you at least three months before. Those messages go to an account that you may not be reading, so don't wait for them.
+
+You can also buy more space. The prices differ by country and change, so look at `one.google.com`. Clean up first. Many people find that they don't need more.
+
+## Questions people ask
+
+<Q q="Are the messages that came back lost?">
+
+For you, yes. The senders got a notice that the message didn't arrive. Ask the important ones to send it again.
+
+</Q>
+
+<Q q="I cleaned up, and it filled again at once.">
+
+Then something is still being backed up by itself, usually photos or videos from the phone. Look at the backup settings before you delete more. Google explains the rules on [its page about storage](https://support.google.com/googleone/answer/9312312).
+
+</Q>
+
+<Quiz
+  q="You deleted 500 large emails, and the storage is still full. What did you probably forget?"
+  options={["To restart the phone", "To empty Trash", "To change the password"]}
+  answer={2}
+  why="Deleted mail moves to Trash and still uses space there. After emptying it, give Google some time to count again."
+/>
+
+<Checkpoint id="storage-full" items={["Trash and Spam are empty", "You know what uses the most space", "Mail arrives again. You tested it by writing to yourself"]} />

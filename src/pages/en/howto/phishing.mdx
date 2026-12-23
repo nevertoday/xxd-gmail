@@ -1,0 +1,60 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phishing
+checked: "2026-12-22"
+for: anyone who gets a message that worries them
+tldr: Don't use the link in the message. Open the site yourself and look there.
+description: Four things to check in a suspicious email, one habit that protects you even when you miss them, and what to do if you already clicked.
+---
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+A good fake looks exactly like the real thing. So don't rely on spelling mistakes or bad pictures. Rely on a habit that works even when the fake is perfect.
+
+## The habit
+
+<mark>Never enter a password on a page that a message brought you to.</mark> Close the message. Type the address of the site yourself, or open its app. If there is a real problem, you will see it there.
+
+For a message that seems to come from Google, go to `myaccount.google.com/notifications`. Real security notices are listed on that page.
+
+## Four things to look at
+
+<Fig id="fake-mail" />
+
+1. <strong>Who really sent it?</strong> Look at the full address, not only the name.
+2. <strong>Does it hurry you?</strong> “Today”, “final notice”, “your account will be closed”.
+3. <strong>What does it want?</strong> A password, a code, a card number, a payment or a download.
+4. <strong>Where does the link go?</strong> On a computer, hold the pointer over it without clicking. On a phone, don't try. Use the habit above.
+
+One of these is a reason to stop. But a message that passes all four can still be fake.
+
+## It comes from someone you know
+
+Then their account may be in someone else's hands. If a friend suddenly needs money or a code, call them on the number you already have. Don't reply to the message.
+
+## Report it
+
+1. In Gmail on a computer, open the message.
+2. Next to Reply, click the three dots.
+3. Click **Report phishing**.
+
+Google gets a copy of the message and uses it to protect others. For ordinary advertising you never asked for, **Report spam** is enough.
+
+## You already clicked
+
+- <strong>You only looked.</strong> Close the page. Don't download or allow anything.
+- <strong>You entered your password.</strong> Change it now, on the real site. Then read [Take back an account someone else got into](/en/howto/hacked/).
+- <strong>You gave a code or tapped Yes on a prompt.</strong> Someone may be in your account right now. Sign out unknown devices first, then change the password.
+- <strong>You gave card details.</strong> Call your bank, on the number printed on the card.
+
+You don't have to be ashamed. These messages are made by people who do it all day.
+
+<Quiz
+  q="An email from “Google” says that your account will be closed today. The logo is right and the language is perfect. What do you do?"
+  options={["Click the button, because it looks real", "Reply and ask if it is real", "Close it, and open myaccount.google.com yourself"]}
+  answer={3}
+  why="Anyone can copy a logo. If something is wrong with your account, you will also see it when you go there yourself."
+/>
+
+<Checkpoint id="phishing" items={["You can see the full address of a sender", "You know where Google lists its real security notices", "You open sites yourself instead of using links in messages"]} />

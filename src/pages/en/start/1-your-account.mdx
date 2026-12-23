@@ -3,23 +3,93 @@ layout: "@/layouts/Lesson.astro"
 lesson: 1
 checked: "2026-12-22"
 tldr: Open Google's own sign-up page, choose a personal account, and pick a name you can keep.
-description: "Lesson one: create a Google Account with a Gmail address, on Google's own page."
+description: "Lesson one: create a Google Account with a Gmail address on Google's own page, and learn what the account is for."
 ---
 import Callout from "@/components/Callout.astro";
 import Term from "@/components/Term.astro";
 import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
 import Checkpoint from "@/components/Checkpoint.astro";
 
-When you sign up for Gmail, you create a <Term k="google-account" />. The address and the account come together.
+Many people have a Gmail address that someone else made for them: a shop assistant, a child, a friend. Then one day Google asks a question that only that person can answer. This lesson gives you an account that you made yourself, with details that are yours.
+
+Have these ready:
+
+- your own mobile phone
+- another email address that you can open, if you have one
+- a pen and paper
+
+## First, two names for two things
+
+Google says it plainly: a Gmail account and a Google Account are separate things. The <Term k="google-account" /> is what you sign in to. Gmail is one service you can use with it.
+
+When you sign up for a Gmail address, you get both at once. That is why people mix them up.
 
 <Fig id="one-account" />
 
-## Sign up
+## Create the account
 
-Go to the [Google Account sign-in page](https://accounts.google.com/), select **Create account**, and choose **For my personal use**. Then follow the steps on the screen.
+1. If you are already signed in to a Google Account on this device, sign out first.
+2. Type `accounts.google.com` into the browser yourself. Don't start from a link in a message or an ad.
+3. Select **Create account**, then **For my personal use**.
+4. Enter your name, your birthday and the other details it asks for. Give your real ones. Google says accurate details help keep the account secure.
+5. Choose your address. Take one that Google suggests, or make your own.
+6. Choose a password and follow the steps to the end.
 
-<Callout type="ok">
-Your new address, ending in `@gmail.com`.
+Google may ask you to confirm a phone number on the way. That is normal. If your number is refused, read [Get past a phone number that is refused](/en/howto/phone-verify-fails/).
+
+## Choose an address you can say out loud
+
+You will give this address to a bank, a doctor and a school. Keep it short and calm. Your name with a number is fine.
+
+- It has 6 to 30 characters: letters, numbers and dots.
+- Dots don't matter. `yourname@gmail.com` and `your.name@gmail.com` are the same address, and both reach you.
+- If a name is refused, it may be in use, too close to an existing one, or deleted by someone in the past. Pick another.
+
+<Callout type="warn">
+Don't put your birth year or your phone number in the address. Everyone you write to will see it.
 </Callout>
 
-<Checkpoint id="lesson-1" items={["You have a Gmail address", "You know it is also the name of your Google Account"]} />
+## Choose a password that you use nowhere else
+
+If you use one password in two places, a leak at a small shop opens your mail too. Make it at least 12 characters long. A few words that mean something only to you are easier to remember than a jumble.
+
+You can write it down. Keep the paper somewhere locked, not on the desk.
+
+## See the result
+
+Open `mail.google.com`. Then select your picture or initial at the top right.
+
+<Callout type="ok">
+Your inbox, and your new address ending in `@gmail.com` next to your name. This address is your Google Account email.
+</Callout>
+
+<Quiz
+  q="You delete the Gmail app from your phone. What happens to your Google Account?"
+  options={["It is deleted too", "Nothing. The account is still there", "It is locked until you install the app again"]}
+  answer={2}
+  why="The app is only a window onto your mail. The account is with Google. You can open it from any browser."
+/>
+
+## If you get stuck
+
+<Q q="I already have a Gmail address. Do I need a new one?">
+
+No, if you can sign in to it yourself and you set the password. Use that account for all three lessons. If someone else made it, change the password first, and check the recovery details in lesson 2.
+
+</Q>
+
+<Q q="Can I use an address that isn't Gmail?">
+
+Yes. You can create a Google Account with an email address you already have. You then have a Google Account without Gmail. For these lessons, choose a Gmail address.
+
+</Q>
+
+<Q q="How old do I have to be?">
+
+In most countries, 13. In some it is higher. Google keeps [a list by country](https://support.google.com/accounts/answer/1350409). For a younger child, a parent can create an account with Family Link.
+
+</Q>
+
+<Checkpoint id="lesson-1" items={["You can open your inbox at <code>mail.google.com</code>", "You chose the password yourself, and you use it nowhere else", "You can explain the difference between Gmail and a Google Account"]} />

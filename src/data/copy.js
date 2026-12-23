@@ -69,5 +69,5 @@ export const COPY = {
     privacy: "Never post your password, codes, phone number or full email address. Cover them in screenshots too.",
   },
   // 分享大图上的字：标题第一行、划线的第二行、副标题
-  og: { l1: "Get your own Gmail,", l2: "and keep it yours", sub: "Three lessons · 14 how-tos · plain words" },
+  og: { l1: "Get your own Gmail,", l2: "and keep it yours", sub: "Three short lessons, in plain words" },
 };

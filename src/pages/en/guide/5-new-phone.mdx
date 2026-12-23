@@ -1,0 +1,63 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 5
+checked: "2026-12-22"
+tldr: Set up the new phone or number while the old one still works, wait a week, and only then let the old one go.
+description: The safe order for changing your phone or your phone number without getting locked out of your Google Account.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+The usual story goes like this. Someone sells the old phone, puts a new SIM into the new one, and opens Gmail. Google sends the code to the old number. That number now belongs to nobody, or to a stranger.
+
+It is only the order that is wrong. <mark>The old one goes last.</mark>
+
+<Fig id="new-phone" />
+
+## You get a new phone and keep the number
+
+1. <strong>Find your <Term k="backup-codes" />.</strong> If you can't, create a new set now.
+2. <strong>Sign in on the new phone</strong> while the old one is still next to you. A <Term k="google-prompt" /> may appear on the old one. Tap **Yes**.
+3. <strong>Move your authenticator app</strong>, if you use one. Check on the new phone that it shows codes before you erase the old one.
+4. <strong>Create a <Term k="passkey" /> on the new phone.</strong> It may take up to 7 days before you can sign in with it.
+5. <strong>Test it.</strong> On a computer, open a private window and sign in with the help of the new phone.
+6. <strong>Sign the old phone out.</strong> Go to `google.com/devices`, choose the old phone and select **Sign out**. If it appears more than once, sign out of each one.
+7. <strong>Erase the old phone</strong>, then sell it or give it away.
+
+## You get a new number
+
+Start while the old SIM still works. Your number can be stored in several places, and changing one doesn't change the others:
+
+1. <strong>Recovery phone.</strong> In **Security & sign-in**, select **Recovery phone** and edit it.
+2. <strong>2-Step Verification.</strong> On the same page, open it and change the number there too.
+3. <strong>Personal info.</strong> Select **Phone** and see which other Google services use the old number.
+4. <strong>Other companies.</strong> Your bank, your messages app and your shops have the old number too. Google can't change it there.
+
+<Callout type="warn">
+Google may need up to 7 days before it trusts a new number. During that week it may still send codes to the old one. Keep the old SIM working for at least a week or two.
+</Callout>
+
+If you have a passkey or a security key that Google already trusts, you may be able to shorten the wait. Go to `myaccount.google.com/security`, open the new method, and look for **Approve**.
+
+## You are going abroad
+
+- Will your number receive text messages there? Ask your phone company.
+- Prompts need internet on the phone. Backup codes need nothing.
+- Take the codes with you, but not in the same bag as the phone.
+- A sign-in from a new place can lead to extra questions. Stay signed in on the phone you take with you.
+
+## The old phone is already gone
+
+Then read [Sign in when your phone is lost](/en/howto/lost-2sv-phone/).
+
+<Quiz
+  q="Your new SIM arrives today. When should you cancel the old one?"
+  options={["Today, so that you don't pay twice", "After you have changed the number everywhere, tested it, and waited a week or two"]}
+  answer={2}
+  why="Google may send codes to the old number for up to 7 days after a change. Two weeks of an old SIM cost less than a lost account."
+/>
+
+<Checkpoint id="guide-5" items={["You signed in with the new phone before you let the old one go", "The number is changed in Recovery phone and in 2-Step Verification", "The old phone no longer appears as signed in", "You know where your backup codes are"]} />

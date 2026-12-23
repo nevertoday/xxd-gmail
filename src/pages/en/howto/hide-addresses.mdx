@@ -7,14 +7,69 @@ tldr: Put the addresses in Bcc, not in To or Cc.
 description: Use Bcc so that people who get the same message don't see each other's addresses.
 ---
 import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
 import Checkpoint from "@/components/Checkpoint.astro";
 
-When you put twenty people in **To**, you give each of them the other nineteen addresses.
+When you put twenty people in **To**, you give each of them the other nineteen addresses. One of them answers everybody, another one saves the list. You can't take it back.
+
+<Fig id="to-or-bcc" />
 
 ## Use Bcc
 
+1. In Gmail, click **Compose**.
+2. In the **To** field, enter your own address.
+3. Open the **Bcc** field. It is next to To and Cc.
+4. Enter the other addresses in **Bcc**, with a comma between them.
+5. Look once more at **To** and **Cc**. Only your own address should be there.
+6. Write your message and click **Send**.
+
 <Callout type="ok">
-Each person sees the message, but not the list.
+Open the message in your Sent folder. Your own address is in To. Everyone else is in Bcc.
 </Callout>
 
-<Checkpoint id="hide-addresses" items={["The addresses are in Bcc"]} />
+## Who sees what
+
+| Field | Who can see the people in it |
+| --- | --- |
+| To | everyone who gets the message |
+| Cc | everyone who gets the message |
+| Bcc | only you. People in Bcc don't see each other |
+
+Someone in Bcc does see the people in To and Cc. If someone answers with “Reply all”, the people in Bcc don't get that answer.
+
+## Say why
+
+A message where the reader can't see their own address looks like advertising. Start with one line: “I am writing to all parents of class 4b. The addresses are in Bcc, so that they stay private.”
+
+## You sent it wrong
+
+Right after you click **Send**, Gmail shows **Undo** at the bottom of the screen for some seconds. You can make this time longer: click **Settings**, then **See all settings**, and find **Undo Send**.
+
+After that, a message can't be called back.
+
+## If you do this often
+
+Gmail limits how many people you can write to in a day. The current numbers are on [Google's page about sending limits](https://support.google.com/mail/answer/22839). For a group that you write to again and again, a Google Group is a better tool.
+
+<Callout type="no">
+Don't use this for advertising to people who never asked for it. Gmail's rules forbid it, and your account can be limited or closed.
+</Callout>
+
+## Questions people ask
+
+<Q q="Can people find out that others got the message too?">
+
+They can't see the names in Bcc. But your text may give it away, for example with “Dear all”. In Gmail, a person in Bcc can see that they were added in Bcc.
+
+</Q>
+
+<Quiz
+  q="Someone in Bcc clicks “Reply all”. Who gets the answer?"
+  options={["Everyone in Bcc", "You, and the people in To and Cc"]}
+  answer={2}
+  why="They can't see the others in Bcc, so their answer can't go there."
+/>
+
+<Checkpoint id="hide-addresses" items={["Only your own address is in To", "Everyone else is in Bcc", "Your first line says why the reader got the message"]} />

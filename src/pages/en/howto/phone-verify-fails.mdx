@@ -1,0 +1,68 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phone-verify-fails
+checked: "2026-12-22"
+for: anyone stuck at the phone check
+tldr: Read the exact message. No code means wait or choose a call. A refused number means you need a different real number.
+description: What Google's phone verification messages mean, what Google suggests, and why rented numbers are a trap.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+If you try again and again in a hurry, you only collect more error messages. The words on the screen tell you which of three problems you have.
+
+## No code arrives
+
+Google says that messages can be late in crowded places or when a phone company has problems.
+
+1. Wait a few minutes.
+2. Check that the phone has a signal and that the number is typed correctly, with the right country.
+3. Choose the call instead of the text. A call also works with a home phone number.
+4. If you asked for several codes, use only the newest one.
+
+## “This phone number cannot be used for verification”
+
+The number itself isn't accepted. Google limits how many accounts one number can create. It doesn't say what the limit is.
+
+Trying the same number again doesn't help. You need a different one.
+
+## “This phone number has been used too many times for verification”
+
+This is a similar limit. Here it is about how often a number was used for checks. A number that you got recently may have been used a lot by the person who had it before you.
+
+## Which other number can you use?
+
+Google's own advice is to use a different number, for example from a family member or a friend. If you do:
+
+- Ask the person first, and sit next to them. The code comes to their phone.
+- Use the number only for this one check.
+- Afterwards, make sure that it isn't your <strong>recovery phone</strong>. That should be a number that belongs only to you. Look in **Security & sign-in**, under **Recovery phone**.
+
+<Callout type="no">
+Don't use a website that rents out numbers for codes, and don't buy a finished account. You share that number with strangers. The next code for your account may go to one of them.
+</Callout>
+
+## Do you need a new account at all?
+
+If you have ever used Gmail, YouTube or an Android phone with an app store, you may already have an account. Getting back into it is often better than making another. Start with [Get back in after forgetting your password](/en/howto/forgot-password/).
+
+<Callout type="ok">
+The code is accepted and the form goes on to the next step.
+</Callout>
+
+## Questions people ask
+
+<Q q="Can Google support switch off the phone check for me?">
+
+Google's help page offers no way to skip it. Be careful with anyone who says they can do it for you.
+
+</Q>
+
+<Q q="It shows a QR code instead of sending a text. Is that real?">
+
+It can be. Google says that in certain cases you have to scan a QR code with your phone to verify a number. Do it only on a page that you opened yourself at `accounts.google.com`.
+
+</Q>
+
+<Checkpoint id="phone-verify-fails" items={["You know which of the three messages you got", "The number you used belongs to you, or to someone who agreed", "Your recovery phone is your own number"]} />

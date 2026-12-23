@@ -1,0 +1,71 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 1
+checked: "2026-12-22"
+tldr: Give your real details, choose the address with care, and use a phone number that you will still have next year.
+description: What each question on Google's sign-up form is for, what Google says about phone numbers, and how to keep the new account.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+A sign-up form feels like something to get past quickly. But the details you give today are the details Google will ask about on the day you are locked out. An invented birthday is easy to type and hard to remember.
+
+If you have never created an account, start with [Create your own account](/en/start/1-your-account/). This page explains the reasons behind the form.
+
+<Fig id="signup" />
+
+## Which type of account
+
+- **For my personal use**: for you. This guide is about this one.
+- **For my child**: a parent creates and manages it.
+- **For work or business**: Google points to a paid product, Google Workspace, that may suit a business better.
+
+Each country has a minimum age for managing your own account. See [Google's list](https://support.google.com/accounts/answer/1350409).
+
+## The address
+
+Your address will be on forms for years. Google sets a few limits:
+
+- 6 to 30 characters, with letters, numbers and dots
+- no dashes, underscores or plus signs
+- not two dots in a row, and no dot at the beginning or the end
+
+If the name you want is taken, don't wait for it. Google doesn't give out a name that somebody used and deleted.
+
+You may be able to change the address later, but not every account can. Read [Change your @gmail.com address](/en/howto/change-address/). It is better to choose well now.
+
+## The phone number
+
+Google's help pages say two things that seem to disagree. Both are true:
+
+- On the sign-up form, adding a phone number is described as optional.
+- Sometimes Google requires a phone check before you can create an account or sign in. It says this is to stop spammers and to confirm that you are a real person.
+
+So the form may let you skip it, or it may not. That is Google's decision, not yours.
+
+If Google asks, it sends a code by text or by call. Your phone company may charge for it like a normal message or call. In some cases you scan a QR code with your phone instead.
+
+<Callout type="no">
+Don't use websites that lend you a phone number for one code. Someone else gets that number after you. If Google ever sends a code to it again, that person receives it, not you.
+</Callout>
+
+One number can't be used for an unlimited number of accounts. Google limits this and doesn't publish the number. If yours is refused, see [Get past a phone number that is refused](/en/howto/phone-verify-fails/).
+
+## Don't pretend to be somewhere else
+
+Some guides tell you to hide your location or give a foreign address so that sign-up goes more smoothly. This makes trouble later. When you are locked out, Google advises you to try from a place where you usually sign in. If your account has only ever seen a pretend place, you can't go there.
+
+## Right after sign-up
+
+An account with only a password is not finished. Do [Lock it, and add ways back in](/en/start/2-lock-it/) on the same day. Some of the protections take up to a week before they count.
+
+<Quiz
+  q="Which phone number should you use as your recovery phone?"
+  options={["Any number that can receive a code today", "Your own mobile number, which you use every day", "Your employer's number, because it never changes"]}
+  answer={2}
+  why="You will need it on a bad day, maybe years from now. It has to be in your hand then."
+/>
+
+<Checkpoint id="guide-1" items={["The name and birthday in the account are ones you can still give in five years", "The phone number is your own", "You know why Google may ask for a phone check"]} />
