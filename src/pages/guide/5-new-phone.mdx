@@ -1,0 +1,63 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 5
+checked: "2026-12-22"
+tldr: 先在旧手机或旧号码还能用的时候把新的设置好，等上一周，然后再放弃旧的。
+description: 更换手机或手机号的安全顺序，以免无法登录你的 Google 账号。
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+常见的情况是这样的。有人把旧手机卖了，往新手机里装了一张新 SIM 卡，然后打开 Gmail。Google 把验证码发到了旧号码上。而那个号码现在已经没人用了，或者已经归了陌生人。
+
+只是顺序不对。<mark>旧的留到最后。</mark>
+
+<Fig id="new-phone" />
+
+## 换了新手机，保留原号码
+
+1. <strong>找到你的<Term k="backup-codes" text="备用验证码" />。</strong>如果找不到，现在就生成一组新的。
+2. <strong>在新手机上登录</strong>，这时旧手机还在你手边。旧手机上可能会弹出 <Term k="google-prompt" text="Google 提示" />。点一下**是**。
+3. <strong>转移你的身份验证器应用</strong>（如果你在用的话）。先在新手机上确认它能显示验证码，然后再清空旧手机。
+4. <strong>在新手机上创建一个<Term k="passkey" text="通行密钥" />。</strong>可能要等最多 7 天，之后才能用它登录。
+5. <strong>测试一下。</strong>在电脑上打开一个无痕窗口，借助新手机登录。
+6. <strong>让旧手机退出账号。</strong>前往 `google.com/devices`，选中旧手机，再选择**退出账号**。如果它出现不止一次，把每一个都退出账号。
+7. <strong>清空旧手机</strong>，然后再卖掉或送人。
+
+## 换了新号码
+
+趁旧 SIM 卡还能用的时候就开始操作。你的手机号可能会保存在好几个地方，改了其中一处，其他地方不会跟着变：
+
+1. <strong>辅助电话号码。</strong>在**安全性与登录**里，选择**辅助电话号码**并修改。
+2. <strong>两步验证。</strong>在同一个页面里，打开它，把那里的号码也改掉。
+3. <strong>个人信息。</strong>选择**电话**，看看还有哪些 Google 服务在用旧号码。
+4. <strong>其他公司。</strong>你的银行、消息应用和商店也都有这个旧号码。Google 改不了那里的号码。
+
+<Callout type="warn">
+Google 最多可能需要 7 天，才会信任新号码。在这一周里，它可能还是会把验证码发到旧号码上。旧 SIM 卡至少还要保持能用一两周。
+</Callout>
+
+如果你有 Google 已经信任的通行密钥或安全密钥，你也许能缩短等待时间。前往 `myaccount.google.com/security`，打开新的方式，找一下**批准**。
+
+## 准备出国
+
+- 你的手机号到了那边还能收到短信吗？问一下你的运营商。
+- Google 提示需要手机联网。备用验证码什么都不需要。
+- 把备用验证码带在身边，但不要和手机放在同一个包里。
+- 在新地方登录可能会遇到额外的提问。随身带的那部手机要保持登录状态。
+
+## 旧手机已经没了
+
+那就看看[手机丢了怎么登录](/howto/lost-2sv-phone/)。
+
+<Quiz
+  q="你的新 SIM 卡今天到了。旧的那张应该什么时候注销？"
+  options={["今天就注销，省得付两份钱", "把所有地方的号码都改完、测试过，并且等上一两周之后"]}
+  answer={2}
+  why="在更改后的最多 7 天内，Google 仍可能会把验证码发到旧号码上。多留两周旧 SIM 卡的费用，比丢掉一个账号的代价小得多。"
+/>
+
+<Checkpoint id="guide-5" items={["你在放弃旧手机前，已经先用新手机登录过了", "辅助电话号码和两步验证里的号码都已经改好了", "旧手机不再显示为已登录", "你知道自己的备用验证码放在哪里"]} />

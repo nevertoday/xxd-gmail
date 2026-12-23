@@ -1,0 +1,95 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 1
+checked: "2026-12-22"
+tldr: 打开 Google 自己的注册页面，选择个人账号，挑一个能一直用下去的名字。
+description: "第 1 课：在 Google 自己的页面上创建一个带 Gmail 邮箱地址的 Google 账号，并了解这个账号是用来做什么的。"
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+很多人的 Gmail 邮箱地址都是别人帮忙注册的，比如店员、孩子或朋友。后来有一天，Google 问了一个只有对方才能回答的问题。这一课会让你拥有一个自己亲手创建的账号，里面的信息也都是你自己的。
+
+请先准备好下面这些：
+
+- 你自己的手机
+- 另一个你能打开的邮箱地址（如果你有的话）
+- 纸和笔
+
+## 先分清两个名字，它们是两回事
+
+Google 说得很清楚：Gmail 账号和 Google 账号是两回事。你登录的是 <Term k="google-account" text="Google 账号" />。Gmail 是你可以用这个账号使用的一项服务。
+
+你在注册 Gmail 邮箱地址的时候，会同时拿到这两样东西。所以大家才会把它们弄混。
+
+<Fig id="one-account" />
+
+## 创建账号
+
+1. 如果你在这台设备上已经登录了某个 Google 账号，先退出登录。
+2. 自己在浏览器里输入 `accounts.google.com`。不要从消息或广告里的链接点进去。
+3. 选择**创建账号**，再选择**个人用途**。
+4. 输入你的姓名、生日以及系统要求填写的其他信息。请填真实信息。Google 说，准确的信息有助于保障账号安全。
+5. 选择你的邮箱地址。可以直接用 Google 推荐的，也可以自己起一个。
+6. 设置一个密码，然后跟着步骤一直做到完成。
+
+注册途中，Google 可能会让你验证一个手机号。这很正常。如果手机号被拒绝，请看[手机号被拒绝时怎么办](/howto/phone-verify-fails/)。
+
+## 选一个能大声念出来的邮箱地址
+
+以后你会把这个邮箱地址留给银行、医生和学校。尽量取简短、稳重一点的。用你的名字加个数字就行。
+
+- 长度在 6 到 30 个字符之间：字母、数字和点。
+- 有没有点都一样。`yourname@gmail.com` 和 `your.name@gmail.com` 是同一个地址，发到这两个地址的邮件你都能收到。
+- 如果一个名字被拒绝，可能是因为它已被使用、和已有的名字太接近，或者以前曾被别人删除过。换一个就行。
+
+<Callout type="warn">
+不要把出生年份或手机号写进邮箱地址里。你写信联系的每个人都会看到它。
+</Callout>
+
+## 设一个别处都不用的密码
+
+如果你在两个地方用同一个密码，某家小店发生信息泄露，你的邮件也会被打开。密码长度至少要有 12 个字符。用几个只有你自己明白意思的词，比一串杂乱的字符更好记。
+
+你可以把密码写下来。把纸放在上了锁的地方，别放在桌面上。
+
+## 看看结果
+
+打开 `mail.google.com`。然后选择右上角的头像或姓名首字母。
+
+<Callout type="ok">
+你的收件箱，以及名字旁边以 `@gmail.com` 结尾的新邮箱地址。这个地址就是你的 Google 账号邮箱。
+</Callout>
+
+<Quiz
+  q="你把手机上的 Gmail 应用删掉了，你的 Google 账号会怎么样？"
+  options={["它也会一起被删掉", "不会怎么样，账号还在", "账号会被锁住，直到你重新安装这个应用"]}
+  answer={2}
+  why="这个应用只是查看你邮件的一个窗口。账号本身在 Google 那边，你用任何浏览器都能打开它。"
+/>
+
+## 如果卡住了
+
+<Q q="我已经有一个 Gmail 邮箱地址了，还需要一个新的吗？">
+
+如果你能自己登录，而且密码也是你自己设的，就不需要。这三课都用那个账号就行。如果是别人帮你注册的，先改掉密码，再在第 2 课里检查找回账号的信息。
+
+</Q>
+
+<Q q="可以用不是 Gmail 的邮箱地址吗？">
+
+可以。你可以用自己已有的邮箱地址来创建一个 Google 账号。这样你就得到了一个不带 Gmail 的 Google 账号。在这几节课里，请选择 Gmail 邮箱地址。
+
+</Q>
+
+<Q q="要满多少岁才能注册？">
+
+在大多数国家/地区是 13 岁。有些地方的年龄要求更高。Google 有一份[按国家/地区列出的清单](https://support.google.com/accounts/answer/1350409)。如果孩子年龄更小，家长可以用 Family Link 来创建账号。
+
+</Q>
+
+<Checkpoint id="lesson-1" items={["你能在 <code>mail.google.com</code> 打开自己的收件箱", "密码是你自己选的，而且你在别的地方都没用过", "你能说清楚 Gmail 和 Google 账号的区别"]} />

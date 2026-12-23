@@ -21,13 +21,35 @@ People who are not technical: they read and send mail, and have never opened a s
 
 ## Names of buttons
 
-Text in **bold** is what the reader sees on the screen. Don't translate it yourself. Open the same Google help page in your language (change `hl=en` in the address, for example `hl=ja`) and use the words Google uses there. The addresses are in [SOURCES.md](./SOURCES.md). If the page isn't available in your language, keep the English.
+Text in **bold** is what the reader sees on the screen. The exact words are in the table "On-screen names" of the term list: they come from Google's help pages in your language. Copy them letter for letter, keep them bold, and build the sentence around them. Bold nothing else. A name that Google's page doesn't have in your language stays in English, with a note in the table.
+
+In ordinary sentences, use the same words as Google for the same things (see "Names of things"), inflected as the sentence needs.
+
+## Quotation marks and punctuation
+
+Write the marks of your language yourself. Never a straight " or ' in text.
+
+- zh, zh-hant, ja: 「…」, inside them 『…』, and full-width ，。：；？！（）.
+- ko “…” and ‘…’. es, pt “…”. de „…“ and ‚…‘. fr « … » with no-break spaces inside and before : ; ? !. ru «…» and „…“.
+- Apostrophes are curly: l’argent.
+- zh, zh-hant: one space between Chinese characters and Latin letters or digits.
+- Colons at the end of a label keep the style of your language.
+
+## Take extra care
+
+People lose accounts when these drift. Check each one twice.
+
+- Every number and time limit (7 days, 30 days, two years, 15 minutes, 10 codes…), and what it is counted from.
+- must, have to ≠ can, is allowed ≠ may, might ≠ should, advises. "Google says", "usually", "about", "up to", "at least", "only", "unless": keep them all.
+- recovery email, alternate email and alias are three different things. So are the recovery phone and the phone for 2-Step Verification, and backup codes and verification codes.
+- "This site is unofficial": say it as clearly as the source.
+- Titles must read one way only. If a title could be misread in your language, choose other words.
 
 ## Never change
 
 - Inline code, addresses, `{placeholders}`, the values of `id`, `k`, `type`, `answer`, `slug`, `layout`, `checked`, and `import` lines.
 - Product names: Gmail, Google, YouTube, Android, iPhone, Chrome.
-- The number and order of headings, components, list items and links.
+- The number and order of headings, components, list items and links. A line that is only `<p><mark>…</mark></p>` or `<p><strong>…</strong></p>` keeps its `<p>`.
 - `[[…]]` in text to copy: keep the brackets, translate the words inside.
 
 ## Do change

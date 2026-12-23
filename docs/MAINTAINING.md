@@ -52,7 +52,7 @@ Gmail 新手站，写给不懂技术、只会收发邮件的人。**非官方**�
 
 ## 发布
 
-域名 `gmail.xiaoxiaodong.ai`，Cloudflare Workers 静态资源，Worker 叫 `xxd-gmail-site`。还没有发布过。每次都要主人同意：
+域名 `gmail.xiaoxiaodong.ai`，Cloudflare Workers 静态资源，Worker 叫 `xxd-gmail-site`。还没有发布过。每次都要站长同意：
 
 1. `git status` 干净，`npm ci`。
 2. `node scripts/l10n.mjs export`、`npm run og`，有改动先提交。

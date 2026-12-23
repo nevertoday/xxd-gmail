@@ -1,0 +1,62 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: alias
+checked: "2026-12-22"
+for: 在购物网站注册、登记订阅邮件和申请试用的人
+tldr: 在 @ 前面加上一个加号和一个词。邮件照样能送到你这里，过滤器也能把这些邮件分类。
+description: 在 Gmail 里用带加号的邮箱地址把注册邮件分类，看出不想要的邮件是从哪里来的，并了解它做不到什么。
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+把同一个邮箱地址留给 50 个网站，后来开始收到广告，你没法分辨是哪一家把地址传出去的。给每一家留一个稍微不同的地址，邮件自己就会告诉你。
+
+## 原理是什么
+
+Gmail 会忽略加号以及加号后面的所有内容，直到 @ 为止。
+
+<Fig id="alias-parts" />
+
+如果你的邮箱地址是 `yourname@gmail.com`，发到 `yourname+shop@gmail.com` 和 `yourname+shopping@gmail.com` 的邮件也一样会送到你这里。你不需要创建这些地址。直接在表单里填一个就行。
+
+## 把邮件分类
+
+1. 在电脑上的 Gmail 里，打开搜索框里的搜索选项。
+2. 在**收件人**这一栏里，填入带加号的完整邮箱地址。
+3. 点击**创建过滤器**。
+4. 选择一个<Term k="label" text="标签" />，或者让邮件跳过收件箱。然后点击**创建过滤器**。
+
+<Callout type="ok">
+下个订单，或者申请一份订阅邮件。邮件送到时，上面就已经带有这个标签了。
+</Callout>
+
+如果有陌生人发来的广告寄到 `yourname+shop@gmail.com`，你就知道他们是从哪儿拿到这个地址的。再建一个过滤器，就能把发到这个地址的所有邮件都放进「已删除邮件」。
+
+## 它做不到什么
+
+- <strong>它没法把你藏起来。</strong>任何人都可以把加号和后面的部分删掉，看到你真正的邮箱地址。
+- <strong>有些网站会拒绝这种地址。</strong>它们的表单不接受加号。
+- <strong>它不是第二个账号。</strong>所有邮件都会送到同一个收件箱，用的也是同一个密码。
+
+<Callout type="warn">
+记下你在重要网站上用的是哪个地址。你打电话联系他们时，对方要核对的就是那个地址，一个字都不能差。至于银行，用你原本不带加号的地址。
+</Callout>
+
+## 大家常问的问题
+
+<Q q="我也能用点（.）来做这件事吗？">
+
+多加了点的邮箱地址，邮件一样能送到你这里。但像「shop」这样的词，认起来和过滤起来都要容易得多。
+
+</Q>
+
+<Q q="我可以用带加号的邮箱地址发邮件吗？">
+
+Gmail 可以用你自己的其他邮箱地址发邮件。进入**设置**，点击**查看所有设置**，再切到**账号和导入**，在「用这个地址发送邮件」下方添加这些地址。
+
+</Q>
+
+<Checkpoint id="alias" items={["你用带加号的邮箱地址完成了一次注册", "过滤器会给那些邮件贴上标签", "你的银行留的还是原本不带加号的地址"]} />

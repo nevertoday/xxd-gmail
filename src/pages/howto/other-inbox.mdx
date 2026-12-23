@@ -1,0 +1,82 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: other-inbox
+checked: "2026-12-22"
+for: 在浏览器里用 Gmail 查看 Yahoo、Outlook 或其他邮箱的人
+tldr: 2027 年 1 月起，网页版 Gmail 将停止收取其他邮箱服务商的邮件。去另一个服务商那里设置转发，或者改用 Gmail 应用。
+description: 2027 年 1 月停用 Gmailify 和 POP，停的是什么、哪些不受影响，以及怎么继续收到另一个邮箱地址的邮件。
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+你可能不会看到错误提示。另一个邮箱地址的邮件只是不再出现在 Gmail 里，你可能会以为没人给你发邮件。
+
+## 什么会停用
+
+2027 年 1 月，Google 会从 Gmail 里移除两项功能：
+
+- <strong>「查收其他账号的邮件」。</strong>网页版 Gmail 之前会帮你从另一个邮箱服务商那里取回邮件。它的技术名称叫 POP。
+- <strong>Gmailify。</strong>它能给另一个邮箱服务商的邮箱加上一些 Gmail 功能，比如垃圾邮件防护。
+
+现在已经不能新设置了。以前设置好的，在停用前还能继续用。
+
+## 什么不会变
+
+- 已经收进来的邮件会留在 Gmail 里。
+- 「用这个地址发送邮件」功能会保留。你可以继续用另一个邮箱地址发邮件。
+- Outlook、Apple Mail 或 Thunderbird 等其他邮件应用，依然可以打开你的 Gmail。
+- Android、iPhone 和 iPad 上的 Gmail 应用依然可以显示你的另一个邮箱。
+- 一次性导入旧邮件的功能还在。
+
+Google 原本还打算停掉其他服务商的「用这个地址发送邮件」功能。2026 年 12 月，Google 改变了这个计划。早期的文章可能还写着相反的说法。
+
+## 对你有影响吗？
+
+1. 在电脑上打开 Gmail。
+2. 点击**设置**，再点击**查看所有设置**。
+3. 打开**账号和导入**。
+4. 看看**查收其他账号的邮件**。
+
+如果那里列着邮箱地址，你就需要处理一下。如果那里是空的，就什么都不用做。
+
+## 选一种替代办法
+
+<Fig id="other-inbox" />
+
+<strong>你想把所有邮件都放在一个收件箱里。</strong>去另一个邮箱服务商那里设置转发。在它的设置里找「转发」，然后填上你的 Gmail 邮箱地址。
+
+<strong>你平时主要在手机上看邮件。</strong>把另一个邮箱添加到 Gmail 应用里：点一下右上角的头像，然后点**添加其他账号**。你可以在**所有收件箱**里一起查看所有邮件。
+
+<strong>你不介意分两个地方看。</strong>打开另一个服务商的网站或应用。
+
+如果用转发，两个邮箱彼此并不知道对方的情况。你在 Gmail 里删掉一封邮件，另一个邮箱里还会留着。所以要时不时进去看一眼，不然它会装满。
+
+<Callout type="ok">
+用朋友的手机或另一个账号，给你的另一个邮箱地址写一封邮件。这封邮件出现在了你刚选好的那个地方。
+</Callout>
+
+## 大家常问的问题
+
+<Q q="我自己的 Gmail 邮箱地址会受影响吗？">
+
+不会。发到你 @gmail.com 邮箱地址的邮件和以前一样照常到达。这只涉及来自其他邮箱服务商的邮件。
+
+</Q>
+
+<Q q="我的邮箱服务商不提供转发功能。">
+
+那就把那个邮箱添加到手机上的 Gmail 应用里。在电脑上，用这个服务商自己的网站，或者用邮件程序。
+
+</Q>
+
+<Quiz
+  q="你在手机的 Gmail 应用里查看 Yahoo 邮件。2027 年 1 月会发生什么？"
+  options={["它会停用", "它还能继续用", "你必须创建一个新的 Yahoo 邮箱地址"]}
+  answer={2}
+  why="这次停用针对的是网页浏览器里的 Gmail。这个应用采用的是另一种连接方式，Google 说这种方式会保留。像 Gmail 的垃圾邮件防护这类 Gmailify 专属功能，将不再适用于那个邮箱。"
+/>
+
+<Checkpoint id="other-inbox" items={["你查看了「查收其他账号的邮件」", "你选好了三种办法中的一种", "发往你另一个邮箱地址的测试邮件已经收到"]} />

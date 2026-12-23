@@ -1,0 +1,54 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 0
+checked: "2026-12-22"
+tldr: 一个账号能打开很多东西。要保护整个账号，不只是邮件。
+description: Google 账号能打开哪些东西、丢了会怎样，以及怎么查看你的账号里装着什么。
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+很多人会说：「我里面只有一些旧邮件。」可一旦账号丢了，里面的照片、联系人，还有另外 20 个网站的登录方式，都会跟着一起没了。花几分钟看看，你的账号里到底装着什么。
+
+## 一把钥匙，很多扇门
+
+你登录的就是你的 <Term k="google-account" text="Google 账号" />。它背后是 Gmail、Google 云端硬盘、Google 相册、YouTube、Google Play、Google 日历等等。
+
+<Fig id="one-account" />
+
+如果 Google 停用了这个账号，或者你无法登录，上面这些都会一起关闭。删掉账号后，你会失去里面的邮件、文件、日历和照片，还有用这个账号买过的应用和电影。
+
+## 不属于 Google 的门
+
+有两类门很容易被忽略：
+
+- <strong>带有「使用 Google 账号登录」按钮的网站。</strong>你在这些网站上没有单独的密码。没有 Google 账号，你就用不了那个按钮。
+- <strong>凭你的 Gmail 邮箱地址认出你的网站。</strong>你在那里忘了密码，网站就会把重置链接发到你的邮箱。看到你邮件的人，就能重置这些密码。
+
+这就是为什么你的邮箱密码几乎比你其他任何密码都更重要。
+
+## 看看你的账号里装着什么
+
+1. 打开 `myaccount.google.com`，选择**数据和隐私设置**。看看你在用哪些 Google 服务。
+2. 打开 `myaccount.google.com/linkedapps`。这些是其他公司关联到你账号的应用和网站。
+3. 在收件箱里搜索「密码」这个词。你看到的这些发件人，就是你的 Gmail 邮箱地址能打开的门。
+
+<Callout type="ok">
+一份比你预想中更长的清单。把清单上你最舍不得失去的三样东西写下来。
+</Callout>
+
+## 个人、工作和学校账号
+
+这份教程讲的是个人账号。如果你的邮箱地址来自公司或学校，会有管理员负责管理这个账号。对方也许能打开它，或者把它关掉。别把你的私人照片，或者只有这一份的文件放在里面。
+
+<Quiz
+  q="小偷能看到你的 Gmail 邮件，但不知道你购物网站的密码。你的购物网站账号安全吗？"
+  options={["安全，因为密码不一样", "不安全。小偷可以向购物网站申请新密码，链接会发到你的邮箱"]}
+  answer={2}
+  why="很多网站都信任你的收件箱。所以收件箱需要最好的锁。"
+/>
+
+<Checkpoint id="guide-0" items={["除了邮件之外，你能说出你的账号还能打开哪三样东西", "你已经查看了关联应用列表", "你知道自己的账号是个人账号，还是属于工作或学校"]} />

@@ -1,0 +1,87 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 4
+checked: "2026-12-22"
+tldr: Google 会根据你使用账号的地点，把你的账号关联到一个国家/地区。这和 Google Play 里的国家/地区没有关系。
+description: Google 账号所属国家/地区决定了什么、怎么查看你账号属于哪个国家/地区、怎么申请更改，以及为什么它和 Google Play 是分开的。
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+有人因为商店里没有某个应用，就去改这个国家/地区，结果什么都没变。他们改错了地方。这里有两个国家/地区，各自管不同的事。
+
+<Fig id="two-countries" />
+
+## 账号所属国家/地区决定了什么
+
+Google 会在服务条款里，把每个账号关联到一个国家或地区。它决定三件事：
+
+- 由哪家 Google 公司提供服务并处理你的数据
+- 哪一版条款适用于你
+- Google 为你遵守哪些当地规定
+
+例如，欧洲经济区和瑞士的用户由 Google Ireland Limited 提供服务。世界其他地区则是美国的 Google LLC。
+
+## Google 怎么确定所属国家/地区
+
+这个国家/地区不是你在注册表上选的。
+
+- <strong>如果是新账号</strong>，就是你创建账号的地方。
+- <strong>第一年之后</strong>，就是你通常使用 Google 的地方。也就是你过去一年里待得最久的地方。
+
+度假或出差通常不会改变它。如果你搬到了别的国家/地区，可能需要大约一年才会自己改过来。
+
+## 查看你账号所属的国家/地区
+
+1. 登录你的 Google 账号。
+2. 打开 `policies.google.com/terms`。
+3. 在顶部附近找到**国家/地区版本**。
+
+<Callout type="ok">
+一个国家/地区的名称。如果没登录，你看到的会是你此刻所在的国家/地区，所以要先登录。
+</Callout>
+
+## 申请更改
+
+如果国家/地区不对，你可以向 Google 提交申请。Google 列出了国家/地区出错的常见原因：你在边境两侧生活和工作，或者你用了隐藏你所在位置的 VPN。
+
+1. 打开 [Google 关于地区的页面](https://policies.google.com/faq)。
+2. 找到关于你的账号为什么会关联到某个地区的问题。
+3. 点击那里的链接去申请更改。你必须先登录。
+
+<Callout type="warn">
+这个表单只有登录后才能打开，所以编写本指南时没有核对过它。本页没法告诉你表单里会问什么，或者要等多久才会有答复。Google 把它叫做「申请」，所以别指望一定会同意。
+</Callout>
+
+填写你真实居住的地方。不要用 VPN 假装自己住在别的地方。这正是 Google 自己列出的国家/地区出错的原因之一。
+
+## 如果你是为了某个应用才来的
+
+那你要找的是 <strong>Google Play 国家/地区</strong>。它有自己的规则：
+
+- 你必须身在新的国家/地区，并且有那里的付款方式。
+- 每次更改之间必须至少等待 90 天。有些情况下还会有更多限制。
+- 你的 Play 余额里剩下的钱，会留在原来的国家/地区。
+- Google 家庭群组的成员不能更改它。
+
+Google 在[如何更改你的 Google Play 国家/地区](https://support.google.com/googleplay/answer/7431675)中做了说明。
+
+## 大家常问的问题
+
+<Q q="我上个月搬到了另一个国家/地区，得做点什么吗？">
+
+账号所属国家/地区这边不用。它可能会在大约一年后自己跟着改过来。如果你想早点改，就提交申请。更紧急的是你的手机号：请看[换手机或换号码之前](/guide/5-new-phone/)。
+
+</Q>
+
+<Quiz
+  q="你搬到了另一个国家/地区，商店里没有某个应用。这时起作用的是哪个国家/地区？"
+  options={["Google 账号所属国家/地区", "Google Play 所属国家/地区", "手机的语言"]}
+  answer={2}
+  why="商店看的是 Play 国家/地区。账号所属国家/地区决定的是服务条款，以及由哪家 Google 公司为你提供服务。"
+/>
+
+<Checkpoint id="guide-4" items={["你能说出这两个国家/地区各自决定什么", "你已经看过自己服务条款里的国家/地区版本", "你知道申请可能会被拒绝"]} />
