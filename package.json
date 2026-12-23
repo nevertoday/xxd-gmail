@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev --port 4551",
-    "build": "astro build && node scripts/l10n-dist.mjs && node scripts/sitemap.mjs && node scripts/search-sections.mjs && node scripts/base-links.mjs",
+    "build": "astro build && node scripts/l10n-dist.mjs && node scripts/quotes.mjs && node scripts/sitemap.mjs && node scripts/search-sections.mjs && node scripts/base-links.mjs",
     "preview": "astro preview --port 4551",
     "og": "node tools/build_og.mjs",
     "l10n": "node scripts/l10n.mjs",

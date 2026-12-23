@@ -56,6 +56,8 @@ perl -pi -e 's#^layout: \.\./\.\./\.\./(layouts/\S+)#layout: "\@/$1"#; s#"\.\./\
 
 检查点的 id 固定是 `lesson-<n>`、`guide-<n>`、How-to 的 slug，首页和侧栏的「做完了」靠它。`checked` 写成加引号的日期。
 
+引号照旧写直的（`"`、`'`），构建时 `scripts/quotes.mjs` 把英文页统一变弯，代码和要复制的话不动。其他语言的引号由译文自己写。
+
 ## 走通
 
 ```bash

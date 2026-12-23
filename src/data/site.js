@@ -1,4 +1,4 @@
-// 这个站是谁：名字、域名、端口、官方链接。换一个站照用骨架时先改这里（清单见 docs/NEW-SITE.md）。
+// 这个站是谁：名字、域名、端口、官方链接。package.json、wrangler.jsonc 要一致。
 // 要翻译的字不放这里：放 copy.js（这个站自己的话）和 ui.js（各站通用的界面字）。
 export const SITE = {
   /** 项目名。浏览器里的学习记录键名用它开头；Worker 叫 <key>-site。package.json、wrangler.jsonc 要一致，scripts/check-site.mjs 会查 */

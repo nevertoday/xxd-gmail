@@ -162,6 +162,7 @@
   @media (max-width: 640px) { .xxd-prose td:first-child, .xxd-prose th:first-child { white-space: normal; } .xxd-prose td code { overflow-wrap: anywhere; } }
   .xxd-prose .xxd-banner p { margin: 0; }
   .xxd-prose .xxd-collapse p { margin: 6px 0 0; }
+  .xxd-prose .xxd-collapse + .xxd-collapse { margin-top: 0; } /* 正文区的段距会让问题和下面那条线之间空一大截 */
 
   /* 重点标记（两种，和链接的细线、术语的虚线区分开）：
      <mark> 荧光笔：字的下半截铺一条淡黄带，一页只给最关键的一两句；
@@ -252,6 +253,9 @@
   .related__title { margin: 0 0 6px; color: var(--muted); font-size: var(--text-xs); }
   .related ul { margin: 0; padding-inline-start: 1.2em; font-size: var(--text-sm); line-height: 28px; }
   .step-head .xxd-breadcrumbs { margin-bottom: var(--space-3); }
+  /* 第一节是回目录的链接：手机上不让它被挤成「How-t」；链接自己不裁切，基线才和后面两节对齐 */
+  .xxd-breadcrumbs > li:first-child { flex: none; max-width: none; }
+  .xxd-breadcrumbs > li > a { overflow: visible; }
   a.xxd-badge { text-decoration: none; color: inherit; }
   /* 一句话长的标签（适合什么情况）放不下就折行，不裁掉 */
   .step-head__meta .xxd-badge { max-width: 100%; height: auto; min-height: 20px; padding-block: 2px; line-height: 16px; white-space: normal; overflow: visible; }

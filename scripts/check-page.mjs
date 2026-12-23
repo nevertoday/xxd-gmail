@@ -42,5 +42,6 @@ await Promise.all(files.map(async (f) => {
   links(f, body);
 }));
 if (process.argv.length <= 2) for (const f of ["wiki", "faq"]) links(`src/data/${f}.js`, readFileSync(`src/data/${f}.js`, "utf8").replace(/^\/\/.*$/gm, ""));
+for (const [id, f] of Object.entries(FIGS)) if (!f.en?.cap) bad.push(`src/data/figs.js：图「${id}」没有 cap（图下面那句说明），页面上会空着`);
 console.log(bad.length ? `✗ 正文 ${bad.length} 个问题\n  ${bad.join("\n  ")}` : `✓ 正文 ${files.length} 篇：能编译，组件、术语、图、站内链接都对`);
 process.exitCode = bad.length ? 1 : 0;

@@ -9,6 +9,7 @@ import { LANGS, LESSONS, STEPS, HOWTO_FLAT, SOURCE, t } from "./nav.js";
 import { ui, wikiFor, wikiGroupName } from "./text.js";
 import { fmt } from "../l10n/load.js";
 import { plain } from "../lib/md.js";
+import { curl } from "../lib/quotes.js";
 
 export const OG_SIZE = { width: 1280, height: 640 };
 export const siteOg = (lang) => `/og/${lang}/site.jpg`;
@@ -19,7 +20,8 @@ export const pageOg = (section, slug, lang) => `/og/${lang}/${section}/${slug}.j
 const art = createHash("sha256").update(readFileSync(join(process.cwd(), "public/favicon.svg"))).update(readFileSync(join(process.cwd(), "tools/og-art.svg"))).digest("hex").slice(0, 8);
 function langCards(lang) {
   const U = ui(lang), C = U.og;
-  const card = (path, query, copies = []) => ({ path, copies, query: { ...query, lang, brand: U.brand.name, v: art } });
+  const nice = (q) => (lang === "en" ? Object.fromEntries(Object.entries(q).map(([k, v]) => [k, curl(v)])) : q);
+  const card = (path, query, copies = []) => ({ path, copies, query: { ...nice(query), lang, brand: U.brand.name, v: art } });
   const page = (section, x, group) => card(pageOg(section, x.slug, lang), { kind: "page", title: t(x, "title", lang), one: t(x, "sum", lang), group });
   const ready = (list) => list.filter((x) => !x.todo);
   return [
