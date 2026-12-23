@@ -11,7 +11,7 @@ export const ALL_LANGS = [
   { code: "zh", name: "简体中文", html: "zh-CN", live: true },
   { code: "zh-hant", name: "繁體中文", html: "zh-Hant", live: true },
   { code: "ja", name: "日本語", html: "ja", live: true },
-  { code: "ko", name: "한국어", html: "ko", live: false },
+  { code: "ko", name: "한국어", html: "ko", live: true },
   { code: "de", name: "Deutsch", html: "de", live: true },
   { code: "fr", name: "Français", html: "fr", live: true },
   { code: "es", name: "Español", html: "es", live: true },
