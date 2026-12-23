@@ -1,0 +1,70 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: third-party
+checked: "2026-12-22"
+for: alle, die schon einmal auf „Über Google anmelden“ oder „Zulassen“ geklickt haben
+tldr: Öffne die Seite mit deinen verknüpften Apps und entferne, was du nicht nutzt oder nicht kennst.
+description: Sieh nach, welche Apps und Websites mit deinem Google-Konto verbunden sind, was jede Art von Verknüpfung bedeutet und wie du eine Verknüpfung sicher entfernst.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Vor drei Jahren hast du eine App ausprobiert, die deine E-Mails sortiert. Du hast sie am selben Tag vom Handy gelöscht. Aber die Berechtigung ist immer noch da, und die App kann deine E-Mails möglicherweise immer noch lesen. Eine App zu löschen nimmt nicht zurück, was du erlaubt hast.
+
+## Die Liste öffnen
+
+Gehe zu `myaccount.google.com/linkedapps`.
+
+Dort findest du verschiedene Arten von Verknüpfungen:
+
+| Art | Was das bedeutet |
+| --- | --- |
+| Über Google anmelden | Die Website kennt deinen Namen, deine E-Mail-Adresse und dein Bild. Du nutzt Google, um dich dort anzumelden |
+| Zugriff auf Ihr Google-Konto | Die App kann einen Teil deiner Daten nutzen, zum Beispiel deinen Kalender oder deine E-Mails |
+| Verknüpftes Konto | Google hat einen gewissen Zugriff auf dein Konto bei einem anderen Unternehmen |
+
+Die zweite Art verdient die meiste Aufmerksamkeit.
+
+## Zugriff entfernen
+
+1. Wähle **Zugriff auf Ihr Google-Konto**.
+2. Wähle eine App aus und dann **Details ansehen**. Lies, worauf sie zugreifen kann.
+3. Wenn du sie nicht brauchst, wähle **Zugriff entfernen** und bestätige.
+
+Gehe die Liste von oben nach unten durch. Frage dich bei jeder <Term k="linked-app" text="verknüpften App" />: Nutze ich sie, weiß ich, von wem sie stammt, und braucht sie das?
+
+<Callout type="warn">
+Wenn du den Zugriff entfernst, wird dadurch nicht gelöscht, was die App bereits kopiert hat. Wenn dir das wichtig ist, schreibe dem Unternehmen und bitte es, deine Daten zu löschen.
+</Callout>
+
+## Bevor du „Über Google anmelden“ entfernst
+
+Wenn du diese Verknüpfung entfernst, meldet Google dich auf dieser Website nicht mehr an. Dein Konto und deine Daten bleiben dort erhalten, aber du kommst möglicherweise nicht mehr hinein.
+
+Öffne also zuerst die Website und suche in den Einstellungen nach einer Möglichkeit, ein Passwort hinzuzufügen. Teste das Passwort. Wähle dann **„Über Google anmelden“ nicht mehr verwenden**.
+
+<Callout type="ok">
+Eine kurze Liste. Du kennst jeden Namen darauf.
+</Callout>
+
+## Wenn eine App das nächste Mal fragt
+
+Lies die Seite, bevor du **Zulassen** wählst. Eine Taschenlampen-App braucht deine E-Mails nicht. Wenn sie nach mehr fragt, als sie braucht, erlaube es nicht und suche nach einer anderen App.
+
+## Häufige Fragen
+
+<Q q="Eine App missbraucht meine Daten. Was kann ich tun?">
+
+Entferne zuerst ihren Zugriff. Auf der Detailseite der App gibt es außerdem **Diese App melden**.
+
+</Q>
+
+<Q q="Ist „Über Google anmelden“ gefährlich?">
+
+Es ist bequem, und die Website bekommt dein Google-Passwort nicht. Der Preis dafür ist, dass du von einem einzigen Konto abhängig bist. Wenn du es verlierst, verlierst du auch den Zugang zu diesen Websites.
+
+</Q>
+
+<Checkpoint id="third-party" items={["Du hast dir jede App angesehen, die Zugriff auf dein Konto hat", "Du hast die Apps entfernt, die du nicht nutzt oder nicht kennst", "Du hast vor dem Entfernen einer Verknüpfung zum Anmelden sichergestellt, dass du auf einem anderen Weg hineinkommst"]} />

@@ -1,0 +1,87 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 4
+checked: "2026-12-22"
+tldr: Google verknüpft dein Konto mit einem Land, je nachdem, wo du es nutzt. Das hat nichts mit dem Land in Google Play zu tun.
+description: Was das Land eines Google-Kontos bestimmt, wie du deines nachschaust, wie du eine Änderung beantragst und warum Google Play getrennt ist.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Menschen ändern dieses Land, weil im Store eine App fehlt, und es passiert nichts. Sie haben das Falsche geändert. Es gibt zwei Länder, und sie haben unterschiedliche Aufgaben.
+
+<Fig id="two-countries" />
+
+## Was das Land deines Kontos bestimmt
+
+Google verknüpft jedes Konto in seinen Nutzungsbedingungen mit einem Land oder einer Region. Das bestimmt drei Dinge:
+
+- welches Google-Unternehmen den Dienst bereitstellt und deine Daten verarbeitet
+- welche Version der Nutzungsbedingungen für dich gilt
+- welche lokalen Regeln Google für dich einhält
+
+Für Menschen im Europäischen Wirtschaftsraum und in der Schweiz ist zum Beispiel Google Ireland Limited zuständig. Für den Rest der Welt ist es Google LLC in den USA.
+
+## Wie Google das Land auswählt
+
+Du wählst es nicht im Registrierungsformular aus.
+
+- <strong>Bei einem neuen Konto</strong> ist es der Ort, an dem du das Konto erstellt hast.
+- <strong>Nach dem ersten Jahr</strong> ist es der Ort, an dem du Google normalerweise nutzt. Gemeint ist der Ort, an dem du im letzten Jahr die meiste Zeit verbracht hast.
+
+Ein Urlaub oder eine Geschäftsreise ändert daran normalerweise nichts. Wenn du umziehst, kann es ungefähr ein Jahr dauern, bis es sich von selbst ändert.
+
+## Nachsehen, welches Land eingestellt ist
+
+1. Melde dich in deinem Google-Konto an.
+2. Öffne `policies.google.com/terms`.
+3. Suche weit oben nach **Landesversion**.
+
+<Callout type="ok">
+Der Name eines Landes. Wenn du abgemeldet bist, siehst du das Land, in dem du dich gerade befindest. Melde dich also zuerst an.
+</Callout>
+
+## Eine Änderung beantragen
+
+Wenn das Land nicht stimmt, kannst du bei Google einen Antrag stellen. Google nennt häufige Gründe für ein falsches Land: Du wohnst und arbeitest auf zwei Seiten einer Grenze, oder du nutzt ein VPN, das versteckt, wo du bist.
+
+1. Öffne [Googles Seite zu Regionen](https://policies.google.com/faq).
+2. Suche die Frage dazu, warum dein Konto mit einer Region verknüpft ist.
+3. Folge dem Link dort, um eine Änderung zu beantragen. Du musst dich anmelden.
+
+<Callout type="warn">
+Das Formular selbst öffnet sich erst, nachdem du dich angemeldet hast. Deshalb wurde es für diesen Leitfaden nicht geprüft. Diese Seite kann dir nicht sagen, was darin gefragt wird oder wie lange eine Antwort dauert. Google nennt es einen Antrag. Verlass dich also nicht auf ein Ja.
+</Callout>
+
+Gib deinen tatsächlichen Wohnort an. Nutze kein VPN, damit es so aussieht, als würdest du woanders wohnen. Das ist einer der Gründe, die Google selbst für ein falsches Land nennt.
+
+## Wenn du wegen einer App hier bist
+
+Dann brauchst du das <strong>Land in Google Play</strong>. Dafür gelten eigene Regeln:
+
+- Du musst im neuen Land sein und eine Zahlungsmethode aus diesem Land haben.
+- Zwischen zwei Änderungen musst du mindestens 90 Tage warten. In manchen Fällen gibt es weitere Einschränkungen.
+- Übriges Geld in deinem Play-Guthaben bleibt beim alten Land.
+- Mitglieder einer Google-Familiengruppe können es nicht ändern.
+
+Google erklärt das unter [So änderst du dein Land in Google Play](https://support.google.com/googleplay/answer/7431675).
+
+## Fragen, die viele stellen
+
+<Q q="Ich bin letzten Monat umgezogen. Muss ich etwas tun?">
+
+Für das Land des Kontos nicht. Es kann sich in ungefähr einem Jahr von selbst anpassen. Wenn du es früher möchtest, stelle den Antrag. Dringender ist deine Telefonnummer: Lies [Bevor du dein Handy oder deine Nummer wechselst](/de/guide/5-new-phone/).
+
+</Q>
+
+<Quiz
+  q="Du bist in ein anderes Land umgezogen und eine App ist nicht im Store. Welches Land zählt?"
+  options={["Das Land des Google-Kontos", "Das Land in Google Play", "Die Sprache des Handys"]}
+  answer={2}
+  why="Der Store richtet sich nach dem Land in Google Play. Beim Land des Kontos geht es um die Nutzungsbedingungen und darum, welches Google-Unternehmen für dich zuständig ist."
+/>
+
+<Checkpoint id="guide-4" items={["Du kannst sagen, was jedes der beiden Länder bestimmt", "Du hast die Landesversion deiner eigenen Nutzungsbedingungen gesehen", "Du weißt, dass ein Antrag abgelehnt werden kann"]} />

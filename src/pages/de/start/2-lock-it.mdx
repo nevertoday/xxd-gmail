@@ -1,0 +1,109 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 2
+checked: "2026-12-22"
+tldr: Füge eine E-Mail-Adresse und eine Telefonnummer zur Kontowiederherstellung hinzu, aktiviere die 2-Faktor-Authentifizierung, erstelle einen Passkey und drucke deine Back-up-Codes aus.
+description: "Lektion zwei: Richte alles ein, was Fremde aus deinem Google-Konto heraushält und dich wieder hineinlässt."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Im Moment öffnet ein einziges Passwort dein Konto. Wenn jemand Fremdes es erfährt, kommt diese Person hinein. Wenn du es vergisst, bist du möglicherweise ausgesperrt. Diese Lektion behebt beides, und sie funktioniert nur im Voraus: <mark>Du kannst keine Angaben zur Kontowiederherstellung hinzufügen, solange du ausgesperrt bist.</mark>
+
+<Fig id="ways-in" />
+
+Mach das an einem Computer oder auf einem Handy, das dir gehört. Alle fünf Einstellungen befinden sich auf einer Seite.
+
+## Die richtige Seite öffnen
+
+1. Gehe auf `myaccount.google.com`.
+2. Wähle **Sicherheit und Anmeldung**.
+3. Suche den Bereich **So melden Sie sich in Google an**.
+
+Google fragt möglicherweise erneut nach deinem Passwort. Das ist auf dieser Seite normal.
+
+## 1. E-Mail-Adresse zur Kontowiederherstellung hinzufügen
+
+Wähle **E-Mail-Adresse zur Kontowiederherstellung** und gib eine andere Adresse von dir ein. Nutze eine, die du regelmäßig öffnest, und nicht die Gmail-Adresse selbst.
+
+Wenn du keine andere Adresse hast, frage dich, wer dir an einem schlechten Tag helfen könnte. Schritt 5 weiter unten hat auch darauf eine Antwort.
+
+## 2. Telefonnummer zur Kontowiederherstellung hinzufügen
+
+Wähle **Telefonnummer zur Kontowiederherstellung** und gib deine eigene Handynummer ein. Sie sollte SMS empfangen können, nur dir gehören und bei dir bleiben.
+
+<Callout type="warn">
+Gib hier nicht die Nummer einer befreundeten Person, eines Ladens oder deiner Arbeitsstelle ein. Wer dieses Handy in der Hand hat, kann deine Codes empfangen.
+</Callout>
+
+## 3. 2-Faktor-Authentifizierung aktivieren
+
+Wähle **2-Faktor-Authentifizierung aktivieren** und folge den Schritten. Ab jetzt reicht ein Passwort allein nicht mehr aus. Google fragt nach einem zweiten Nachweis, zum Beispiel nach einer <Term k="google-prompt" text="Aufforderung von Google" /> auf deinem Handy.
+
+Dazu gehören zwei Regeln:
+
+- Wenn eine Aufforderung erscheint, du dich aber gerade nicht anmeldest, tippe auf **Nein**.
+- Lies niemals jemandem einen Code vor. Laut Google ruft dich das Unternehmen nicht an, um einen Code zu prüfen.
+
+## 4. Einen Passkey erstellen
+
+Mit einem <Term k="passkey" text="Passkey" /> kannst du dich mit deinem Fingerabdruck, deinem Gesicht oder deiner Displaysperre anmelden. Du kannst ihn nicht auf einer gefälschten Seite eintippen, weil es nichts einzutippen gibt.
+
+1. Öffne auf deinem eigenen Handy oder Computer `myaccount.google.com/signinoptions/passkeys`.
+2. Wähle **Passkey erstellen** und entsperre das Gerät, wenn du dazu aufgefordert wirst.
+
+<Callout type="no">
+Erstelle niemals einen Passkey auf einem gemeinsam genutzten Gerät. Wer dieses Gerät entsperren kann, kann dann dein Konto öffnen, selbst nachdem du dich abgemeldet hast.
+</Callout>
+
+## 5. Deine Back-up-Codes ausdrucken
+
+<Term k="backup-codes" text="Back-up-Codes" /> sind für den Tag gedacht, an dem das Handy weg ist. Jeder Code funktioniert einmal.
+
+1. Wähle unter **So melden Sie sich in Google an** den Punkt **2-Faktor-Authentifizierung**.
+2. Wähle unter **Back-up-Codes** erst **Weiter** und dann **Back-up-Codes abrufen**.
+3. Wähle **Codes drucken** oder schreibe sie von Hand ab.
+4. Lege das Blatt dorthin, wo du deinen Reisepass aufbewahrst. Nicht in deine Handyhülle und nicht nur als Foto auf dem Handy.
+
+<Callout type="ok">
+Ein Blatt mit 10 Codes, jeweils 8-stellig. Wenn du irgendwann einen neuen Satz erstellst, funktioniert das alte Blatt nicht mehr. Wirf es weg.
+</Callout>
+
+Wenn du außerdem eine Person hast, der du vollkommen vertraust, füge sie als <Term k="recovery-contact" text="Kontakt für die Kontowiederherstellung" /> hinzu. Diese Person kann bestätigen, dass du es bist. Sie kann dein Konto nicht öffnen und deine E-Mails nicht sehen.
+
+## Einiges davon braucht eine Woche
+
+Bei neuen Angaben zur Kontowiederherstellung und neuen Anmeldemethoden kann es bis zu 7 Tage dauern, bis Google sich darauf verlässt. Das schützt dich: Wenn Diebe deine Telefonnummer ändern, können sie die Nummer nicht sofort nutzen. Es bedeutet auch, dass es auf dem Weg zum Flughafen zu spät ist, das einzurichten.
+
+<Quiz
+  q="Jemand ruft an und sagt: „Hier ist Google. Lies mir den Code vor, den wir dir gerade geschickt haben.“ Was tust du?"
+  options={["Den Code vorlesen, weil die Person am Telefon meinen Namen kannte", "Zuerst nach der Mitarbeiternummer fragen", "Auflegen und den Code niemandem vorlesen"]}
+  answer={3}
+  why="Google ruft dich nicht an, um einen Code zu prüfen. Die Person am Telefon versucht, sich als du anzumelden, und braucht diesen Code, um die Anmeldung abzuschließen."
+/>
+
+## Wenn du nicht weiterkommst
+
+<Q q="Ich finde eine dieser Einstellungen nicht.">
+
+Laut Google ist nicht jede Option in jeder Region, für jedes Konto oder auf jedem Gerät verfügbar. Richte die ein, die du hast. Wenn deine Adresse von der Arbeit oder Schule stammt, entscheidet das eine Administratorin oder ein Administrator.
+
+</Q>
+
+<Q q="Brauche ich mein Passwort nach dem Erstellen eines Passkeys immer noch?">
+
+Ja. Ein Passkey wird zusätzlich zum Passwort hinzugefügt. Er entfernt weder dein Passwort noch eine andere Methode. Du kannst dich weiterhin dafür entscheiden, dich mit dem Passwort anzumelden.
+
+</Q>
+
+<Q q="Sollte ich auch eine Authenticator-App verwenden?">
+
+Das kannst du. Eine App wie Google Authenticator erstellt Codes auch ohne Internet oder Mobilfunkempfang, was auf Reisen hilft. Sie ist eine Ergänzung. Mach zuerst die fünf Schritte.
+
+</Q>
+
+<Checkpoint id="lesson-2" items={["Die E-Mail-Adresse und die Telefonnummer zur Kontowiederherstellung gehören dir und sind aktuell", "Die 2-Faktor-Authentifizierung ist aktiviert", "Du hast einen Passkey auf einem Gerät, das nur du nutzt", "Deine Back-up-Codes sind auf Papier und werden nicht bei deinem Handy aufbewahrt"]} />

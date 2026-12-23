@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 3
+checked: "2026-12-22"
+tldr: Geh die Sicherheitsseite einmal von oben bis unten durch und führe am Ende den Sicherheitscheck aus.
+description: Was jede Einstellung auf der Sicherheitsseite des Google-Kontos bewirkt, welche du zuerst aktivieren solltest und was du zweimal im Jahr prüfen solltest.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Viele Menschen öffnen die Sicherheitsseite zum ersten Mal, nachdem etwas Schlimmes passiert ist. In Panik wirkt dort jedes Wort beunruhigend. Geh sie einmal an einem ruhigen Tag durch, dann weißt du, was normal ist.
+
+Wenn du [Dein Konto absichern und Wege zurück einrichten](/de/start/2-lock-it/) schon erledigt hast, hast du die meiste Arbeit bereits hinter dir. Hier erfährst du, wofür jeder Teil da ist.
+
+Öffne `myaccount.google.com` und wähle **Sicherheit und Anmeldung**.
+
+## So melden Sie sich in Google an
+
+| Einstellung | Wofür sie da ist |
+| --- | --- |
+| Passwort | Der erste Nachweis. Lang und sonst nirgendwo verwendet |
+| 2-Faktor-Authentifizierung | Verlangt nach dem Passwort einen zweiten Nachweis |
+| Passkeys und Sicherheitsschlüssel | Anmelden, indem du dein eigenes Gerät entsperrst |
+| Telefonnummer zur Kontowiederherstellung | Google kann dir einen Code oder eine Warnung schicken |
+| E-Mail-Adresse zur Kontowiederherstellung | Google kann dich erreichen, wenn du keinen Zugang zu Gmail hast |
+| Kontakte für die Kontowiederherstellung | Menschen, die bestätigen können, dass du es bist |
+
+Möglicherweise siehst du nicht alle davon. Google schreibt, dass einige von deiner Region, deinem Konto oder deinem Gerät abhängen.
+
+## Nicht alle zweiten Schritte sind gleich stark
+
+Jeder zweite Schritt ist besser als keiner. Aber sie sind nicht alle gleich:
+
+- <strong>Am stärksten: ein Passkey oder ein Hardware-Sicherheitsschlüssel.</strong> Eine gefälschte Seite kann ihn nicht stehlen.
+- <strong>Gut: eine <Term k="google-prompt" text="Aufforderung von Google" /> auf deinem Handy.</strong> Sie zeigt das Gerät und den Ort der Person an, die sich anmeldet. Lies sie, bevor du tippst.
+- <strong>Schwächer: ein Code per SMS oder Anruf.</strong> Google schreibt, dass diese über deine Telefonnummer angegriffen werden können. Nutze das, wenn du nichts Besseres hast.
+- <strong>Für Notfälle: <Term k="backup-codes" text="Back-up-Codes" /> auf Papier.</strong>
+
+Sorge dafür, dass du zwei hast, die nicht vom selben Handy abhängen.
+
+## Kürzlich aufgetretene Vorkommnisse
+
+Diese Liste zeigt Anmeldungen und Änderungen, zum Beispiel eine neue Telefonnummer zur Kontowiederherstellung. Frage dich bei jedem Eintrag: War ich das? Wenn nicht, wähle **Nein, das war ich nicht** und folge den Schritten.
+
+## Meine Geräte
+
+Hier siehst du, wo dein Konto angemeldet ist oder in den letzten Wochen angemeldet war. Ein Handy taucht möglicherweise mehrmals auf. Das ist normal, denn jeder Browser und jede App zählt als eigene <Term k="session" text="Sitzung" />. Mehr dazu unter [Sehen, wer sich in deinem Konto angemeldet hat](/de/howto/who-signed-in/).
+
+## Apps und Websites von anderen Unternehmen
+
+Jede <Term k="linked-app" text="verknüpfte App" /> ist eine weitere Tür. Schließe diejenigen, die du nicht nutzt. Mehr dazu unter [Apps entfernen, die auf dein Konto zugreifen können](/de/howto/third-party/).
+
+## Mit dem Sicherheitscheck abschließen
+
+Rufe `myaccount.google.com/security-checkup` auf. Google schaut sich deine Einstellungen an und sagt dir, was du beheben solltest. Die Farbe zeigt, wie ernst es ist:
+
+- Blau ist ein Tipp
+- Gelb ist wichtig
+- Rot ist dringend
+- ein grünes Schild bedeutet, dass jetzt nichts zu tun ist
+
+<Callout type="tip">
+Trage dir zweimal im Jahr einen Termin in deinen Kalender ein, zum Beispiel bei der Zeitumstellung. Stelle dir drei Fragen: Gehört mir die Telefonnummer noch, kann ich die E-Mail-Adresse zur Kontowiederherstellung noch öffnen und wo sind meine Back-up-Codes?
+</Callout>
+
+## Wenn du eine Warnung siehst
+
+Google kann eine Anmeldemethode abschalten, die verdächtig wirkt, und dich warnen. Du hast dann 30 Tage Zeit, um zu sagen, dass du sie selbst hinzugefügt hast. Danach wird sie entfernt. Lies diese Warnungen also, aber nutze nicht den Link in der Nachricht. Öffne `myaccount.google.com` selbst.
+
+Wenn hier etwas nicht von dir ist, geh direkt zu [Ein Konto zurückholen, in das jemand anderes gelangt ist](/de/howto/hacked/).
+
+<Quiz
+  q="Dein einziger zweiter Schritt ist eine Aufforderung auf deinem Handy. Was solltest du zuerst hinzufügen?"
+  options={["Einen Code per SMS an dasselbe Handy", "Back-up-Codes auf Papier", "Ein längeres Passwort"]}
+  answer={2}
+  why="Für einen Code per SMS brauchst du dasselbe Handy. Wenn es verloren geht, ist beides weg. Das Papier liegt woanders."
+/>
+
+<Checkpoint id="guide-3" items={["Du hast zwei zweite Schritte, die nicht vom selben Handy abhängen", "Du kennst jedes Gerät in der Liste", "Der Sicherheitscheck zeigt nichts Gelbes oder Rotes an", "Die nächste Prüfung steht in deinem Kalender"]} />

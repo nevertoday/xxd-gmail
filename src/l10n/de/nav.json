@@ -1,0 +1,182 @@
+{
+  "lessons": {
+    "1-your-account": {
+      "title": "Dein eigenes Konto erstellen",
+      "minutes": "Ungefähr 15 Minuten",
+      "sum": "Du hast deine eigene Gmail-Adresse und weißt, zu welchem Konto sie gehört."
+    },
+    "2-lock-it": {
+      "title": "Dein Konto absichern und Wege zurück einrichten",
+      "minutes": "Ungefähr 10 Minuten",
+      "sum": "Ein gestohlenes Passwort reicht nicht mehr aus, um hineinzukommen, und du hast Wege zurück ins Konto, für die du dein Handy nicht brauchst."
+    },
+    "3-lost-phone": {
+      "title": "Üben, was du ohne dein Handy tust",
+      "minutes": "Ungefähr 15 Minuten",
+      "sum": "Du hast dich einmal ohne dein Handy angemeldet und hast eine kurze Liste für den Tag, an dem es wirklich passiert."
+    }
+  },
+  "steps": {
+    "0-what-it-holds": {
+      "title": "Was in deinem Konto steckt",
+      "minutes": "Ungefähr 6 Minuten",
+      "sum": "Du kannst sagen, was ein einziges Google-Konto alles öffnet und warum es schlimmer ist, das Konto zu verlieren als deine E-Mails."
+    },
+    "1-sign-up": {
+      "title": "Registrieren und die Telefonnummer bestätigen",
+      "minutes": "Ungefähr 10 Minuten",
+      "sum": "Du weißt, wozu jede Frage im Formular zum Erstellen des Kontos da ist und was zu tun ist, wenn eine Telefonnummer abgelehnt wird."
+    },
+    "2-tidy-inbox": {
+      "title": "Deinen Posteingang aufräumen",
+      "minutes": "Ungefähr 20 Minuten",
+      "sum": "Newsletter, die du nicht liest, kommen nicht mehr, und wichtige E-Mails bekommen von selbst ein eigenes Label."
+    },
+    "3-security": {
+      "title": "Sicherheitseinstellungen, eine nach der anderen",
+      "minutes": "Ungefähr 15 Minuten",
+      "sum": "Du hast dir jede Sicherheitseinstellung einmal angesehen und weißt, was sie schützt."
+    },
+    "4-country": {
+      "title": "Das Land deines Kontos",
+      "minutes": "Ungefähr 8 Minuten",
+      "sum": "Du kannst sehen, zu welchem Land dein Konto gehört, und weißt, wie du eine Änderung beantragen kannst."
+    },
+    "5-new-phone": {
+      "title": "Bevor du dein Handy oder deine Nummer wechselst",
+      "minutes": "Ungefähr 12 Minuten",
+      "sum": "Du wechselst zu einem neuen Handy oder einer neuen Nummer, ohne deinen Zugang zu verlieren."
+    },
+    "6-backup": {
+      "title": "Daten sichern und für später planen",
+      "minutes": "Ungefähr 12 Minuten",
+      "sum": "Du hast deine eigene Kopie deiner E-Mails und hast entschieden, wer was bekommt, wenn du das Konto nicht mehr nutzt."
+    }
+  },
+  "howtoGroups": {
+    "signin": "Ins Konto kommen",
+    "safety": "Andere draußen halten",
+    "address": "Deine Adresse",
+    "mail": "E-Mails im Alltag"
+  },
+  "howto": {
+    "phone-verify-fails": {
+      "title": "Weiterkommen, wenn eine Telefonnummer abgelehnt wird",
+      "sum": "Du weißt, was die Meldung bedeutet und was du als Nächstes tun kannst."
+    },
+    "forgot-password": {
+      "title": "Wieder ins Konto kommen, wenn du dein Passwort vergessen hast",
+      "sum": "Du füllst das Formular zur Kontowiederherstellung von Google so aus, dass du die besten Chancen hast."
+    },
+    "lost-2sv-phone": {
+      "title": "Anmelden, wenn dein Handy weg ist",
+      "sum": "Du kommst mit einer anderen Methode hinein und sperrst das verlorene Handy danach aus."
+    },
+    "hacked": {
+      "title": "Ein Konto zurückholen, in das jemand anderes gelangt ist",
+      "sum": "Du schließt jeden Zugang, den die andere Person möglicherweise offengelassen hat."
+    },
+    "who-signed-in": {
+      "title": "Sehen, wer sich in deinem Konto angemeldet hat",
+      "sum": "Du kannst deine eigenen Geräte von fremden Geräten unterscheiden und ein Gerät abmelden."
+    },
+    "third-party": {
+      "title": "Apps entfernen, die auf dein Konto zugreifen können",
+      "sum": "Nur die Apps, die du noch nutzt, haben Zugriff."
+    },
+    "phishing": {
+      "title": "Eine gefälschte E-Mail erkennen",
+      "sum": "Du prüfst vier Dinge, bevor du einer Nachricht glaubst."
+    },
+    "bought-accounts": {
+      "title": "Warum ein gekauftes Konto nicht dir gehört",
+      "sum": "Du weißt, was bei einem gekauften Konto schiefgehen kann und was zu tun ist, wenn du schon eines nutzt."
+    },
+    "change-address": {
+      "title": "Deine @gmail.com-Adresse ändern",
+      "sum": "Du weißt, ob dein Konto das kann, was sich ändert und was gleich bleibt."
+    },
+    "alias": {
+      "title": "Für jede Registrierung eine andere Adresse nutzen",
+      "sum": "Du kannst sehen, wer deine Adresse weitergegeben hat, und diese E-Mails auf einmal filtern."
+    },
+    "inactive": {
+      "title": "Ein Konto behalten, das du selten nutzt",
+      "sum": "Das Konto gilt als aktiv, und Google kann dich erreichen, wenn das nicht der Fall ist."
+    },
+    "hide-addresses": {
+      "title": "Vielen Menschen eine E-Mail schreiben, ohne ihre Adressen zu zeigen",
+      "sum": "Alle erhalten die Nachricht, und niemand sieht, wer sie sonst noch bekommen hat."
+    },
+    "storage-full": {
+      "title": "Platz schaffen, wenn der Speicherplatz voll ist",
+      "sum": "E-Mails kommen wieder an, und du weißt, was den Speicherplatz belegt hat."
+    },
+    "move-mail": {
+      "title": "Deine alten E-Mails zu Gmail holen",
+      "sum": "Deine alten Nachrichten sind in Gmail, und neue kommen nach."
+    },
+    "other-inbox": {
+      "title": "Ein anderes Postfach auch nach Januar 2027 weiterlesen",
+      "sum": "E-Mails von deiner anderen Adresse erreichen dich weiterhin, nachdem Gmail aufgehört hat, sie abzurufen."
+    }
+  },
+  "glossary": {
+    "google-account": {
+      "label": "Google-Konto",
+      "tip": "Das Konto, mit dem du dich bei Google anmeldest. Gmail ist einer der Dienste darin."
+    },
+    "recovery-email": {
+      "label": "E-Mail-Adresse zur Kontowiederherstellung",
+      "tip": "Eine weitere E-Mail-Adresse von dir. Google nutzt sie, um dich zu erreichen, wenn du dich nicht anmelden kannst."
+    },
+    "recovery-phone": {
+      "label": "Telefonnummer zur Kontowiederherstellung",
+      "tip": "Deine eigene Handynummer. Google kann einen Code dorthin senden, wenn du ausgesperrt bist."
+    },
+    "recovery-contact": {
+      "label": "Kontakt für die Kontowiederherstellung",
+      "tip": "Eine Vertrauensperson, die bestätigen kann, dass wirklich du es bist. Sie kann dein Konto nicht öffnen."
+    },
+    "two-step": {
+      "label": "2-Faktor-Authentifizierung",
+      "tip": "Nach dem Passwort fragt Google nach einem zweiten Nachweis, zum Beispiel einem Tippen auf deinem Handy."
+    },
+    "passkey": {
+      "label": "Passkey",
+      "tip": "Eine Möglichkeit, dich mit deinem Fingerabdruck, deinem Gesicht oder deiner Displaysperre statt mit einem Passwort anzumelden."
+    },
+    "backup-codes": {
+      "label": "Back-up-Codes",
+      "tip": "Ein Satz einmaliger Codes, die du auf Papier aufbewahrst. Jeder funktioniert einmal, ohne dein Handy."
+    },
+    "google-prompt": {
+      "label": "Aufforderung von Google",
+      "tip": "Eine Meldung auf deinem Handy, die fragt, ob du dich gerade anmeldest. Du tippst auf Ja oder Nein."
+    },
+    "alternate-email": {
+      "label": "alternative E-Mail-Adresse",
+      "tip": "Eine weitere Adresse desselben Kontos, mit der du dich ebenfalls anmelden kannst."
+    },
+    "label": {
+      "label": "Label",
+      "tip": "Ein Name, den du Nachrichten gibst, damit du sie zusammen wiederfindest. Eine Nachricht kann mehrere haben."
+    },
+    "filter": {
+      "label": "Filter",
+      "tip": "Eine Regel, die Gmail für dich auf neue E-Mails anwendet."
+    },
+    "phishing": {
+      "label": "Phishing",
+      "tip": "Eine Nachricht oder Seite, die vorgibt, jemand zu sein, dem du vertraust, um deine Daten zu stehlen."
+    },
+    "linked-app": {
+      "label": "verknüpfte App",
+      "tip": "Eine App oder Website eines anderen Unternehmens, die mit deinem Google-Konto verbunden ist."
+    },
+    "session": {
+      "label": "Sitzung",
+      "tip": "Ein Zeitraum, in dem du in einem Browser oder einer App angemeldet bist. Auf einem Gerät kann es mehrere geben."
+    }
+  }
+}

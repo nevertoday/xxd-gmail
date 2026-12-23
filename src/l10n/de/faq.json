@@ -1,0 +1,90 @@
+{
+  "start": {
+    "title": "Erste Schritte",
+    "items": [
+      [
+        "Ist das eine Website von Google?",
+        "Nein. Das ist ein inoffizieller Leitfaden. Google erstellt ihn nicht, prüft ihn nicht und unterstützt ihn nicht. Für alles, was dein eigenes Konto betrifft, sind die Hilfeseiten von Google maßgeblich."
+      ],
+      [
+        "Hast du das alles mit einem echten Konto ausprobiert?",
+        "Nein. Die Schritte und die Namen der Schaltflächen stammen von den öffentlichen Hilfeseiten von Google, gelesen an dem Datum, das du am Ende jeder Seite siehst. Auf deinem Bildschirm sieht es möglicherweise anders aus. Wenn das so ist, vertraue der Seite von Google und sag mir Bescheid."
+      ],
+      [
+        "Ist Gmail dasselbe wie ein Google-Konto?",
+        "Nein. In dem Konto meldest du dich an. Gmail ist einer der Dienste, die du damit nutzt. Wenn du eine Gmail-Adresse erstellst, bekommst du beides. Mehr dazu unter [Google-Konto](/de/wiki/google-account/)."
+      ],
+      [
+        "Muss ich eine Telefonnummer angeben?",
+        "Manchmal. Google beschreibt sie im Registrierungsformular als optional, kann aber eine Bestätigung per Telefonnummer verlangen, bevor du ein Konto erstellst oder dich anmeldest. Wenn deine Nummer abgelehnt wird, lies [Weiterkommen, wenn eine Telefonnummer abgelehnt wird](/de/howto/phone-verify-fails/)."
+      ],
+      [
+        "Darf ich mehr als ein Konto haben?",
+        "Ja. Laut Google sind zum Beispiel ein persönliches Konto und ein Arbeitskonto in Ordnung. Verboten ist es, mehrere Konten zu nutzen, um die Regeln von Google zu umgehen. Denk daran, dass jedes Konto seine eigene Absicherung braucht und du jedes einzelne nutzen musst."
+      ]
+    ]
+  },
+  "address": {
+    "title": "Adresse und Land",
+    "items": [
+      [
+        "Kann ich meine @gmail.com-Adresse ändern?",
+        "Vielleicht. Bei manchen Konten gibt es diese Möglichkeit inzwischen, bei anderen nicht. Die alte Adresse bleibt dann im Konto erhalten und empfängt weiterhin E-Mails. Die Einschränkungen stehen unter [Deine @gmail.com-Adresse ändern](/de/howto/change-address/)."
+      ],
+      [
+        "Jemand anderes bekommt meine E-Mails, weil die andere Adresse einen Punkt hat. Was kann ich tun?",
+        "Das ist gar nicht der Fall. Punkte zählen in Gmail-Adressen nicht, also gehört jede Variante mit Punkten dir. Wenn du E-Mails für jemand Fremdes bekommst, hat die Person, von der die E-Mail kommt, einen Fehler gemacht. Sag ihr Bescheid oder melde die E-Mail als Spam, wenn sie verdächtig aussieht."
+      ],
+      [
+        "Kann ich meine alte Adresse wieder nutzen, nachdem ich sie gelöscht habe?",
+        "Nicht für ein neues Konto. Google lässt niemanden einen Namen registrieren, der schon genutzt und gelöscht wurde, auch dich nicht. Wenn du Gmail erst vor Kurzem entfernt hast, kannst du die Adresse in demselben Konto möglicherweise noch zurückholen."
+      ],
+      [
+        "Ich bin in ein anderes Land gezogen. Was muss ich ändern?",
+        "Zuerst deine Telefonnummer, falls sie sich ändert. Das Land deines Kontos kann sich von selbst anpassen, was möglicherweise ungefähr ein Jahr dauert. Das Land bei Google Play ist eine eigene Einstellung mit eigenen Regeln. Siehe [Das Land deines Kontos](/de/guide/4-country/)."
+      ]
+    ]
+  },
+  "signin": {
+    "title": "Anmelden",
+    "items": [
+      [
+        "Kann ich bei Google anrufen, um wieder in mein Konto zu kommen?",
+        "Nein. Laut Google kannst du dort nicht anrufen, um Hilfe beim Anmelden zu bekommen, und Google arbeitet mit keinem Dienst zusammen, der so etwas anbietet. Nutze die Seite zur Kontowiederherstellung: [Wieder ins Konto kommen, wenn du dein Passwort vergessen hast](/de/howto/forgot-password/)."
+      ],
+      [
+        "Warum lässt Google mich tagelang warten?",
+        "Weil Google noch nicht erkennen kann, ob das Konto dir gehört oder ob es jemand stehlen will. Während der Wartezeit schreibt Google an die Adressen und Nummern, die im Konto stehen, damit die Person, der das Konto wirklich gehört, Nein sagen kann. Die Wartezeit kann länger sein, wenn die 2-Faktor-Authentifizierung aktiviert ist."
+      ],
+      [
+        "Sind Codes per SMS gut genug?",
+        "Viel besser als nichts. Google empfiehlt eher Aufforderungen von Google als Codes per SMS, weil Telefonnummern angegriffen werden können. Ein Passkey ist noch stärker. Halte auf jeden Fall Back-up-Codes auf Papier bereit."
+      ],
+      [
+        "Google fordert mich auf, einen QR-Code zu scannen. Ist das ein Trick?",
+        "Nicht unbedingt. In bestimmten Fällen macht Google das, um deine Telefonnummer zu prüfen. Mach das nur auf einer Seite, die du selbst geöffnet hast. Wenn der QR-Code in einer E-Mail oder einem Brief kam, scanne ihn nicht."
+      ]
+    ]
+  },
+  "mail": {
+    "title": "E-Mails",
+    "items": [
+      [
+        "Wird Gmail meine E-Mails von Yahoo oder anderen Anbietern nicht mehr anzeigen?",
+        "Im Browser ja: Im Januar 2027 hört Gmail auf, E-Mails von anderen Anbietern abzurufen. Die Gmail-App auf deinem Handy kann sie weiterhin anzeigen. Was du tun kannst, steht unter [Ein anderes Postfach auch nach Januar 2027 weiterlesen](/de/howto/other-inbox/)."
+      ],
+      [
+        "Kann ich eine Nachricht zurückrufen, die ich gesendet habe?",
+        "Nur für ein paar Sekunden. Direkt nach dem Senden erscheint **Rückgängig**. In den Einstellungen kannst du dafür bis zu 30 Sekunden einstellen. Danach kann niemand die Nachricht mehr zurückrufen."
+      ],
+      [
+        "Warum bekomme ich von einer Absenderadresse weiterhin E-Mails, nachdem ich ihre Nachrichten abbestellt habe?",
+        "Es kann ein paar Tage dauern, bis du dort von der Liste genommen wirst. Bis dahin verschiebt Gmail die E-Mails in den Spam. Wer dir schreibt, kann auch mehrere Listen haben. Schau unter **Abos verwalten** nach, um alle zu sehen."
+      ],
+      [
+        "Löscht Google mein Konto, wenn ich es nicht nutze?",
+        "Möglicherweise ja, nach zwei Jahren ohne jede Nutzung. Es reicht schon, eine E-Mail zu lesen, während du angemeldet bist, damit es zählt. Siehe [Ein Konto behalten, das du selten nutzt](/de/howto/inactive/)."
+      ]
+    ]
+  }
+}

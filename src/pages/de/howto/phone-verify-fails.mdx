@@ -1,0 +1,68 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phone-verify-fails
+checked: "2026-12-22"
+for: alle, die bei der Prüfung der Telefonnummer feststecken
+tldr: Lies die genaue Meldung. Kein Code bedeutet warten oder einen Anruf wählen. Eine abgelehnte Nummer bedeutet, dass du eine andere echte Nummer brauchst.
+description: Was Googles Meldungen zur Bestätigung der Telefonnummer bedeuten, was Google vorschlägt und warum gemietete Nummern eine Falle sind.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Wenn du es in Eile immer wieder versuchst, sammelst du nur noch mehr Fehlermeldungen. Der Text auf dem Bildschirm sagt dir, welches von drei Problemen du hast.
+
+## Es kommt kein Code an
+
+Laut Google können SMS an überfüllten Orten verspätet ankommen oder wenn ein Telefonanbieter Probleme hat.
+
+1. Warte ein paar Minuten.
+2. Prüfe, ob das Handy Empfang hat und ob die Nummer mit dem richtigen Land korrekt eingetippt ist.
+3. Wähle den Anruf statt der SMS. Ein Anruf funktioniert auch mit einer Festnetznummer.
+4. Wenn du mehrere Codes angefordert hast, verwende nur den neuesten.
+
+## „Diese Telefonnummer kann nicht zur Bestätigung verwendet werden“
+
+Die Nummer selbst wird nicht akzeptiert. Google begrenzt, wie viele Konten mit einer Nummer erstellt werden können. Google sagt nicht, wie hoch diese Grenze ist.
+
+Es hilft nicht, dieselbe Nummer noch einmal zu versuchen. Du brauchst eine andere.
+
+## „Diese Telefonnummer wurde zu oft zur Bestätigung verwendet“
+
+Das ist eine ähnliche Grenze. Hier geht es darum, wie oft eine Nummer für Überprüfungen genutzt wurde. Eine Nummer, die du vor Kurzem bekommen hast, wurde möglicherweise schon oft von der Person verwendet, die sie vor dir hatte.
+
+## Welche andere Nummer kannst du verwenden?
+
+Google selbst rät dazu, eine andere Nummer zu verwenden, zum Beispiel von einem Familienmitglied oder einer befreundeten Person. Wenn du das machst:
+
+- Frage die Person zuerst und setze dich neben sie. Der Code kommt auf ihr Handy.
+- Verwende die Nummer nur für diese eine Prüfung.
+- Stelle danach sicher, dass diese Nummer nicht deine <strong>Telefonnummer zur Kontowiederherstellung</strong> ist. Das sollte eine Nummer sein, die nur dir gehört. Schau in **Sicherheit und Anmeldung** unter **Telefonnummer zur Kontowiederherstellung** nach.
+
+<Callout type="no">
+Nutze keine Website, die Nummern für Codes vermietet, und kaufe kein fertiges Konto. Du teilst dir diese Nummer mit fremden Personen. Der nächste Code für dein Konto geht möglicherweise an eine von ihnen.
+</Callout>
+
+## Brauchst du überhaupt ein neues Konto?
+
+Wenn du schon einmal Gmail, YouTube oder ein Android-Handy mit einem App-Store genutzt hast, hast du möglicherweise bereits ein Konto. Wieder in dieses Konto zu kommen, ist oft besser, als ein weiteres zu erstellen. Beginne mit [Wieder ins Konto kommen, wenn du dein Passwort vergessen hast](/de/howto/forgot-password/).
+
+<Callout type="ok">
+Der Code wird akzeptiert und das Formular geht zum nächsten Schritt weiter.
+</Callout>
+
+## Häufige Fragen
+
+<Q q="Kann der Google-Support die Prüfung der Telefonnummer für mich abschalten?">
+
+Die Hilfeseite von Google bietet keine Möglichkeit, sie zu überspringen. Sei vorsichtig bei allen, die sagen, dass sie das für dich tun können.
+
+</Q>
+
+<Q q="Es wird ein QR-Code statt einer SMS angezeigt. Ist das echt?">
+
+Das kann sein. Laut Google musst du in bestimmten Fällen mit deinem Handy einen QR-Code scannen, um eine Nummer zu bestätigen. Mach das nur auf einer Seite, die du selbst unter `accounts.google.com` geöffnet hast.
+
+</Q>
+
+<Checkpoint id="phone-verify-fails" items={["Du weißt, welche der drei Meldungen du bekommen hast", "Die Nummer, die du verwendet hast, gehört dir oder einer Person, die zugestimmt hat", "Deine Telefonnummer zur Kontowiederherstellung ist deine eigene Nummer"]} />

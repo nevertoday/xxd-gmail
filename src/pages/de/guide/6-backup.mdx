@@ -1,0 +1,89 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 6
+checked: "2026-12-22"
+tldr: Lade mit Google Takeout eine Kopie herunter und lege im Kontoinaktivität-Manager fest, wer was bekommen soll.
+description: Erstelle eine eigene Kopie deiner Google-Daten, halte das Konto aktiv und entscheide, was damit passiert, wenn du es nicht mehr nutzen kannst.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Deine E-Mails und Fotos liegen bei Google und nirgendwo sonst. Wenn du das Konto verlierst, gibt es keine zweite Kopie. Und wenn dir etwas passiert, kann sich deine Familie nicht einfach anmelden: Google gibt keine Passwörter heraus, nicht einmal dann.
+
+<Fig id="later" />
+
+## 1. Eine eigene Kopie erstellen
+
+Google Takeout packt deine Daten in Dateien, die du herunterladen kannst.
+
+1. Gehe zu `takeout.google.com` und melde dich an.
+2. Alle Dienste, in denen Daten von dir liegen, sind ausgewählt. Wähle die ab, die du nicht brauchst. Behalte für den Anfang deine E-Mails, deine Kontakte und deine Fotos.
+3. Wähle **Nächster Schritt**.
+4. Wähle aus, wie du die Kopie bekommen möchtest. **Downloadlink per E-Mail senden** ist am einfachsten.
+5. Wähle **Export erstellen**.
+6. Warte auf die E-Mail. Das kann Minuten oder Tage dauern, je nachdem, wie viele Daten du hast.
+7. Lade die Dateien auf deinen eigenen Computer oder eine externe Festplatte herunter.
+
+<Callout type="ok">
+Eine oder mehrere ZIP-Dateien. Öffne die Datei archive_browser.html, um zu sehen, was darin ist.
+</Callout>
+
+Drei Dinge, die du wissen solltest:
+
+- Der Link funktioniert etwa 7 Tage lang. Danach forderst du einen neuen Export an.
+- Ein Export ist eine Kopie. Aus deinem Konto wird nichts gelöscht.
+- Wenn du ihn in Google Drive speicherst, verbraucht er deinen Speicherplatz und liegt immer noch in dem Konto, das du schützen möchtest.
+
+<Callout type="warn">
+Diese Dateien enthalten alle deine E-Mails. Wer sie öffnet, kann sie lesen. Lade sie nicht auf einen gemeinsam genutzten Computer herunter. Bewahre die Festplatte dort auf, wo du wichtige Papiere aufbewahrst.
+</Callout>
+
+Du kannst auch **Geplante Exporte** wählen: ein Jahr lang alle 2 Monate einen. Denke daran, jeden einzelnen herunterzuladen.
+
+## 2. Das Konto aktiv halten
+
+Google löscht möglicherweise ein persönliches Konto, das zwei Jahre lang niemand genutzt hat, mitsamt allem, was darin ist. Eine einzige E-Mail zu lesen, während du angemeldet bist, zählt als Nutzung. Wenn du ein zweites Konto hast, das du selten öffnest, lies [Ein Konto behalten, das du selten nutzt](/de/howto/inactive/).
+
+## 3. Entscheiden, was später passiert
+
+Der Kontoinaktivität-Manager ist das Werkzeug von Google für den Tag, an dem du das Konto aus irgendeinem Grund nicht mehr nutzt.
+
+1. Gehe zu `myaccount.google.com/inactive`.
+2. Wähle aus, wie lange Google warten soll, bevor es aktiv wird.
+3. Wähle bis zu 10 Personen aus, die benachrichtigt werden sollen.
+4. Wähle für jede Person aus, ob sie nur eine Nachricht bekommt oder auch einen Teil deiner Daten. Du kannst verschiedenen Personen unterschiedliche Dinge geben.
+5. Füge für jede Person, die Daten bekommt, eine Handynummer hinzu. Google nutzt sie, um sicherzustellen, dass die richtige Person die Daten herunterlädt.
+
+Diese Personen erfahren nichts davon, während du das einrichtest. Sie bekommen erst dann eine Nachricht, wenn der Plan startet. Sage ihnen also selbst Bescheid, sonst halten sie diese Nachricht möglicherweise für eine Fälschung.
+
+Google schreibt außerdem, dass dieser Plan die eigenen Regeln von Google für inaktive und volle Konten nicht aufhebt.
+
+## Ohne Plan
+
+Familienangehörige können nach einem Todesfall eine Anfrage an Google stellen. Google prüft jede Anfrage sorgfältig. In manchen Fällen schließt es das Konto oder gibt einige Inhalte heraus. Es gibt niemals Passwörter heraus. Das dauert lange, in einer Zeit, in der niemand noch mehr Formulare möchte.
+
+## Häufig gestellte Fragen
+
+<Q q="Soll ich mein Passwort in einem verschlossenen Umschlag hinterlassen?">
+
+Das ist deine Entscheidung, aber es hat eine Schwachstelle. Wenn die 2-Faktor-Authentifizierung aktiviert ist, reicht das Passwort allein nicht aus, und Codes können veraltet sein. Der Plan in deinem Konto funktioniert auch dann noch, wenn sich dein Passwort geändert hat.
+
+</Q>
+
+<Q q="Wie oft sollte ich eine Kopie erstellen?">
+
+Frage dich selbst, wie viel Verlust du verkraften könntest. Für die meisten Menschen ist zweimal im Jahr ein guter Anfang. Erledige das zusammen mit dem Sicherheitscheck in [Sicherheitseinstellungen, eine nach der anderen](/de/guide/3-security/).
+
+</Q>
+
+<Quiz
+  q="Du hast alles in Google Drive exportiert. Ist das eine Sicherungskopie für den Fall, dass du das Konto verlierst?"
+  options={["Ja, weil es in der Cloud liegt", "Nein. Wenn das Konto für dich verschlossen ist, gilt das auch für dieses Drive"]}
+  answer={2}
+  why="Eine Sicherungskopie muss an einem Ort liegen, den das Problem nicht erreichen kann. Lade sie herunter oder sende sie an einen anderen Dienst."
+/>
+
+<Checkpoint id="guide-6" items={["Du hast einen Export auf deinem eigenen Computer oder einer externen Festplatte und hast ihn geöffnet", "Du hast einen Plan im Kontoinaktivität-Manager eingerichtet oder entschieden, dass du keinen möchtest", "Die Personen in dem Plan wissen davon"]} />

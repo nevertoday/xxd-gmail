@@ -1,0 +1,271 @@
+{
+  "one-account": {
+    "root": {
+      "t": "Ein Google-Konto",
+      "d": "eine E-Mail-Adresse, ein Passwort"
+    },
+    "kids": [
+      "Gmail",
+      "Drive",
+      "Fotos",
+      "YouTube",
+      "Maps",
+      "Websites, auf denen du „Über Google anmelden“ nutzt"
+    ],
+    "cap": "Eine Anmeldung öffnet all das. Schütze das Konto, nicht nur die E-Mails."
+  },
+  "ways-in": {
+    "layers": [
+      {
+        "t": "E-Mail-Adresse zur Kontowiederherstellung",
+        "d": "Google kann dir an eine andere Adresse schreiben"
+      },
+      {
+        "t": "Telefonnummer zur Kontowiederherstellung",
+        "d": "Google kann dir einen Code schicken"
+      },
+      {
+        "t": "2-Faktor-Authentifizierung",
+        "d": "ein gestohlenes Passwort reicht nicht"
+      },
+      {
+        "t": "Passkey",
+        "d": "mit Fingerabdruck, Gesicht oder Displaysperre anmelden"
+      },
+      {
+        "t": "Back-up-Codes auf Papier",
+        "d": "funktionieren auch, wenn das Handy weg ist"
+      }
+    ],
+    "cap": "Fünf Dinge, die du einmal einrichtest. Wenn das Handy weg ist, sind das erste und das letzte noch in deinen Händen."
+  },
+  "drill": {
+    "steps": [
+      {
+        "t": "Bleib angemeldet",
+        "d": "dein normales Fenster ist das Sicherheitsnetz"
+      },
+      {
+        "t": "Öffne ein privates Fenster",
+        "d": "es weiß nichts über dich"
+      },
+      {
+        "t": "Nutze einen Back-up-Code",
+        "d": "das Handy bleibt in einer Schublade"
+      },
+      {
+        "t": "Du siehst deinen Posteingang",
+        "d": "jetzt weißt du, dass der Zettel funktioniert"
+      }
+    ],
+    "cap": "Bei dieser Übung wird nichts geändert oder entfernt. Du testest nur einen Zugang."
+  },
+  "signup": {
+    "steps": [
+      {
+        "t": "Art des Kontos",
+        "d": "privat, für ein Kind oder geschäftlich"
+      },
+      {
+        "t": "Adresse",
+        "d": "eine neue Gmail-Adresse oder eine, die du schon hast"
+      },
+      {
+        "t": "Passwort",
+        "d": "lang und nirgendwo sonst verwendet"
+      },
+      {
+        "t": "Telefonnummer",
+        "d": "oft optional, manchmal erforderlich"
+      },
+      {
+        "t": "Fertig",
+        "d": "der Posteingang öffnet sich"
+      }
+    ],
+    "cap": "Die Reihenfolge auf deinem Bildschirm kann anders sein. Eine Prüfung der Telefonnummer kann jederzeit erscheinen, um Spammer aufzuhalten."
+  },
+  "sorting": {
+    "a": {
+      "who": "Ohne Filter",
+      "steps": [
+        "Die Rechnung kommt zwischen vierzig Newslettern an",
+        "Du suchst danach, jeden Monat"
+      ],
+      "end": "Du übersiehst eine"
+    },
+    "b": {
+      "who": "Mit Filter",
+      "steps": [
+        "Die Rechnung kommt an",
+        "Gmail prüft deine Regel",
+        "Sie bekommt das Label „Rechnungen“"
+      ],
+      "end": "Ein Klick zeigt alle Rechnungen"
+    },
+    "cap": "Du erstellst die Regel einmal. Gmail wendet sie auf die E-Mails an, die danach kommen."
+  },
+  "two-countries": {
+    "layers": [
+      {
+        "t": "Land deines Google-Kontos",
+        "d": "welches Google-Unternehmen für dich zuständig ist und welche Nutzungsbedingungen gelten"
+      },
+      {
+        "t": "Land bei Google Play",
+        "d": "welche Apps und anderen Inhalte du im Store findest"
+      }
+    ],
+    "cap": "Zwei verschiedene Einstellungen. Über die eine kannst du die andere nicht ändern."
+  },
+  "new-phone": {
+    "steps": [
+      {
+        "t": "Prüfe deine Codes",
+        "d": "suche den Zettel oder drucke einen neuen Satz aus"
+      },
+      {
+        "t": "Richte das neue Handy ein",
+        "d": "melde dich an, solange das alte noch funktioniert"
+      },
+      {
+        "t": "Teste es",
+        "d": "melde dich einmal mit dem neuen Handy an"
+      },
+      {
+        "t": "Gib das alte weg",
+        "d": "melde es ab und setze es dann zurück"
+      }
+    ],
+    "cap": "Das alte Handy kommt zuletzt dran. Bis das neue funktioniert, ist das alte dein Schlüssel."
+  },
+  "later": {
+    "layers": [
+      {
+        "t": "Eine Kopie für dich",
+        "d": "Google Takeout: deine E-Mails und Dateien herunterladen"
+      },
+      {
+        "t": "Ein Lebenszeichen",
+        "d": "das Konto mindestens einmal in zwei Jahren nutzen"
+      },
+      {
+        "t": "Ein Plan für andere",
+        "d": "Kontoinaktivität-Manager: wer benachrichtigt wird und wer was bekommt"
+      }
+    ],
+    "cap": "Drei getrennte Dinge. Wenn du eines davon hast, hast du damit nicht auch die anderen."
+  },
+  "close-doors": {
+    "high": "zuerst",
+    "low": "danach",
+    "rungs": [
+      {
+        "t": "Passwort",
+        "d": "ändere es"
+      },
+      {
+        "t": "Geräte",
+        "d": "melde ab, was du nicht kennst"
+      },
+      {
+        "t": "Daten zur Kontowiederherstellung",
+        "d": "sind es noch deine?"
+      },
+      {
+        "t": "E-Mail-Einstellungen",
+        "d": "Weiterleitung, Filter, Delegierung"
+      }
+    ],
+    "cap": "Ein neues Passwort allein reicht nicht. Jemand hat sich möglicherweise einen Weg zurück ins Konto offengelassen."
+  },
+  "fake-mail": {
+    "rows": [
+      {
+        "h": "Von",
+        "t": "Google-Sicherheit <support@example.com>",
+        "n": 1
+      },
+      {
+        "h": "Betreff",
+        "t": "Ihr Konto wird in 24 Stunden geschlossen",
+        "n": 2
+      }
+    ],
+    "body": [
+      {
+        "t": "Sehr geehrte Kundin, sehr geehrter Kunde, wir haben ein Problem festgestellt."
+      },
+      {
+        "t": "Bestätigen Sie hier Ihr Passwort, um Ihr Konto zu behalten.",
+        "n": 3
+      },
+      {
+        "t": "Die Schaltfläche führt zu: accounts-check.example.com",
+        "n": 4
+      }
+    ],
+    "keys": [
+      "Im Namen steht Google, in der Adresse nicht.",
+      "Sie drängt dich zur Eile, damit du nicht zum Nachdenken kommst.",
+      "Sie fragt nach deinem Passwort. Das macht Google nicht per E-Mail.",
+      "Der Link führt woanders hin. Zeige am Computer darauf, ohne zu klicken, um zu sehen, wohin er führt."
+    ],
+    "cap": "Ein erfundenes Beispiel. Echte können viel besser aussehen als dieses."
+  },
+  "alias-parts": {
+    "parts": [
+      {
+        "text": "yourname",
+        "label": "dein eigener Nutzername"
+      },
+      {
+        "text": "+shop",
+        "label": "ein Wort, das du dir für diesen einen Shop ausdenkst"
+      },
+      {
+        "text": "@gmail.com",
+        "label": "bleibt gleich"
+      }
+    ],
+    "cap": "E-Mails an diese Adresse kommen in deinem normalen Posteingang an. Du musst vorher nichts einrichten."
+  },
+  "to-or-bcc": {
+    "a": {
+      "who": "Zwanzig Personen im Feld „An“",
+      "steps": [
+        "Alle bekommen die Nachricht",
+        "Jede Person sieht alle zwanzig Adressen"
+      ],
+      "end": "Du hast die Adressen anderer Leute weitergegeben"
+    },
+    "b": {
+      "who": "Zwanzig Personen im Feld „Bcc“",
+      "steps": [
+        "Alle bekommen die Nachricht",
+        "Niemand sieht die anderen Namen in „Bcc“"
+      ],
+      "end": "Die Liste bleibt bei dir"
+    },
+    "cap": "Gleiche Nachricht, gleiche Personen. Nur das Feld ist ein anderes."
+  },
+  "other-inbox": {
+    "a": {
+      "who": "Gmail holt sie ab (endet)",
+      "steps": [
+        "E-Mails erreichen deine andere Adresse",
+        "Gmail im Web holt sie ab"
+      ],
+      "end": "Endet im Januar 2027"
+    },
+    "b": {
+      "who": "Dein anderer Anbieter leitet sie weiter",
+      "steps": [
+        "E-Mails erreichen deine andere Adresse",
+        "Dieser Anbieter schickt eine Kopie an Gmail"
+      ],
+      "end": "Funktioniert weiter"
+    },
+    "cap": "Der Unterschied ist, wer die Arbeit macht. Die Weiterleitung wird beim anderen Anbieter eingerichtet, nicht in Gmail."
+  }
+}

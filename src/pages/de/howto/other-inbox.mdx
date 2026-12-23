@@ -1,0 +1,82 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: other-inbox
+checked: "2026-12-22"
+for: alle, die ein Yahoo-, Outlook- oder anderes Postfach in Gmail im Browser lesen
+tldr: Im Januar 2027 hört Gmail im Web auf, E-Mails von anderen Anbietern abzurufen. Richte beim anderen Anbieter eine Weiterleitung ein oder nutze die Gmail-App.
+description: Was im Januar 2027 bei Gmailify und POP endet, was nicht betroffen ist und wie du weiterhin E-Mails von deiner anderen Adresse bekommst.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Möglicherweise bekommst du keine Fehlermeldung. Die E-Mails von deiner anderen Adresse erscheinen einfach nicht mehr in Gmail, und du denkst vielleicht, dass niemand schreibt.
+
+## Was endet
+
+Im Januar 2027 entfernt Google zwei Dinge aus Gmail:
+
+- <strong>„Nachrichten von anderen Konten abrufen“.</strong> Gmail im Web hat E-Mails von einem anderen Anbieter für dich abgerufen. Der technische Name dafür ist POP.
+- <strong>Gmailify.</strong> Damit bekam ein Postfach bei einem anderen Anbieter einige Gmail-Funktionen, zum Beispiel den Spamschutz.
+
+Das lässt sich bereits nicht mehr neu einrichten. Was schon eingerichtet ist, funktioniert bis zum Ende.
+
+## Was sich nicht ändert
+
+- Nachrichten, die bereits abgerufen wurden, bleiben in Gmail.
+- „Senden als“ bleibt. Du kannst weiterhin von deiner anderen Adresse aus senden.
+- Andere E-Mail-Apps wie Outlook, Apple Mail oder Thunderbird können dein Gmail-Postfach weiterhin öffnen.
+- Die Gmail-App auf Android, iPhone und iPad kann dein anderes Postfach weiterhin anzeigen.
+- Den einmaligen Import alter E-Mails gibt es weiterhin.
+
+Google hatte geplant, „Senden als“ auch für andere Anbieter zu beenden. Im Dezember 2026 hat Google diesen Plan geändert. In älteren Artikeln steht möglicherweise noch das Gegenteil.
+
+## Betrifft dich das?
+
+1. Öffne Gmail auf einem Computer.
+2. Klicke auf **Einstellungen** und dann auf **Alle Einstellungen aufrufen**.
+3. Öffne **Konten & Import**.
+4. Schau unter **Nachrichten von anderen Konten abrufen** nach.
+
+Wenn dort eine Adresse steht, musst du etwas unternehmen. Wenn der Bereich leer ist, musst du nichts tun.
+
+## Wähle, was du stattdessen tust
+
+<Fig id="other-inbox" />
+
+<strong>Du möchtest alles in einem Posteingang haben.</strong> Richte beim anderen Anbieter eine Weiterleitung ein. Suche dort in den Einstellungen nach „Weiterleitung“ und gib deine Gmail-Adresse ein.
+
+<strong>Du liest meistens auf dem Handy.</strong> Füge das andere Postfach in der Gmail-App hinzu: Tippe oben rechts auf dein Bild und dann auf **Weiteres Konto hinzufügen**. Du kannst alle E-Mails zusammen unter **Alle Posteingänge** sehen.
+
+<strong>Zwei Orte machen dir nichts aus.</strong> Öffne die Website oder die App des anderen Anbieters.
+
+Bei einer Weiterleitung wissen die beiden Postfächer nichts voneinander. Wenn du eine Nachricht in Gmail löschst, bleibt sie im anderen Postfach. Schau dort also ab und zu nach, sonst läuft es voll.
+
+<Callout type="ok">
+Schreibe vom Handy einer befreundeten Person oder von einem anderen Konto an deine andere Adresse. Die Nachricht erscheint dort, wo du sie jetzt erwartest.
+</Callout>
+
+## Häufige Fragen
+
+<Q q="Ist meine eigene Gmail-Adresse betroffen?">
+
+Nein. E-Mails an deine @gmail.com-Adresse kommen wie bisher an. Es geht hier nur um E-Mails von anderen Anbietern.
+
+</Q>
+
+<Q q="Mein Anbieter bietet keine Weiterleitung an.">
+
+Dann füge dieses Postfach in der Gmail-App auf deinem Handy hinzu. Nutze auf einem Computer die eigene Website des Anbieters oder ein E-Mail-Programm.
+
+</Q>
+
+<Quiz
+  q="Du liest deine Yahoo-E-Mails in der Gmail-App auf deinem Handy. Was passiert im Januar 2027?"
+  options={["Es funktioniert nicht mehr", "Es funktioniert weiter", "Du musst eine neue Yahoo-Adresse erstellen"]}
+  answer={2}
+  why="Das Ende betrifft Gmail in einem Browser. Die App verbindet sich auf andere Weise, und laut Google bleibt das bestehen. Besondere Gmailify-Funktionen, wie der Spamschutz von Gmail, gelten für dieses Postfach nicht mehr."
+/>
+
+<Checkpoint id="other-inbox" items={["Du hast unter „Nachrichten von anderen Konten abrufen“ nachgesehen", "Du hast dich für einen der drei Wege entschieden", "Eine Testnachricht an deine andere Adresse ist bei dir angekommen"]} />

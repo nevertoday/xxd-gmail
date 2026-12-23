@@ -1,0 +1,75 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hide-addresses
+checked: "2026-12-22"
+for: alle, die an eine Gruppe schreiben
+tldr: Trage die Adressen in Bcc ein, nicht in An oder Cc.
+description: Nutze Bcc, damit Menschen, die dieselbe Nachricht bekommen, die E-Mail-Adressen der anderen nicht sehen.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Wenn du 20 Personen in **An** einträgst, gibst du jeder von ihnen die anderen 19 E-Mail-Adressen. Eine Person antwortet allen, eine andere speichert die Liste. Du kannst das nicht zurücknehmen.
+
+<Fig id="to-or-bcc" />
+
+## Bcc nutzen
+
+1. Klicke in Gmail auf **Schreiben**.
+2. Gib im Feld **An** deine eigene Adresse ein.
+3. Öffne das Feld **Bcc**. Es steht neben An und Cc.
+4. Gib die anderen Adressen in **Bcc** ein, mit einem Komma dazwischen.
+5. Schau noch einmal auf **An** und **Cc**. Dort sollte nur deine eigene Adresse stehen.
+6. Schreibe deine Nachricht und klicke auf **Senden**.
+
+<Callout type="ok">
+Öffne die Nachricht in deinem Ordner „Gesendet“. Deine eigene Adresse steht in An. Alle anderen stehen in Bcc.
+</Callout>
+
+## Wer sieht was
+
+| Feld | Wer die Personen darin sehen kann |
+| --- | --- |
+| An | alle, die die Nachricht bekommen |
+| Cc | alle, die die Nachricht bekommen |
+| Bcc | nur du. Personen in Bcc sehen sich gegenseitig nicht |
+
+Wer in Bcc steht, sieht allerdings die Personen in An und Cc. Wenn jemand mit „Allen antworten“ antwortet, bekommen die Personen in Bcc diese Antwort nicht.
+
+## Erkläre, warum
+
+Eine Nachricht, in der man die eigene Adresse nicht sieht, sieht aus wie Werbung. Beginne mit einer Zeile: „Ich schreibe an alle Eltern der Klasse 4b. Die Adressen stehen in Bcc, damit sie privat bleiben.“
+
+## Du hast die Nachricht falsch abgeschickt
+
+Direkt nachdem du auf **Senden** geklickt hast, zeigt Gmail unten auf dem Bildschirm für einige Sekunden **Rückgängig** an. Du kannst diese Zeit verlängern: Klicke auf **Einstellungen**, dann auf **Alle Einstellungen aufrufen** und suche nach **E-Mail zurückrufen**.
+
+Danach lässt sich eine Nachricht nicht mehr zurückrufen.
+
+## Wenn du das oft machst
+
+Gmail begrenzt, wie vielen Menschen du an einem Tag schreiben kannst. Die aktuellen Zahlen stehen auf [Googles Seite zu den Sendelimits](https://support.google.com/mail/answer/22839). Für eine Gruppe, der du immer wieder schreibst, ist eine Google Group besser geeignet.
+
+<Callout type="no">
+Nutze das nicht für Werbung an Menschen, die nie darum gebeten haben. Die Regeln von Gmail verbieten das, und dein Konto kann eingeschränkt oder geschlossen werden.
+</Callout>
+
+## Fragen, die oft gestellt werden
+
+<Q q="Können Personen, denen du schreibst, herausfinden, dass auch andere die Nachricht bekommen haben?">
+
+Sie können die Namen in Bcc nicht sehen. Aber dein Text verrät es möglicherweise, zum Beispiel mit „Hallo zusammen“. In Gmail kann eine Person in Bcc sehen, dass sie in Bcc hinzugefügt wurde.
+
+</Q>
+
+<Quiz
+  q="Jemand in Bcc klickt auf „Allen antworten“. Wer bekommt die Antwort?"
+  options={["Alle in Bcc", "Du und die Personen in An und Cc"]}
+  answer={2}
+  why="Die Person kann die anderen in Bcc nicht sehen, also kann ihre Antwort nicht dorthin gehen."
+/>
+
+<Checkpoint id="hide-addresses" items={["Nur deine eigene Adresse steht in An", "Alle anderen stehen in Bcc", "Deine erste Zeile sagt, warum man die Nachricht bekommen hat"]} />

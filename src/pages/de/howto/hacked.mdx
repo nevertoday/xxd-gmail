@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hacked
+checked: "2026-12-22"
+for: alle, die E-Mails, Geräte oder Änderungen sehen, die nicht von ihnen stammen
+tldr: Ins Konto kommen, das Passwort ändern, unbekannte Geräte rauswerfen und dann jede Einstellung prüfen, die eine fremde Person geändert haben könnte.
+description: Schritte, um ein gehacktes Google-Konto zurückzuholen, einschließlich der Gmail-Einstellungen, die viele zu prüfen vergessen.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Viele Menschen ändern das Passwort und denken, damit sei es erledigt. Eine Woche später verlassen immer noch E-Mails das Konto, weil die fremde Person eine Weiterleitung eingerichtet hatte. Ein neues Passwort ist der erste Schritt, nicht der letzte.
+
+Diese Anzeichen solltest du ernst nehmen:
+
+- eine unbekannte Anmeldung oder ein unbekanntes Gerät
+- Freundinnen und Freunde bekommen seltsame E-Mails von dir
+- du bekommst keine E-Mails mehr oder es fehlen Nachrichten
+- deine Telefonnummer oder E-Mail-Adresse zur Kontowiederherstellung wurde geändert
+
+<Fig id="close-doors" />
+
+## 1. Ins Konto kommen
+
+Wenn dein Passwort noch funktioniert, melde dich unter `myaccount.google.com` an. Falls nicht, nutze die Seite zur Kontowiederherstellung von Google. Wie das gut klappt, steht in [Wieder ins Konto kommen, wenn du dein Passwort vergessen hast](/de/howto/forgot-password/). Beeile dich: Wenn eine fremde Person deine Angaben zur Kontowiederherstellung geändert hat, sendet Google möglicherweise noch 7 Tage lang Codes an die alten Angaben.
+
+## 2. Das Passwort ändern
+
+Wähle unter **Sicherheit und Anmeldung** den Punkt **Passwort**. Nimm ein Passwort, das du noch nie verwendet hast. Ändere es danach auf jeder Website, auf der du dasselbe verwendet hast, angefangen bei deiner Bank.
+
+## 3. Alle rauswerfen, die nicht dazugehören
+
+1. Wähle unter **Meine Geräte** den Punkt **Alle Geräte verwalten**. Melde alles ab, was du nicht kennst.
+2. Antworte unter **Kürzlich aufgetretene Vorkommnisse** bei jedem Vorkommnis, das nicht von dir stammt, mit **Nein, das war ich nicht**.
+3. Prüfe die Telefonnummer zur Kontowiederherstellung, die E-Mail-Adresse zur Kontowiederherstellung, die Kontakte für die Kontowiederherstellung und die Passkeys. Entferne, was nicht dir gehört.
+4. Entferne verknüpfte Apps, die du nicht kennst. Siehe [Apps entfernen, die auf dein Konto zugreifen können](/de/howto/third-party/).
+
+## 4. Die Gmail-Einstellungen prüfen
+
+Das ist der Teil, den viele vergessen. Klicke in Gmail auf einem Computer auf **Einstellungen**, dann auf **Alle Einstellungen aufrufen** und schau dir jeden dieser Punkte an:
+
+- <strong>Weiterleitung.</strong> Werden deine E-Mails an eine Adresse gesendet, die du nicht kennst?
+- <strong>Filter und blockierte Adressen.</strong> Ein Filter kann E-Mails von deiner Bank verstecken oder löschen.
+- <strong>Delegierung.</strong> Hat eine andere Person Zugriff auf dein Postfach bekommen?
+- <strong>Senden als und dein Name.</strong> Sind das noch deine?
+- <strong>Abwesenheitsnotiz.</strong> Gibt es eine automatische Antwort, die du nicht geschrieben hast?
+
+Schau auch im Ordner „Gesendet“ und im Papierkorb nach. Sie können zeigen, was die Person getan hat.
+
+<Callout type="ok">
+Jede Adresse, jedes Gerät, jede App und jede Regel in deinem Konto stammt von dir.
+</Callout>
+
+## 5. Die Tür endgültig schließen
+
+Aktiviere die 2-Faktor-Authentifizierung und drucke neue Back-up-Codes aus: [Dein Konto absichern und Wege zurück einrichten](/de/start/2-lock-it/).
+
+## 6. Über das Konto hinausdenken
+
+- Informiere deine Bank, falls Karten- oder Bankdaten in deinen E-Mails standen oder im Konto gespeichert waren.
+- Sag deinen Kontakten Bescheid, dass Nachrichten von dir möglicherweise gefälscht waren.
+- Prüfe deinen Computer auf Schadsoftware. Wenn sie dort bleibt, kann sie auch das neue Passwort mitlesen.
+
+<Callout type="no">
+Antworte nicht, wenn dir jemand schreibt und anbietet, das Konto „zurückzuhacken“. Das ist oft die zweite Betrugsmasche.
+</Callout>
+
+## Fragen, die viele stellen
+
+<Q q="Sollte ich das Konto löschen und neu anfangen?">
+
+Jetzt noch nicht. Solange das Konto besteht, kannst du sehen, was geöffnet, gespeichert oder bezahlt wurde. Google schlägt vor, das mit dem Sicherheitscheck zu prüfen, bevor du etwas löschst.
+
+</Q>
+
+<Q q="Wie ist jemand ins Konto gekommen?">
+
+Oft über eine gefälschte Seite, ein Passwort, das anderswo durchgesickert ist, oder Schadsoftware. Möglicherweise findest du es nie heraus. Die Schritte oben sind dieselben.
+
+</Q>
+
+<Checkpoint id="hacked" items={["Das Passwort ist neu, hier und überall sonst, wo du das alte verwendet hast", "Es sind keine unbekannten Geräte, Apps, Angaben zur Kontowiederherstellung oder Passkeys mehr vorhanden", "Weiterleitung, Filter und Delegierung sind geprüft", "Die 2-Faktor-Authentifizierung ist aktiviert"]} />

@@ -1,0 +1,330 @@
+{
+  "groups": {
+    "Your account": "Dein Konto",
+    "Getting in and back in": "Anmelden und wieder ins Konto kommen",
+    "Staying safe": "Sicher bleiben",
+    "Everyday mail": "E-Mails im Alltag"
+  },
+  "entries": {
+    "google-account": {
+      "title": "Google-Konto",
+      "one": "Ein Google-Konto ist das Konto, bei dem du dich anmeldest. Gmail ist einer der Dienste, die du damit öffnen kannst.",
+      "like": "Stell dir ein Gebäude mit einer Eingangstür vor. Das Konto ist der Schlüssel zu dieser Tür. Gmail ist ein Raum darin. Verlierst du den Schlüssel, verlierst du jeden Raum, nicht nur einen.",
+      "here": [
+        "Mit derselben Anmeldung öffnest du auch YouTube, Google Play, Google Drive, Kalender und Fotos. Dein Konto siehst du, wenn du auf einer Google-Seite oben rechts dein Bild oder deinen Anfangsbuchstaben auswählst.",
+        "Du kannst auch ein Google-Konto ohne Gmail haben. Wenn du ein Konto erstellst, kannst du dafür eine E-Mail-Adresse nutzen, die du schon hast."
+      ],
+      "myths": [
+        "„Ich nutze nur Gmail, also habe ich kein Google-Konto.“ ==Um Gmail zu nutzen, brauchst du ein Google-Konto.== Wenn du das eine hast, hast du auch das andere.",
+        "„Wenn ich die Gmail-App lösche, ist mein Konto weg.“ Die App ist nur ein Weg, deine E-Mails zu öffnen. Das Konto bleibt."
+      ]
+    },
+    "gmail-address": {
+      "title": "Gmail-Adresse",
+      "one": "Deine Gmail-Adresse endet auf @gmail.com. Andere schreiben an diese Adresse, und du meldest dich damit an.",
+      "like": "Sie ist wie der Name an deinem Briefkasten. Briefe erreichen dich darüber. Sie ist nicht geheim, und sie ist nicht der Schlüssel.",
+      "here": [
+        "Der Teil vor dem @ ist dein Nutzername. Er kann 6 bis 30 Zeichen haben: Buchstaben, Zahlen und Punkte.",
+        "Punkte machen keinen Unterschied. `yourname@gmail.com` und `your.name@gmail.com` sind dieselbe Adresse, und niemand sonst kann die Version mit Punkten bekommen."
+      ],
+      "myths": [
+        "„Jemand hat meine Adresse mit einem Punkt darin, also bekommt diese Person meine E-Mails.“ Nein. Alle Versionen mit Punkten gehören dir. Wenn du E-Mails für eine fremde Person bekommst, hat sich beim Senden jemand vertippt.",
+        "„Eine Adresse lässt sich nie ändern.“ Eine Hilfeseite von Google beschreibt inzwischen, wie das geht. Aber nicht jedes Konto hat diese Möglichkeit.",
+        "„Wenn ich meine Adresse lösche, kann ich sie später wieder nehmen.“ Google vergibt eine gelöschte Adresse an niemanden als neue Adresse."
+      ]
+    },
+    "alternate-email": {
+      "title": "Alternative E-Mail-Adresse",
+      "one": "Eine alternative E-Mail-Adresse ist eine weitere Adresse in deinem Konto, mit der du dich ebenfalls anmelden kannst.",
+      "like": "Das ist ein zweiter Name am selben Briefkasten. Beide Namen führen zur selben Person.",
+      "here": [
+        "Wenn du deine @gmail.com-Adresse änderst, bleibt die alte als alternative E-Mail-Adresse im Konto. E-Mails an diese Adresse bekommst du weiterhin.",
+        "Du kannst auch eine Adresse von einem anderen Anbieter hinzufügen. Öffne `myaccount.google.com`, wähle **Persönliche Daten** und dann **E-Mail**."
+      ],
+      "listTitle": "Mehrere Adressen, verschiedene Aufgaben",
+      "listHead": [
+        "Adresse",
+        "Wofür sie da ist"
+      ],
+      "list": [
+        [
+          "E-Mail-Adresse Ihres Google-Kontos",
+          "Die Hauptadresse. Du meldest dich damit an, und andere sehen sie"
+        ],
+        [
+          "Alternative E-Mail-Adresse",
+          "Damit kannst du dich ebenfalls anmelden"
+        ],
+        [
+          "E-Mail-Adresse zur Kontowiederherstellung",
+          "Dorthin schreibt Google, wenn du nicht mehr ins Konto kommst"
+        ],
+        [
+          "Kontakt-E-Mail-Adresse",
+          "Dorthin schickt Google Neuigkeiten zu deinem Konto, wenn du eine eingerichtet hast"
+        ]
+      ],
+      "myths": [
+        "„Alternative E-Mail-Adresse und E-Mail-Adresse zur Kontowiederherstellung sind dasselbe.“ Sie haben verschiedene Aufgaben. Prüfe, ob du eine E-Mail-Adresse zur Kontowiederherstellung hast, auch wenn du eine alternative E-Mail-Adresse hast."
+      ]
+    },
+    "account-country": {
+      "title": "Land des Kontos",
+      "one": "Das Land, das Google mit deinem Konto verknüpft. Es entscheidet, welche Bedingungen gelten und welches Google-Unternehmen für dich zuständig ist.",
+      "like": "Es ist wie das Recht, unter das ein Vertrag fällt. Du merkst es selten, aber es steht darin.",
+      "here": [
+        "Bei einem neuen Konto ist es der Ort, an dem du es erstellt hast. Nach einem Jahr richtet sich Google danach, wo du seine Dienste meistens nutzt.",
+        "Um es zu sehen, melde dich an und öffne die Nutzungsbedingungen von Google. Die Landesversion steht ziemlich weit oben."
+      ],
+      "myths": [
+        "„Wenn ich es ändere, bekomme ich andere Apps.“ Nein. Der Store richtet sich nach dem Land für Google Play, und das ist eine andere Einstellung.",
+        "„Ein Urlaub ändert es.“ Laut Google haben häufige Reisen im Allgemeinen keinen Einfluss darauf. Nach einem Umzug kann es ungefähr ein Jahr dauern."
+      ]
+    },
+    "inactive-account": {
+      "title": "Inaktives Konto",
+      "one": "Ein persönliches Google-Konto, das zwei Jahre lang niemand genutzt hat. Google löscht es möglicherweise samt allem, was darin ist.",
+      "like": "Stell dir ein Schließfach am Bahnhof vor, das jahrelang niemand geöffnet hat. Eines Tages räumt das Personal es aus.",
+      "here": [
+        "Nutzen bedeutet: angemeldet sein und etwas tun, zum Beispiel eine E-Mail lesen, ein Video ansehen oder suchen. Eine Kleinigkeit reicht.",
+        "Bevor Google etwas löscht, schreibt es an das Konto und an dessen E-Mail-Adresse zur Kontowiederherstellung."
+      ],
+      "myths": [
+        "„Mein Handy ist jeden Tag an, also sind alle meine Konten aktiv.“ Google zählt jedes Konto für sich.",
+        "„Google löscht es auf den Tag genau.“ Google schreibt, dass es sich das Recht dazu vorbehält. Verlass dich nicht auf zusätzliche Zeit."
+      ]
+    },
+    "inactive-account-manager": {
+      "title": "Kontoinaktivität-Manager",
+      "one": "Ein Plan in deinem Konto: wen Google benachrichtigen soll und was diese Personen herunterladen dürfen, wenn du das Konto nicht mehr nutzt.",
+      "like": "Das ist so, als würdest du einer Vertrauensperson einen versiegelten Brief geben. Geöffnet wird er erst, wenn es so weit ist.",
+      "here": [
+        "Du wählst aus, wie lange Google wartet, und benennst bis zu 10 Personen. Für jede Person legst du fest, welche Daten sie bekommt oder dass sie nur eine Nachricht erhält.",
+        "Du findest das unter `myaccount.google.com/inactive`. Du kannst es jederzeit ändern oder ausschalten."
+      ],
+      "myths": [
+        "„Die Personen, die ich nenne, können meine E-Mails schon jetzt lesen.“ Sie erfahren nichts, bis der Plan startet.",
+        "„Meine Familie kommt sowieso rein.“ Google gibt niemals Passwörter heraus. Ohne einen Plan muss sie eine Anfrage stellen, und Google entscheidet."
+      ]
+    },
+    "storage": {
+      "title": "Google-Speicherplatz",
+      "one": "Der Speicherplatz, den sich Gmail, Drive und Fotos teilen. Wenn er voll ist, geht auch bei E-Mails nichts mehr.",
+      "like": "Drei Personen teilen sich einen Schrank. Wenn eine Person ihn mit Kisten vollstellt, bekommen die anderen nichts mehr hinein.",
+      "here": [
+        "Spam und Papierkorb belegen Speicherplatz, bis sie geleert werden. Auf Android zählen auch Sicherungskopien vom Handy und von WhatsApp mit.",
+        "Um zu sehen, was am meisten verbraucht, öffne `one.google.com/storage/management`."
+      ],
+      "myths": [
+        "„Ich habe es gelöscht, also ist der Platz frei.“ Erst wenn du den Papierkorb leerst. Danach kann es 48 bis 72 Stunden dauern, bis sich die Zahl ändert.",
+        "„Dateien, die andere mit mir teilen, verbrauchen meinen Speicherplatz.“ In Drive zählt eine Datei nur für die Person, der sie gehört."
+      ]
+    },
+    "recovery-email": {
+      "title": "E-Mail-Adresse zur Kontowiederherstellung",
+      "one": "Eine weitere E-Mail-Adresse von dir. Google nutzt sie, um dir wieder ins Konto zu helfen und dich zu warnen.",
+      "like": "Das ist so, als würdest du der Hausverwaltung eine zweite Telefonnummer geben, falls du bei der ersten nicht rangehst.",
+      "here": [
+        "Google kann dorthin einen Code schicken, wenn du ausgesperrt bist. Es schickt auch eine Warnung dorthin, wenn etwas nicht stimmt oder wenn dein Speicherplatz fast voll ist.",
+        "Wähle eine Adresse, die du regelmäßig öffnest, und nicht die Gmail-Adresse selbst."
+      ],
+      "myths": [
+        "„Ich kann sie hinzufügen, wenn ich sie brauche.“ Solange du ausgesperrt bist, kannst du sie nicht hinzufügen.",
+        "„Meine alte Schuladresse reicht.“ Nur wenn du sie noch öffnen kannst. Prüfe das einmal im Jahr."
+      ]
+    },
+    "recovery-phone": {
+      "title": "Telefonnummer zur Kontowiederherstellung",
+      "one": "Deine eigene Handynummer. Google kann dir dorthin einen Code schicken, wenn du ausgesperrt bist.",
+      "like": "Das ist die Nummer, unter der die Bank anruft und fragt: Warst du das?",
+      "here": [
+        "Google rät zu einem Handy, das SMS empfangen kann, nur dir gehört und bei dir bleibt.",
+        "Nachdem du sie geändert hast, kann es bis zu 7 Tage dauern, bis Google sich auf die neue Nummer verlässt."
+      ],
+      "myths": [
+        "„Das ist dieselbe Nummer wie für die 2-Faktor-Authentifizierung.“ Das sind zwei Einstellungen. Wenn sich deine Nummer ändert, ändere beide.",
+        "„Meine neue SIM-Karte reicht.“ Im Konto steht noch die alte Nummer, bis du sie änderst."
+      ]
+    },
+    "recovery-contact": {
+      "title": "Kontakt für die Kontowiederherstellung",
+      "one": "Eine Vertrauensperson, die gegenüber Google bestätigen kann, dass wirklich du es bist.",
+      "like": "Du hast deinen Schlüssel verloren, und deine Nachbarn sagen dem Schlüsseldienst: Ja, diese Person wohnt hier. Einen Schlüssel bekommen sie aber nie.",
+      "here": [
+        "Die Person braucht ein Google-Konto. Du lädst sie ein, und sie hat 7 Tage Zeit, die Einladung anzunehmen. Danach dauert es weitere 7 Tage, bis sie helfen kann.",
+        "Wenn du ausgesperrt bist, zeigt dir Google eine Zahl. Du sagst sie der Person, und sie wählt auf ihrem eigenen Gerät dieselbe Zahl aus. Die Zahl gilt 15 Minuten lang, also ruf sie an."
+      ],
+      "myths": [
+        "„Die Person kann meine E-Mails lesen.“ Sie bekommt keinen Zugriff auf dein Konto.",
+        "„Sie sieht meine Sicherheitswarnungen.“ Nein. Die gehen an deine E-Mail-Adresse zur Kontowiederherstellung und an deine Telefonnummer zur Kontowiederherstellung.",
+        "„Alle können einen haben.“ Arbeitskonten, Kinderkonten und Konten im erweiterten Sicherheitsprogramm können keinen hinzufügen."
+      ]
+    },
+    "backup-codes": {
+      "title": "Back-up-Codes",
+      "one": "Ein Satz aus 10 Codes für den zweiten Schritt. Jeder funktioniert einmal, und keiner davon braucht dein Handy.",
+      "like": "Sie sind Ersatzschlüssel in einem verschlossenen Umschlag. Du hoffst, dass du sie nie brauchst, und bist froh, dass es sie gibt.",
+      "here": [
+        "Du kannst sie nur bekommen, wenn die 2-Faktor-Authentifizierung eingeschaltet ist. Drucke sie aus und bewahre sie bei deinem Reisepass auf.",
+        "Um einen zu nutzen, wähle **Andere Option wählen**, wenn Google nach dem zweiten Schritt fragt."
+      ],
+      "myths": [
+        "„Ein Code ersetzt mein Passwort.“ Nein. Er ist der zweite Schritt. Das Passwort brauchst du trotzdem noch.",
+        "„Ich habe einen neuen Satz erstellt, also habe ich jetzt zwanzig.“ Ein neuer Satz macht den alten ungültig.",
+        "„Der Support hat mich danach gefragt.“ Google fragt nur auf der Anmeldeseite nach einem Back-up-Code. Alle anderen wollen dich bestehlen."
+      ]
+    },
+    "two-step": {
+      "title": "2-Faktor-Authentifizierung",
+      "one": "Nach dem Passwort fragt Google nach einem zweiten Nachweis, dass du es bist.",
+      "like": "Ein Geldautomat will deine Karte und deine PIN. Das eine ohne das andere nützt nichts.",
+      "here": [
+        "Der zweite Nachweis kann ein Tippen auf deinem Handy sein, ein Code aus einer App, ein Code per SMS, ein Sicherheitsschlüssel oder ein Back-up-Code.",
+        "Auf einem Gerät, das nur du nutzt, kannst du ein Kästchen anhaken, damit nicht jedes Mal gefragt wird."
+      ],
+      "myths": [
+        "„Das ist zu umständlich.“ Auf deinen eigenen Geräten merkst du es kaum.",
+        "„Jetzt kann mich niemand mehr austricksen.“ Wer dein Konto stehlen will, kann dich trotzdem nach dem Code fragen. Lies ihn niemals jemandem vor.",
+        "„Es fragt nach zwei Passwörtern.“ Nein. Der zweite Nachweis ist etwas, das du hast, nicht etwas, das du dir merkst."
+      ]
+    },
+    "passkey": {
+      "title": "Passkey",
+      "one": "Eine Möglichkeit, dich anzumelden, indem du dein eigenes Gerät entsperrst, mit deinem Fingerabdruck, deinem Gesicht oder deiner PIN.",
+      "like": "Ein Passwort ist ein Wort, das alle nachsprechen können. Ein Passkey ist ein Schlüssel in deiner Tasche. Niemand kann ihn mithören.",
+      "here": [
+        "Du erstellst einen pro Gerät oder bewahrst einen auf einem physischen Sicherheitsschlüssel auf. Er zählt als beide Schritte, weil du das Gerät hast und es entsperren kannst.",
+        "Dein Fingerabdruck oder dein Gesicht bleibt auf dem Gerät. Google bekommt das nicht.",
+        "Wenn du das Gerät verlierst, melde dich woanders an und entferne seinen Passkey."
+      ],
+      "myths": [
+        "„Mit einem Passkey habe ich kein Passwort mehr.“ Dein Passwort bleibt, und du kannst es weiter nutzen.",
+        "„Ich kann ihn am Computer in der Bibliothek einrichten.“ Niemals auf einem gemeinsam genutzten Gerät. Wer es entsperren kann, kann auch dein Konto öffnen."
+      ]
+    },
+    "google-prompt": {
+      "title": "Aufforderung von Google",
+      "one": "Eine Nachricht auf deinem Handy, die fragt, ob du dich gerade anmeldest. Du tippst auf Ja oder Nein.",
+      "like": "Jemand klingelt an deiner Tür, und du schaust durch das Fenster, bevor du öffnest.",
+      "here": [
+        "Sie erscheint auf Handys, die in deinem Konto angemeldet sind. Sie zeigt das Gerät und den Ort der Person, die sich anmeldet.",
+        "Google empfiehlt sie eher als Codes per SMS, weil sie nur an deine angemeldeten Geräte geht."
+      ],
+      "myths": [
+        "„Ich tippe einfach auf Ja, damit sie weggeht.“ Damit lässt du eine fremde Person rein. ==Wenn du dich nicht anmeldest, tippe auf Nein.==",
+        "„Sie braucht Mobilfunkempfang.“ Sie braucht Internet. WLAN reicht."
+      ]
+    },
+    "phishing": {
+      "title": "Phishing",
+      "one": "Eine Nachricht oder Seite, die sich als jemand ausgibt, dem du vertraust, damit du dein Passwort, deinen Code oder Geld hergibst.",
+      "like": "Ein Mann in Uniform klingelt und sagt, er müsse den Zähler ablesen. Die Uniform beweist nichts.",
+      "here": [
+        "Gmail verschiebt viele davon in den Spam oder zeigt eine Warnung. Es fängt aber nicht alle ab.",
+        "Laut Google fragt Gmail niemals per E-Mail nach deinem Passwort."
+      ],
+      "myths": [
+        "„Ich würde merken, wenn sie gefälscht ist.“ Die guten sehen perfekt aus. Öffne die Seite selbst, dann spielt das keine Rolle.",
+        "„Sie kam von jemandem aus meinem Freundeskreis, also ist sie sicher.“ Möglicherweise wurde genau das Konto dieser Person gestohlen."
+      ]
+    },
+    "linked-app": {
+      "title": "Verknüpfte App",
+      "one": "Eine App oder Website eines anderen Unternehmens, die mit deinem Google-Konto verbunden ist.",
+      "like": "Du hast der Reinigungskraft einen Schlüssel gegeben. Wenn sie nicht mehr kommt, solltest du den Schlüssel zurückfordern.",
+      "here": [
+        "Manche Verknüpfungen lassen dich nur anmelden. Andere erlauben der App, Dinge zu lesen oder zu ändern, zum Beispiel deinen Kalender oder deine E-Mails.",
+        "Du siehst alle unter `myaccount.google.com/linkedapps` und kannst jede einzelne entfernen."
+      ],
+      "myths": [
+        "„Ich habe die App gelöscht, also hat sie keinen Zugriff mehr.“ Die Berechtigung bleibt bestehen, bis du sie entfernst.",
+        "„Wenn ich sie entferne, werden meine Daten dort gelöscht.“ Sie werden nicht gelöscht. Du musst dieses Unternehmen fragen."
+      ]
+    },
+    "session": {
+      "title": "Sitzung",
+      "one": "Ein Zeitraum, in dem du angemeldet bist, in einem Browser oder einer App auf einem Gerät.",
+      "like": "Du kannst an einem Tag durch drei Türen in dasselbe Gebäude gehen. Der Sicherheitsdienst schreibt drei Zeilen auf, aber es bist immer noch du.",
+      "here": [
+        "In der Liste deiner Geräte kann ein Handy mehrmals erscheinen. Ein neuer Browser, eine neue App oder ein privates Fenster starten jeweils eine Sitzung.",
+        "Um ein Gerät komplett auszusperren, melde dich von jeder Sitzung mit seinem Namen ab."
+      ],
+      "myths": [
+        "„Drei Einträge bedeuten drei fremde Personen.“ Normalerweise sind das drei eigene Sitzungen von dir.",
+        "„Die Uhrzeit zeigt, wann jemand meine E-Mails gelesen hat.“ Nicht immer. Apps verbinden sich im Hintergrund von selbst."
+      ]
+    },
+    "label": {
+      "title": "Label",
+      "one": "Ein Name, den du einer Nachricht gibst, damit du sie mit ähnlichen wiederfindest.",
+      "like": "Ein Ordner ist eine Kiste, und ein Blatt Papier kann nur in einer Kiste liegen. Ein Label ist ein Aufkleber, und ein Blatt kann drei davon haben.",
+      "here": [
+        "Klicke links auf ein Label, und du siehst alles, was es trägt. Nur du siehst deine Labels. Die Menschen, denen du schreibst, sehen sie nicht."
+      ],
+      "myths": [
+        "„Die Nachricht hat ein Label, also kann ich sie aus dem Posteingang löschen.“ Löschen entfernt sie überall. Um sie nur aus dem Posteingang zu räumen, archiviere sie.",
+        "„Mehr Labels bedeuten mehr Ordnung.“ Drei, die du nutzt, sind besser als zwanzig, die du vergisst."
+      ]
+    },
+    "filter": {
+      "title": "Filter",
+      "one": "Eine Regel, die Gmail auf neue E-Mails anwendet: Wenn sie so aussehen, mach das.",
+      "like": "Jemand sortiert deine Post, bevor du nach Hause kommst. Rechnungen nach links, Werbung in den Müll.",
+      "here": [
+        "Ein Filter kann ein Label vergeben, archivieren, löschen, mit einem Stern markieren oder weiterleiten. Du erstellst ihn auf einem Computer.",
+        "Alle deine Filter findest du in **Einstellungen** unter **Filter und blockierte Adressen**."
+      ],
+      "myths": [
+        "„Ein Filter kann keinen Schaden anrichten.“ Ein vergessener Filter kann jahrelang wichtige E-Mails verstecken. Nach einem Einbruch schau zuerst hier nach.",
+        "„Er erfasst auch jede Antwort.“ Eine Antwort wird nur gefiltert, wenn sie selbst zur Regel passt."
+      ]
+    },
+    "alias": {
+      "title": "E-Mail-Alias",
+      "one": "Eine andere Form deiner Adresse, die dich ebenfalls erreicht, zum Beispiel mit einem Pluszeichen und einem Wort.",
+      "like": "Deine Freundinnen und Freunde rufen dich mit einem Namen und deine Kolleginnen und Kollegen mit einem anderen. Beide Namen meinen dich, und du merkst, wer dich ruft.",
+      "here": [
+        "E-Mails an `yourname+shop@gmail.com` kommen bei `yourname@gmail.com` an. Du musst dafür nichts einrichten."
+      ],
+      "myths": [
+        "„Er versteckt meine echte Adresse.“ Das tut er nicht. Alle können sehen, was vor dem Pluszeichen steht."
+      ]
+    },
+    "bcc": {
+      "title": "Bcc",
+      "one": "Ein Feld für Personen, die eine Nachricht bekommen sollen, ohne dass die anderen ihre Adresse sehen.",
+      "like": "Du steckst denselben Brief in zwanzig Umschläge. Niemand findet eine Liste der anderen neunzehn.",
+      "here": [
+        "Personen in Bcc sehen, wer in An und Cc steht. Sie sehen einander nicht.",
+        "Wenn jemand auf „Allen antworten“ klickt, bekommen die Personen in Bcc diese Antwort nicht."
+      ],
+      "myths": [
+        "„Cc ist der höfliche Weg, vielen Menschen zu schreiben.“ In Cc sehen alle jede Adresse."
+      ]
+    },
+    "pop-imap": {
+      "title": "POP und IMAP",
+      "one": "Zwei Wege für ein E-Mail-Programm, E-Mails von einem Anbieter abzuholen. POP lädt Kopien herunter. IMAP zeigt überall dasselbe Postfach.",
+      "like": "POP bringt dir eine Fotokopie der Post. IMAP gibt dir ein Fenster in den Briefkasten selbst.",
+      "here": [
+        "Bei IMAP ist eine Nachricht, die du auf dem Handy löschst, auch auf dem Computer weg. Bei POP bleiben solche Änderungen normalerweise auf einem Gerät.",
+        "Im Januar 2027 hört Gmail im Web damit auf, E-Mails per POP von anderen Anbietern abzuholen. Andere E-Mail-Apps können dein Gmail weiterhin per POP oder IMAP öffnen."
+      ],
+      "myths": [
+        "„Gmail beendet POP komplett.“ Nur das Abholen aus anderen Postfächern, im Browser. Die Gmail-App für Android kann das weiterhin."
+      ]
+    },
+    "takeout": {
+      "title": "Google Takeout",
+      "one": "Googles eigene Seite zum Herunterladen einer Kopie deiner Daten.",
+      "like": "Du fotokopierst deine Unterlagen und bewahrst die Kopien bei deiner Schwester auf. Die Originale bleiben, wo sie sind.",
+      "here": [
+        "Du wählst die Dienste aus, und Google schickt dir einen Link, sobald die Dateien fertig sind. Die Dateien stehen ungefähr 7 Tage lang bereit."
+      ],
+      "myths": [
+        "„Ein Export löscht meine Daten bei Google.“ Er erstellt nur eine Kopie.",
+        "„In Google Drive gespeichert ist sicher.“ Wenn du das Konto verlierst, verlierst du auch diese Kopie."
+      ]
+    }
+  }
+}

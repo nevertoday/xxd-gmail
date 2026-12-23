@@ -1,0 +1,63 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 5
+checked: "2026-12-22"
+tldr: Richte das neue Handy oder die neue Nummer ein, solange das alte Handy oder die alte Nummer noch funktioniert, warte eine Woche und trenne dich erst dann davon.
+description: Die sichere Reihenfolge beim Wechsel deines Handys oder deiner Telefonnummer, ohne aus deinem Google-Konto ausgesperrt zu werden.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Meistens läuft es so ab. Jemand verkauft das alte Handy, legt eine neue SIM-Karte in das neue ein und öffnet Gmail. Google schickt den Code an die alte Nummer. Diese Nummer gehört jetzt niemandem mehr oder einer fremden Person.
+
+Nur die Reihenfolge ist falsch. <mark>Vom Alten trennst du dich zuletzt.</mark>
+
+<Fig id="new-phone" />
+
+## Du bekommst ein neues Handy und behältst die Nummer
+
+1. <strong>Suche deine <Term k="backup-codes" text="Back-up-Codes" /> heraus.</strong> Wenn du sie nicht findest, erstelle jetzt neue Codes.
+2. <strong>Melde dich auf dem neuen Handy an</strong>, solange das alte noch neben dir liegt. Auf dem alten erscheint möglicherweise eine <Term k="google-prompt" text="Aufforderung von Google" />. Tippe auf **Ja**.
+3. <strong>Übertrage deine Authenticator-App</strong>, falls du eine nutzt. Prüfe auf dem neuen Handy, ob sie Codes anzeigt, bevor du das alte zurücksetzt.
+4. <strong>Erstelle einen <Term k="passkey" text="Passkey" /> auf dem neuen Handy.</strong> Es kann bis zu 7 Tage dauern, bis du dich damit anmelden kannst.
+5. <strong>Teste es.</strong> Öffne an einem Computer ein privates Fenster und melde dich mithilfe des neuen Handys an.
+6. <strong>Melde das alte Handy ab.</strong> Gehe zu `google.com/devices`, wähle das alte Handy aus und dann **Abmelden**. Wenn es mehr als einmal erscheint, melde jedes einzelne ab.
+7. <strong>Setze das alte Handy auf die Werkseinstellungen zurück</strong> und verkaufe es dann oder gib es weg.
+
+## Du bekommst eine neue Nummer
+
+Beginne, solange die alte SIM-Karte noch funktioniert. Deine Nummer kann an mehreren Stellen gespeichert sein, und wenn du sie an einer Stelle änderst, ändert sie sich an den anderen nicht:
+
+1. <strong>Telefonnummer zur Kontowiederherstellung.</strong> Wähle unter **Sicherheit und Anmeldung** den Punkt **Telefonnummer zur Kontowiederherstellung** und bearbeite sie.
+2. <strong>2-Faktor-Authentifizierung.</strong> Öffne diesen Punkt auf derselben Seite und ändere die Nummer dort ebenfalls.
+3. <strong>Persönliche Daten.</strong> Wähle **Telefon** und sieh nach, welche anderen Google-Dienste die alte Nummer nutzen.
+4. <strong>Andere Unternehmen.</strong> Deine Bank, deine Nachrichten-App und deine Shops haben die alte Nummer auch. Google kann sie dort nicht ändern.
+
+<Callout type="warn">
+Google braucht möglicherweise bis zu 7 Tage, bevor es einer neuen Nummer vertraut. In dieser Woche schickt Google Codes möglicherweise noch an die alte Nummer. Lass die alte SIM-Karte mindestens ein bis zwei Wochen aktiv.
+</Callout>
+
+Wenn du einen Passkey oder einen Sicherheitsschlüssel hast, dem Google bereits vertraut, kannst du die Wartezeit möglicherweise verkürzen. Gehe zu `myaccount.google.com/security`, öffne die neue Methode und suche nach **Genehmigen**.
+
+## Du reist ins Ausland
+
+- Empfängt deine Nummer dort SMS? Frage deinen Telefonanbieter.
+- Aufforderungen von Google brauchen Internet auf dem Handy. Back-up-Codes brauchen nichts.
+- Nimm die Codes mit, aber nicht in derselben Tasche wie das Handy.
+- Eine Anmeldung von einem neuen Ort aus kann zu zusätzlichen Fragen führen. Bleibe auf dem Handy angemeldet, das du mitnimmst.
+
+## Das alte Handy ist schon weg
+
+Dann lies [Anmelden, wenn dein Handy weg ist](/de/howto/lost-2sv-phone/).
+
+<Quiz
+  q="Deine neue SIM-Karte kommt heute an. Wann solltest du die alte kündigen?"
+  options={["Heute, damit du nicht doppelt zahlst", "Nachdem du die Nummer überall geändert, sie getestet und ein bis zwei Wochen gewartet hast"]}
+  answer={2}
+  why="Google schickt nach einer Änderung möglicherweise bis zu 7 Tage lang Codes an die alte Nummer. Zwei Wochen mit einer alten SIM-Karte kosten weniger als ein verlorenes Konto."
+/>
+
+<Checkpoint id="guide-5" items={["Du hast dich mit dem neuen Handy angemeldet, bevor du das alte weggegeben hast", "Die Nummer ist unter Telefonnummer zur Kontowiederherstellung und in der 2-Faktor-Authentifizierung geändert", "Das alte Handy erscheint nicht mehr als angemeldet", "Du weißt, wo deine Back-up-Codes sind"]} />

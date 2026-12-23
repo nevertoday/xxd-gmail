@@ -1,0 +1,159 @@
+{
+  "site": {
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü öffnen",
+    "search": "Diese Website durchsuchen",
+    "searchEmpty": "Nichts gefunden. Probiere ein anderes Wort",
+    "look": "Darstellung",
+    "lang": "Sprache",
+    "repo": "Diese Website auf GitHub",
+    "authorX": "Die Person hinter dieser Website auf X",
+    "more": "Mehr: offizielle Hilfeseiten",
+    "moreDefault": "Standard",
+    "askX": [
+      "Die Person hinter dieser Website auf X",
+      "Hier kannst du Fragen stellen"
+    ],
+    "askGh": [
+      "Diese Website",
+      "Quellcode; Probleme hier melden"
+    ],
+    "navLabel": "Navigation der Website",
+    "start": "Start",
+    "home": "Startseite",
+    "lessons": "Drei Lektionen",
+    "main": "Vollständiger Leitfaden",
+    "ref": "Nachschlagen",
+    "howto": "Anleitungen",
+    "wiki": "Wiki",
+    "faq": "Häufige Fragen",
+    "toc": "Auf dieser Seite",
+    "section": "Abschnitt",
+    "colon": ": ",
+    "footX": "Fragen oder Vorschläge zu dieser Website: {x}.",
+    "footGh": "Quellcode und Feedback zu dieser Website findest du auf {github}.",
+    "appearance": {
+      "group": "Darstellung",
+      "theme": "Farbschema",
+      "light": "Hell",
+      "dark": "Dunkel",
+      "system": "System",
+      "corners": "Abgerundete Ecken",
+      "cornersDesc": "Ausgeschaltet bleiben alle Ecken eckig",
+      "accent": "Akzentfarbe",
+      "accentDesc": "Wird für Schaltflächen, Auswahl und Fokus verwendet"
+    },
+    "checked": "Anhand der offiziellen Seiten geprüft am {date}",
+    "checkedTip": "Namen von Schaltflächen und Regeln können sich nach diesem Datum ändern. Wenn auf deinem Bildschirm etwas anderes steht, halte dich an die offizielle Hilfeseite."
+  },
+  "lesson": {
+    "eyebrow": "Drei Lektionen · Lektion {n} von {total}",
+    "prog": "Fortschritt: Lektion {n} von {total}",
+    "nav": "Vorherige und nächste Lektion",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "title": "Lektion {n}: {title}",
+    "tldr": "In einem Satz"
+  },
+  "guide": {
+    "head": "Schritt {n}: {title}",
+    "eyebrow": "Vollständiger Leitfaden · Schritt {n} von {last}",
+    "prog": "Fortschritt: Schritt {n} von {last}",
+    "need": "Du brauchst: ",
+    "nav": "Vorheriger und nächster Schritt",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "tldr": "In einem Satz"
+  },
+  "howto": {
+    "name": "Anleitung",
+    "tldr": "In einem Satz",
+    "for": "Für: ",
+    "step": "Vollständiger Leitfaden, Schritt {n}: ",
+    "related": "Verwandte Artikel",
+    "more": "Mehr in „{group}“"
+  },
+  "howtoIndex": {
+    "h": "Anleitungen",
+    "p": "Eine Aufgabe pro Artikel. Finde den Artikel, der zu deiner Situation passt, und folge ihm."
+  },
+  "notFound": {
+    "h": "Seite nicht gefunden",
+    "p": [
+      "Der Link ist möglicherweise falsch, oder die Seite wurde verschoben. Drücke ",
+      ", um zu suchen, oder starte hier neu:"
+    ],
+    "home": "Startseite",
+    "lesson": "Lektion 1",
+    "howto": "Anleitungen",
+    "faq": "Häufige Fragen"
+  },
+  "wikiIndex": {
+    "h": "Wiki",
+    "p1": "Jeder Begriff auf dieser Website, in einfachen Worten erklärt. Jeder beginnt mit einem einzigen Satz. Lies nur weiter, wenn du mehr wissen möchtest.",
+    "p2": "Du kannst auch auf jedes gepunktet unterstrichene Wort zeigen, um eine einzeilige Erklärung zu sehen. Klicke darauf, um hierherzukommen."
+  },
+  "wikiEntry": {
+    "list": "Liste",
+    "head": [
+      "Name",
+      "In einfachen Worten"
+    ],
+    "myths": "Häufige Missverständnisse",
+    "try": "Probiere es aus: ",
+    "step": "Vollständiger Leitfaden, Schritt {n}: ",
+    "see": "Siehe auch: ",
+    "sep": ", "
+  },
+  "callout": {
+    "ok": "Das solltest du sehen",
+    "warn": "Vorsicht",
+    "no": "Mach das nicht",
+    "tip": "Tipp"
+  },
+  "checkpoint": {
+    "title": "Bevor du weitermachst, prüfe",
+    "done": "Alles abgehakt. Diese Seite ist erledigt."
+  },
+  "quiz": {
+    "title": "Kurze Frage",
+    "right": "Richtig. ",
+    "wrong": "Nicht ganz. Probiere eine andere."
+  },
+  "copy": {
+    "title": "Kopiere das",
+    "copy": "Kopieren",
+    "titleSlots": "Ersetze die gestrichelten Stellen durch deine eigenen Wörter und kopiere dann",
+    "slot": "Bearbeitbar: Setze hier deine eigenen Wörter ein"
+  },
+  "progress": {
+    "done": "Erledigt",
+    "resume": "Weitermachen: {title}",
+    "next": "Als Nächstes: {title}",
+    "reset": "Meinen Fortschritt löschen",
+    "resetSure": "Klicke noch einmal, um ihn zu löschen",
+    "resetDone": "Fortschritt gelöscht."
+  },
+  "tabs": {
+    "label": "Auswählen"
+  },
+  "fig": {
+    "label": "Schaubild",
+    "replay": "Erneut abspielen"
+  },
+  "feedback": {
+    "lead": "Ist etwas auf dieser Seite unklar oder sieht auf deinem Bildschirm anders aus?",
+    "x": "Schreib mir auf X",
+    "gh": "Sprich es auf GitHub an",
+    "faq": [
+      ", oder schau in die ",
+      "Häufigen Fragen"
+    ],
+    "end": "."
+  },
+  "root": {
+    "title": "Weiter zur englischen Version",
+    "p": "Diese Website ist vorerst nur auf Englisch. ",
+    "a": "Englische Version öffnen"
+  }
+}

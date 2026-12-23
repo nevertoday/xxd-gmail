@@ -1,0 +1,96 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 3
+checked: "2026-12-22"
+tldr: Lege dein Handy in eine Schublade, melde dich auf einem Computer mit einem Back-up-Code an und schreibe eine kurze Liste für den Tag, an dem es wirklich passiert.
+description: "Lektion drei: eine sichere Übung. Melde dich ohne dein Handy in deinem Google-Konto an, bevor du es jemals musst."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Copy from "@/components/Copy.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Man merkt erst an dem Tag, an dem man die Codes braucht, dass sie fehlen. Du findest es heute heraus, zu Hause, solange du noch angemeldet bist.
+
+<Fig id="drill" />
+
+Du brauchst einen Computer, dein Passwort und das Blatt mit den <Term k="backup-codes" text="Back-up-Codes" /> aus [Lektion 2](/de/start/2-lock-it/).
+
+<Callout type="warn">
+Bleibe in deinem normalen Browserfenster während der gesamten Übung angemeldet. Entferne kein Gerät, keine Nummer und keine Methode. Wenn etwas schiefgeht, hast du so immer noch eine offene Tür.
+</Callout>
+
+## Teil eins: Melde dich ohne das Handy an
+
+1. Lege dein Handy in eine Schublade. Du darfst es nicht benutzen, bis du fertig bist.
+2. Öffne auf dem Computer ein privates Fenster. Browser nennen das Inkognito, InPrivate oder privates Surfen.
+3. Gehe auf `accounts.google.com` und gib deine E-Mail-Adresse ein.
+4. Gib dein Passwort ein. Wenn zuerst nach einem Passkey gefragt wird, wähle **Andere Option wählen** und suche nach dem Passwort.
+5. Wenn nach dem zweiten Schritt gefragt wird, wähle **Andere Option wählen**.
+6. Wähle **Einen der achtstelligen Ersatzcodes eingeben** und tippe einen Code von deinem Blatt ein.
+
+<Callout type="ok">
+Du bist angemeldet, und dein Handy hat die Schublade nie verlassen.
+</Callout>
+
+Streiche den Code durch, den du verwendet hast. Er funktioniert kein zweites Mal. Schließe danach das private Fenster.
+
+## Teil zwei: Sieh dir an, was du aussperren würdest
+
+In deinem normalen Fenster:
+
+1. Gehe auf `myaccount.google.com` und wähle **Sicherheit und Anmeldung**.
+2. Wähle unter **Meine Geräte** die Option **Alle Geräte verwalten**.
+3. Suche dein Handy in der Liste und öffne es. Suche nach **Abmelden**. <strong>Wähle das heute nicht aus.</strong>
+
+Das machst du als Erstes, wenn ein Handy wirklich weg ist. Jetzt weißt du, wo die Option zu finden ist.
+
+## Teil drei: Schreibe die Liste
+
+Kopiere das, ändere die markierten Wörter und bewahre die Liste zusammen mit deinen Back-up-Codes auf. Schreibe dein Passwort nicht auf dasselbe Blatt.
+
+<Copy id="lost-phone-list" code={`Wenn mein Handy weg ist:
+1. Mich auf [[dem Computer zu Hause]] mit einem Back-up-Code anmelden.
+2. Auf google.com/devices gehen und das verlorene Handy abmelden.
+3. Mein Google-Passwort ändern.
+4. Den Passkey entfernen, der auf dem Handy war.
+5. [[Meinen Telefonanbieter]] bitten, die SIM-Karte zu sperren und meine Nummer auf eine neue zu übertragen.
+6. [[Meine Bank]] anrufen, wenn ich mit dem Handy bezahlt habe.`} />
+
+## Wenn es wirklich passiert
+
+Gehe die Liste in dieser Reihenfolge durch. Die vollständige Version findest du unter [Anmelden, wenn dein Handy weg ist](/de/howto/lost-2sv-phone/).
+
+Wenn du keinen Code, kein zweites Gerät und keinen Passkey hast, bleibt nur Googles eigene Seite zur Kontowiederherstellung. Das kann Tage dauern, und niemand kann versprechen, dass es klappt. Kein bezahlter Dienst kann das für dich erledigen. Google schreibt, dass es mit keinem Unternehmen zusammenarbeitet, das so etwas anbietet.
+
+<Quiz
+  q="Du hast heute einen Back-up-Code verwendet. Was solltest du mit den anderen neun tun?"
+  options={["Das Blatt aufbewahren. Die anderen Codes funktionieren weiter", "Es wegwerfen. Eine Verwendung macht das ganze Blatt ungültig", "Es mit dem Handy abfotografieren, falls das Papier verloren geht"]}
+  answer={1}
+  why="Nur der Code, den du verwendet hast, ist verbraucht. Das ganze Blatt wird erst dann ungültig, wenn du einen neuen Satz Codes erstellst. Ein Foto auf dem Handy hilft dir nicht, wenn genau das Handy weg ist."
+/>
+
+## Wenn du nicht weiterkommst
+
+<Q q="Es wurde gar nicht nach einem zweiten Schritt gefragt.">
+
+Du hast dich wahrscheinlich mit einem Passkey angemeldet, was schon als beide Schritte zählt, oder dieser Computer wurde als vertrauenswürdig markiert. Versuche es in einem neuen privaten Fenster noch einmal und wähle **Andere Option wählen**, wenn der Passkey angeboten wird.
+
+</Q>
+
+<Q q="Die Option für Back-up-Codes ist nicht da.">
+
+Prüfe in deinem normalen Fenster, ob die 2-Faktor-Authentifizierung eingeschaltet ist und ob du die Codes erstellt hast. Eine Methode, die du gerade erst hinzugefügt hast, braucht möglicherweise bis zu 7 Tage. Warte eine Woche und mache die Übung noch einmal.
+
+</Q>
+
+<Q q="Der Code wird abgelehnt.">
+
+Jeder Code funktioniert einmal, und ein neuer Satz Codes macht den alten ungültig. Achte darauf, dass du das neueste Blatt vor dir hast. Wenn du dir nicht sicher bist, erstelle jetzt einen neuen Satz Codes, während du angemeldet bist.
+
+</Q>
+
+<Checkpoint id="lesson-3" items={["Du hast dich einmal angemeldet, ohne dein Handy anzufassen", "Du hast den verwendeten Code durchgestrichen", "Du weißt, wo du ein verlorenes Handy abmelden kannst", "Deine Liste steht auf Papier, zusammen mit deinen Codes"]} />

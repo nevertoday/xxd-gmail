@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 2
+checked: "2026-12-22"
+need: einen Computer. Filter werden dort erstellt
+tldr: Bestelle ab, was du nicht liest, blockiere, was nicht aufhört, und lass einen Filter wichtige E-Mails mit einem Label versehen.
+description: Stoppe Newsletter, blockiere Absender und nutze Labels und Filter in Gmail, damit wichtige E-Mails leicht zu finden sind.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Ein voller Posteingang ist nicht nur unschön. Darin liegt auch die Nachricht von der Bank, unter vierzig Angeboten. Wenn du nicht mehr genau liest, übersiehst du die echte oder glaubst einer gefälschten.
+
+Mach diese vier Schritte der Reihe nach. Jeder macht den nächsten kleiner.
+
+## 1. Newsletter stoppen
+
+Gmail kann alle deine aktiven E-Mail-Abos an einem Ort zeigen.
+
+1. Öffne Gmail auf deinem Computer.
+2. Klicke links auf **Mehr** und dann auf **Abos verwalten**.
+3. Klicke neben einer Absenderadresse, von der du nichts mehr liest, auf **Abbestellen**.
+
+Gmail bittet den Absender, dich von der Liste zu nehmen. Das kann ein paar Tage dauern. Bis dahin landen neue E-Mails von dieser Adresse im Spam. Bei manchen Absendern musst du das auf ihrer eigenen Website abschließen.
+
+<Callout type="warn">
+Bestelle nur bei Absendern ab, die du kennst. Wenn eine Nachricht gefälscht aussieht, rühre keinen Link darin an, nicht einmal „abbestellen“. Melde sie als Spam.
+</Callout>
+
+## 2. Absender blockieren, die nicht aufhören
+
+Öffne eine Nachricht vom Absender. Klicke oben rechts auf die drei Punkte neben „Antworten“ und dann auf **blockieren**. Alle zukünftigen E-Mails von dort landen im Spam.
+
+Blockieren ist nicht dasselbe wie Abbestellen. Du bleibst auf der Liste. Du siehst die E-Mails einfach nicht in deinem Posteingang.
+
+## 3. Ein paar Labels erstellen
+
+Ein <Term k="label" text="Label" /> ist ein Name, den du Nachrichten gibst. Es ist kein Ordner: Eine Nachricht kann zwei Labels haben, und sie kann trotzdem noch in deinem Posteingang sein.
+
+1. Suche in Gmail auf deinem Computer links nach **Labels**. Klicke daneben auf **Neues Label erstellen**.
+2. Gib einen Namen ein, zum Beispiel Rechnungen.
+3. Klicke auf **Erstellen**.
+
+Fang mit dreien an: Rechnungen, Familie, Reisen. Bei zwanzig Labels hörst du auf, sie zu nutzen.
+
+<Callout type="warn">
+Wenn du eine Nachricht löschst, ist sie bei jedem Label und im Posteingang weg. Ein Label ist keine zweite Kopie.
+</Callout>
+
+## 4. Einen Filter die Arbeit machen lassen
+
+Ein <Term k="filter" text="Filter" /> schaut sich neue E-Mails an und tut, was du ihm vorgegeben hast.
+
+<Fig id="sorting" />
+
+1. Setze ein Häkchen im Kästchen neben einer Nachricht, zum Beispiel bei deiner Stromrechnung.
+2. Klicke oben auf die drei Punkte und dann auf **Ähnliche Nachrichten filtern**.
+3. Prüfe, wonach der Filter sucht. Meistens ist es die Absenderadresse.
+4. Klicke auf **Filter erstellen**.
+5. Wähle aus, was passieren soll: das Label Rechnungen anwenden. Klicke dann noch einmal auf **Filter erstellen**.
+
+Du kannst Filter später ändern oder löschen. Klicke auf **Einstellungen**, dann auf **Alle Einstellungen aufrufen** und dann auf **Filter und blockierte Adressen**.
+
+<Callout type="ok">
+Die nächste Rechnung kommt schon mit ihrem Label an. Klicke links auf das Label, und du siehst alle Rechnungen zusammen.
+</Callout>
+
+Sei vorsichtig bei Filtern, die E-Mails löschen oder weiterleiten. Ein Filter läuft weiter, lange nachdem du ihn vergessen hast. Wenn E-Mails verschwinden, schau zuerst bei deinen Filtern nach.
+
+## Wenn das Postfach voll ist
+
+Es kommen keine E-Mails mehr an, wenn dein Speicherplatz voll ist. Siehe [Platz schaffen, wenn der Speicherplatz voll ist](/de/howto/storage-full/).
+
+<Quiz
+  q="Du hast einen Shop blockiert. Stehst du noch auf seiner E-Mail-Liste?"
+  options={["Nein. Durch das Blockieren wirst du von der Liste entfernt", "Ja. Die E-Mails kommen weiterhin, landen aber im Spam"]}
+  answer={2}
+  why="Blockieren passiert in deinem Postfach. Nur das Abbestellen bittet den Absender, aufzuhören."
+/>
+
+<Checkpoint id="guide-2" items={["Du hast bei mindestens fünf Absendern abbestellt", "Du hast zwei oder drei Labels, nicht zwanzig", "Ein Filter versieht wichtige E-Mails mit einem Label", "Du weißt, wo die Liste deiner Filter ist"]} />

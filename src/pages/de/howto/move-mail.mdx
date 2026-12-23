@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: move-mail
+checked: "2026-12-22"
+for: alle, die von einem anderen E-Mail-Anbieter oder von einer alten Gmail-Adresse wechseln
+tldr: Importiere die alten Nachrichten einmal, leite die neuen weiter und ändere dann an wichtigen Stellen deine Adresse.
+description: Hole alte E-Mails und Kontakte zu Gmail, lass neue E-Mails nachkommen und schließe das alte Postfach erst, wenn nichts mehr davon abhängt.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Der Fehler ist, das alte Postfach zu schließen, sobald das neue funktioniert. Monate später brauchst du ein neues Passwort für irgendeine Website, und der Link geht an eine Adresse, die es nicht mehr gibt. Der Umzug hat drei Teile, und das Schließen ist der letzte.
+
+## 1. Die alten Nachrichten herüberholen
+
+Das ist eine einmalige Kopie. Die beiden Postfächer bleiben danach nicht auf demselben Stand.
+
+1. Suche im alten Postfach in den Einstellungen nach dem POP-Zugriff und schalte ihn ein. Wenn du ihn nicht findest, frage deinen Anbieter.
+2. Öffne das neue Gmail auf einem Computer.
+3. Klicke auf **Einstellungen** und dann auf **Alle Einstellungen aufrufen**.
+4. Öffne **Konten & Import**.
+5. Klicke auf **E-Mails und Kontakte importieren** und folge den Schritten.
+6. Klicke auf **Import starten**.
+
+Zwei Einschränkungen: Ordner und Labels kommen nicht mit, und ein Outlook-Konto kann im Web nicht zu Gmail hinzugefügt werden. Für Outlook fügst du das Konto in der Gmail-App auf deinem Handy hinzu.
+
+<Callout type="ok">
+Alte Nachrichten erscheinen im neuen Posteingang. Bei einem großen Postfach dauert das eine Weile.
+</Callout>
+
+Wenn das alte Postfach ebenfalls ein Gmail-Konto ist, kannst du mit Google Takeout eine zusätzliche Kopie erstellen. Siehe [Daten sichern und für später planen](/de/guide/6-backup/).
+
+## 2. Neue Nachrichten nachkommen lassen
+
+Richte die Weiterleitung im <strong>alten</strong> Postfach ein. Bei den meisten Diensten findest du das in den Einstellungen unter „Weiterleitung“. Wenn das alte ein Gmail-Konto ist:
+
+1. Öffne das alte Gmail auf einem Computer. Klicke auf **Einstellungen** und dann auf **Alle Einstellungen aufrufen**.
+2. Öffne **Weiterleitung & POP/IMAP**.
+3. Klicke auf **Weiterleitungsadresse hinzufügen** und gib die neue Adresse ein.
+4. Öffne die Nachricht, die im neuen Postfach ankommt, und klicke auf den Link darin.
+5. Gehe zurück zu den Einstellungen. Wähle **Eingehende E-Mails weiterleiten an** und behalte die Kopie von Gmail im Posteingang.
+6. Klicke auf **Änderungen speichern**.
+
+Spam wird nicht weitergeleitet. Schau ab und zu in den Spam-Ordner des alten Postfachs.
+
+<Callout type="warn">
+Möglicherweise liest du, dass Gmail im Web E-Mails aus einem anderen Postfach selbst abrufen kann. Das endet im Januar 2027. Siehe [Ein anderes Postfach auch nach Januar 2027 weiterlesen](/de/howto/other-inbox/).
+</Callout>
+
+## 3. Den wichtigen Stellen Bescheid geben
+
+Beginne mit denen, die dich aussperren oder Geld kosten können: Bank, Finanzamt, Versicherung, Arztpraxis, Telefonanbieter, Onlineshops, bei denen deine Karte hinterlegt ist. Dann Freunde. Dann alles andere, immer wenn eine Nachricht an der alten Adresse ankommt.
+
+## 4. Warten, bevor du schließt
+
+Behalte das alte Postfach ein Jahr lang. In dieser Zeit wird alles angekommen sein, was einmal im Jahr kommt. Was noch an der alten Adresse ankommt, zeigt dir, was du vergessen hast.
+
+## Fragen, die oft gestellt werden
+
+<Q q="Kann ich im neuen Gmail von meiner alten Adresse aus antworten?">
+
+Ja. Google hat im Dezember 2026 bestätigt, dass „Senden als“ bleibt, auch für Adressen, die keine Gmail-Adressen sind. Du findest es in den **Einstellungen** unter **Konten & Import**.
+
+</Q>
+
+<Q q="Was ist mit meinen Kontakten?">
+
+Der Import kann sie auch übernehmen. Öffne bei einem anderen Google-Konto Google Kontakte auf einem Computer, wähle sie aus und klicke auf **Exportieren**. Importiere die Datei dann im neuen Konto.
+
+</Q>
+
+<Quiz
+  q="Der Import ist fertig. Kommen Nachrichten, die morgen an der alten Adresse eintreffen, auch in Gmail an?"
+  options={["Ja, der Import läuft für immer weiter", "Nur wenn du eine Weiterleitung einrichtest"]}
+  answer={2}
+  why="Der Import ist eine einmalige Kopie. Google lässt ihn danach nur noch für kurze Zeit weiterlaufen. Die Weiterleitung sorgt dafür, dass neue E-Mails nachkommen."
+/>
+
+<Checkpoint id="move-mail" items={["Alte Nachrichten sind im neuen Postfach", "Eine Testnachricht an die alte Adresse kommt im neuen Postfach an", "Deine Bank hat die neue Adresse", "Das alte Postfach ist noch offen"]} />

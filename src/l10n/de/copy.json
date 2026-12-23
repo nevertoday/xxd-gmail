@@ -1,0 +1,109 @@
+{
+  "brand": {
+    "name": "Gmail für den Einstieg · inoffiziell",
+    "desc": "Ein inoffizieller Leitfaden für den Einstieg in Gmail: ein eigenes Konto erstellen, es richtig absichern, wieder ins Konto kommen, wenn etwas schiefgeht, und den Posteingang aufgeräumt halten.",
+    "searchPh": "Aufgaben, Begriffe, Fragen suchen …",
+    "foot": "Dies ist eine inoffizielle Website. Sie wird nicht von Google erstellt, genehmigt oder unterstützt. Gmail und Google sind Marken der Google LLC. Die Angaben hier wurden am {date} anhand der öffentlichen Hilfeseiten von Google geprüft. Wenn die beiden voneinander abweichen, gilt {help}.",
+    "footHelp": "die eigene Hilfe von Google"
+  },
+  "officials": {
+    "help": [
+      "Gmail-Hilfe",
+      "Googles eigene Antworten zu Gmail"
+    ],
+    "account": [
+      "Google-Konto-Hilfe",
+      "Anmeldung, Passwörter, Kontowiederherstellung, Sicherheit"
+    ],
+    "security": [
+      "Die Sicherheitsseite deines Kontos",
+      "Öffnet dein eigenes Google-Konto; dort meldest du dich an"
+    ],
+    "recovery": [
+      "Kontowiederherstellung",
+      "Googles eigenes Formular, um wieder ins Konto zu kommen"
+    ]
+  },
+  "home": {
+    "h1": "Hol dir dein eigenes Gmail, sichere es ab und finde immer zurück ins Konto",
+    "lead": [
+      "Dein Gmail-Passwort öffnet viel mehr als nur deine E-Mails. ",
+      "Richte jetzt die Wege zurück ins Konto ein, solange du dich noch anmelden kannst",
+      ". Diese Website zeigt dir, wie das geht, einen kleinen Schritt nach dem anderen."
+    ],
+    "cta": "Mit Lektion 1 starten",
+    "ctaMore": "Ich habe gerade ein Problem",
+    "note": "Dies ist eine inoffizielle Website. Sie fordert dich nie auf, dich anzumelden, und sie braucht niemals dein Passwort oder einen Code.",
+    "painH": "Kommt dir das bekannt vor?",
+    "PAIN": [
+      "Du hast eine Gmail-Adresse, weil ein Handy oder eine App danach gefragt hat, und du hast dir die Einstellungen dazu noch nie angesehen.",
+      "Du bist dir nicht sicher, ob „Gmail“ und „Google-Konto“ dasselbe sind.",
+      "Du wechselst bald dein Handy oder deine Nummer und fragst dich, was dann nicht mehr funktioniert.",
+      "In einer E-Mail steht, dass dein Konto heute geschlossen wird, und du kannst nicht erkennen, ob sie echt ist."
+    ],
+    "painEnd": "Du musst nichts von Technik verstehen, um das in Ordnung zu bringen. Du brauchst einmal etwa eine Stunde Zeit und die richtige Reihenfolge.",
+    "lessonsH": "Drei Lektionen, ein Konto",
+    "lessonsP": "Mach sie der Reihe nach. Alle drei nutzen dasselbe Konto: Du erstellst es, sicherst es ab und testest danach die Absicherung.",
+    "lessonsLabel": "Drei Lektionen",
+    "lessonDone": "Erledigt",
+    "lessonsAllDone": "Alle drei Lektionen sind erledigt. Ab hier schlägst du einfach nach, wenn du etwas brauchst.",
+    "laterH": "Wenn du mehr brauchst",
+    "laterP": "Der vollständige Leitfaden erklärt jeden Teil der Reihe nach. Jede Anleitung löst ein einzelnes Problem. Das Wiki erklärt ein Wort nach dem anderen.",
+    "laterGuide": "Vollständiger Leitfaden",
+    "laterHowto": "Anleitungen",
+    "laterWiki": "Wiki",
+    "fitH": "Ist das etwas für dich?",
+    "yesH": "Ja, wenn",
+    "noH": "Hier nicht, wenn",
+    "YES": [
+      "du Gmail nur zum Lesen und Senden von E-Mails nutzt und die Sicherheitseinstellungen noch nie geöffnet hast",
+      "du deine erste Gmail-Adresse erstellen möchtest",
+      "du einem Elternteil, einem Kind oder jemandem aus deinem Freundeskreis beim Konto hilfst"
+    ],
+    "NO": [
+      "deine Adresse von einer Firma oder einer Schule stammt: Dort legt die Administration die Regeln fest, frag also zuerst dort nach",
+      "du einen E-Mail-Verteiler betreiben oder Werbe-E-Mails verschicken möchtest",
+      "du möchtest, dass jemand ein Konto für dich wiederherstellt: Das kann nur die eigene Wiederherstellungsseite von Google"
+    ],
+    "officialH": "Wo du die offiziellen Seiten findest",
+    "officialP": "Diese Website erklärt. Google entscheidet. Für die aktuelle Regel geh immer direkt zur Quelle:"
+  },
+  "faq": {
+    "h": "Häufige Fragen",
+    "p": [
+      "Kurze Antworten auf die häufigsten Fragen. Deine Frage war nicht dabei? ",
+      "Frag mich",
+      ", oder drücke ",
+      ", um die ganze Website zu durchsuchen."
+    ]
+  },
+  "wiki": {
+    "like": "Stell es dir so vor",
+    "here": "In deinem Konto"
+  },
+  "askHelp": {
+    "summary": "Du kommst nicht weiter? Kopiere das und bitte um Hilfe",
+    "lead": "Schicke das an eine Vertrauensperson oder füge es bei einem KI-Assistenten ein. Darin steht, auf welcher Seite du bist und was du schon gemacht hast. Füge niemals ein Passwort, einen Code oder einen Back-up-Code hinzu. Niemand braucht diese Angaben, um dir zu helfen.",
+    "title": "Diese Nachricht kopieren",
+    "checks": "Wenn du mit dieser Seite fertig bist, sollte jeder dieser Punkte zutreffen:",
+    "prompt": "Ich folge einem Leitfaden für den Einstieg in Gmail und komme nicht weiter. Bitte erkläre es in einfachen Worten, immer einen Schritt nach dem anderen.\nDie Seite heißt „{title}“: {url}\nWas auf dieser Seite erledigt werden soll: {tldr}\nFrag mich zuerst, was ich auf meinem Bildschirm sehe. Nutze für die Namen von Schaltflächen und für Regeln die eigenen Hilfeseiten von Google (support.google.com). Frag mich nicht nach Passwörtern oder Codes und schicke mich zu keinem kostenpflichtigen Wiederherstellungsdienst."
+  },
+  "contact": {
+    "h": "Fragen und Vorschläge",
+    "p": "Ist hier etwas unklar, veraltet oder fehlt etwas? Sag mir Bescheid. Ich kann diese Website korrigieren. Ich kann kein fremdes Google-Konto einsehen, öffnen oder wiederherstellen.",
+    "faq": [
+      "Bevor du fragst, schau unter ",
+      "Häufige Fragen",
+      " nach. Möglicherweise steht deine Antwort dort."
+    ],
+    "btnX": "Frag mich auf X",
+    "btnGh": "Auf GitHub fragen",
+    "x": "Die Person hinter dieser Website ist auf X",
+    "privacy": "Veröffentliche niemals dein Passwort, Codes, deine Telefonnummer oder deine vollständige E-Mail-Adresse. Verdecke sie auch auf Screenshots."
+  },
+  "og": {
+    "l1": "Erstelle dein eigenes Gmail,",
+    "l2": "und sorge dafür, dass es deins bleibt",
+    "sub": "Drei kurze Lektionen, in einfachen Worten"
+  }
+}

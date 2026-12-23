@@ -1,0 +1,71 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 1
+checked: "2026-12-22"
+tldr: Gib deine echten Daten an, wähle die E-Mail-Adresse mit Bedacht und nutze eine Telefonnummer, die du auch nächstes Jahr noch hast.
+description: Wofür jede Frage im Registrierungsformular von Google gedacht ist, was Google zu Telefonnummern schreibt und wie du das neue Konto behältst.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Ein Registrierungsformular wirkt wie etwas, das man schnell hinter sich bringen möchte. Aber genau nach den Angaben, die du heute machst, fragt Google dich möglicherweise an dem Tag, an dem du ausgesperrt bist. Ein erfundenes Geburtsdatum ist leicht einzutippen, aber schwer zu merken.
+
+Wenn du noch nie ein Konto erstellt hast, beginne mit [Dein eigenes Konto erstellen](/de/start/1-your-account/). Diese Seite erklärt die Gründe hinter dem Formular.
+
+<Fig id="signup" />
+
+## Welche Art von Konto
+
+- **Für mich selbst**: für dich. In diesem Leitfaden geht es um dieses Konto.
+- **Für mein Kind**: Ein Elternteil erstellt und verwaltet es.
+- **Für die Arbeit oder mein Unternehmen**: Google verweist auf ein kostenpflichtiges Produkt, Google Workspace, das für ein Unternehmen möglicherweise besser passt.
+
+In jedem Land gibt es ein Mindestalter, ab dem du dein eigenes Konto verwalten darfst. Sieh dir [die Liste von Google](https://support.google.com/accounts/answer/1350409) an.
+
+## Die E-Mail-Adresse
+
+Deine E-Mail-Adresse wird jahrelang in Formularen stehen. Google macht dazu ein paar Vorgaben:
+
+- 6 bis 30 Zeichen, mit Buchstaben, Zahlen und Punkten
+- keine Bindestriche, Unterstriche oder Pluszeichen
+- keine zwei Punkte hintereinander und kein Punkt am Anfang oder am Ende
+
+Wenn der Name, den du möchtest, vergeben ist, warte nicht darauf. Einen Namen, den jemand benutzt und gelöscht hat, vergibt Google nicht noch einmal.
+
+Du kannst die Adresse später möglicherweise ändern, aber das geht nicht bei jedem Konto. Lies [Deine @gmail.com-Adresse ändern](/de/howto/change-address/). Es ist besser, sie jetzt mit Bedacht auszuwählen.
+
+## Die Telefonnummer
+
+Auf den Hilfeseiten von Google stehen zwei Dinge, die sich zu widersprechen scheinen. Beide stimmen:
+
+- Im Registrierungsformular wird die Angabe einer Telefonnummer als optional beschrieben.
+- Manchmal verlangt Google eine Überprüfung der Telefonnummer, bevor du ein Konto erstellen oder dich anmelden kannst. Laut Google soll das Spammer aufhalten und bestätigen, dass du ein echter Mensch bist.
+
+Das Formular lässt dich diesen Schritt also möglicherweise überspringen, oder auch nicht. Das entscheidet Google, nicht du.
+
+Wenn Google danach fragt, sendet Google einen Code per SMS oder per Anruf. Dein Telefonanbieter berechnet dir das möglicherweise wie eine normale SMS oder einen normalen Anruf. In manchen Fällen scannst du stattdessen einen QR-Code mit deinem Handy.
+
+<Callout type="no">
+Nutze keine Websites, die dir für einen einzelnen Code eine Telefonnummer leihen. Nach dir bekommt jemand anderes diese Nummer. Wenn Google irgendwann noch einmal einen Code dorthin schickt, bekommt diese Person ihn, nicht du.
+</Callout>
+
+Eine Nummer kann nicht für unbegrenzt viele Konten genutzt werden. Google begrenzt das und veröffentlicht die Zahl nicht. Wenn deine Nummer abgelehnt wird, sieh dir [Weiterkommen, wenn eine Telefonnummer abgelehnt wird](/de/howto/phone-verify-fails/) an.
+
+## Tu nicht so, als wärst du woanders
+
+Manche Anleitungen raten dir, deinen Standort zu verbergen oder eine ausländische Adresse anzugeben, damit die Registrierung reibungsloser klappt. Das macht später Probleme. Wenn du ausgesperrt bist, rät Google dazu, es von einem Ort aus zu versuchen, an dem du dich normalerweise anmeldest. Wenn dein Konto bisher nur einen vorgetäuschten Ort gesehen hat, kannst du nicht dorthin gehen.
+
+## Direkt nach der Registrierung
+
+Ein Konto mit nur einem Passwort ist noch nicht fertig. Erledige [Dein Konto absichern und Wege zurück einrichten](/de/start/2-lock-it/) noch am selben Tag. Bei einigen Schutzmaßnahmen dauert es bis zu einer Woche, bis sie zählen.
+
+<Quiz
+  q="Welche Telefonnummer solltest du als Telefonnummer zur Kontowiederherstellung nutzen?"
+  options={["Irgendeine Nummer, die heute einen Code empfangen kann", "Deine eigene Handynummer, die du jeden Tag nutzt", "Die Nummer deines Arbeitgebers, weil sie sich nie ändert"]}
+  answer={2}
+  why="Du wirst sie an einem schlechten Tag brauchen, vielleicht in einigen Jahren. Dann muss sie in deiner Hand sein."
+/>
+
+<Checkpoint id="guide-1" items={["Der Name und das Geburtsdatum im Konto sind Angaben, die du auch in fünf Jahren noch nennen kannst", "Die Telefonnummer ist deine eigene", "Du weißt, warum Google möglicherweise eine Überprüfung deiner Telefonnummer verlangt"]} />

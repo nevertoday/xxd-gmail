@@ -1,0 +1,80 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: storage-full
+checked: "2026-12-22"
+for: alle, die „Speicherplatz voll“ sehen oder keine E-Mails mehr senden und empfangen können
+tldr: Leere zuerst den Papierkorb und lösche den Spam. Suche dann nach großen Anhängen, Videos und Sicherungen vom Handy.
+description: Warum Gmail keine E-Mails mehr sendet und empfängt, wenn der Google-Speicherplatz voll ist, wie du schnell Platz schaffst, ohne Wichtiges zu verlieren, und wie du ihn freihältst.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Wenn dein Speicherplatz voll ist, wird Gmail nicht nur langsam. Du kannst nichts mehr senden, und Nachrichten an dich gehen an die Absenderadresse zurück. Die Einladung oder die Rechnung kommt nie bei dir an.
+
+## Deine E-Mails sind möglicherweise nicht das Problem
+
+Gmail, Drive und Fotos teilen sich einen Speicherplatz. Sicherungen vom Handy zählen auch dazu, und auf Android außerdem WhatsApp-Sicherungen. Schon ein paar lange Videos können also deine E-Mails stoppen.
+
+Öffne `one.google.com/storage/management`, um zu sehen, wie viel Speicherplatz du hast und was ihn belegt.
+
+## Jetzt etwas Platz schaffen
+
+1. Öffne in Gmail auf einem Computer links **Papierkorb**. Klicke auf **Papierkorb jetzt leeren**.
+2. Öffne **Spam**. Klicke auf **Alle Spamnachrichten jetzt löschen**.
+3. Leere auch den Papierkorb in Drive und in Fotos, falls du sie nutzt.
+
+Dinge im Papierkorb verbrauchen so lange Speicherplatz, bis sie endgültig weg sind. Schau sie durch, bevor du ihn leerst.
+
+<Callout type="warn">
+Danach kannst du sie nicht mehr zurückholen. Wenn du dir bei etwas nicht sicher bist, lade es zuerst herunter.
+</Callout>
+
+## Große Dateien finden
+
+Tippe eines davon in das Suchfeld in Gmail ein:
+
+| Suche | Findet |
+| --- | --- |
+| `has:attachment larger:10M` | E-Mails mit großen Anhängen |
+| `older_than:2y has:attachment` | E-Mails mit Anhängen, die älter als zwei Jahre sind |
+
+Lösche, was du nicht brauchst, und leere danach den Papierkorb noch einmal.
+
+Wähle in Drive links **Speicherplatz** aus. Die Dateien werden mit den größten zuerst angezeigt. Schau in Fotos nach langen Videos und Screenshots.
+
+Auf Android können WhatsApp-Sicherungen groß sein. Schalte in WhatsApp in den Einstellungen für die Chat-Sicherung **Inklusive Videos** aus. Ändere das zuerst. Wenn du nur die Sicherung löschst, wird die nächste genauso groß.
+
+<Callout type="ok">
+Die Zahl auf der Speicherplatz-Seite sinkt. Laut Google kann es 48 bis 72 Stunden dauern, nachdem du viele Dateien auf einmal gelöscht hast.
+</Callout>
+
+## Wenn du den Speicherplatz voll lässt
+
+Wenn du zwei Jahre lang über dem Limit bleibst, löscht Google möglicherweise deine Inhalte in Gmail, Drive und Fotos. Laut Google bekommst du mindestens drei Monate vorher Bescheid. Diese Nachrichten gehen an ein Konto, das du möglicherweise nicht liest, warte also nicht darauf.
+
+Du kannst auch mehr Speicherplatz kaufen. Die Preise sind je nach Land unterschiedlich und ändern sich, schau also auf `one.google.com` nach. Räume zuerst auf. Möglicherweise stellst du fest, dass du nicht mehr Speicherplatz brauchst.
+
+## Häufig gestellte Fragen
+
+<Q q="Sind die Nachrichten verloren, die zurückgegangen sind?">
+
+Für dich ja. Die Absender haben eine Meldung bekommen, dass die Nachricht nicht angekommen ist. Bitte wichtige Absender, sie noch einmal zu schicken.
+
+</Q>
+
+<Q q="Ich habe aufgeräumt, und der Speicherplatz war sofort wieder voll.">
+
+Dann wird noch etwas von selbst gesichert, meistens Fotos oder Videos vom Handy. Schau dir die Sicherungseinstellungen an, bevor du noch mehr löschst. Google erklärt die Regeln auf [seiner Seite zum Speicherplatz](https://support.google.com/googleone/answer/9312312).
+
+</Q>
+
+<Quiz
+  q="Du hast 500 große E-Mails gelöscht, und der Speicherplatz ist immer noch voll. Was hast du wahrscheinlich vergessen?"
+  options={["Das Handy neu zu starten", "Den Papierkorb zu leeren", "Das Passwort zu ändern"]}
+  answer={2}
+  why="Gelöschte E-Mails wandern in den Papierkorb und verbrauchen dort weiter Speicherplatz. Nachdem du ihn geleert hast, gib Google etwas Zeit, neu zu zählen."
+/>
+
+<Checkpoint id="storage-full" items={["Papierkorb und Spam sind leer", "Du weißt, was den meisten Speicherplatz verbraucht", "E-Mails kommen wieder an. Du hast es getestet, indem du dir selbst geschrieben hast"]} />

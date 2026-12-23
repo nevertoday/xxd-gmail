@@ -1,0 +1,60 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phishing
+checked: "2026-12-22"
+for: alle, die eine Nachricht bekommen, die ihnen Sorgen macht
+tldr: Nutze nicht den Link in der Nachricht. Öffne die Website selbst und schau dort nach.
+description: Vier Dinge, die du bei einer verdächtigen E-Mail prüfen kannst, eine Gewohnheit, die dich auch dann schützt, wenn du diese Dinge übersiehst, und was zu tun ist, wenn du schon geklickt hast.
+---
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Eine gute Fälschung sieht genauso aus wie das Original. Verlass dich also nicht auf Rechtschreibfehler oder schlechte Bilder. Verlass dich auf eine Gewohnheit, die auch dann funktioniert, wenn die Fälschung perfekt ist.
+
+## Die Gewohnheit
+
+<mark>Gib niemals ein Passwort auf einer Seite ein, zu der dich eine Nachricht geführt hat.</mark> Schließe die Nachricht. Tippe die Adresse der Website selbst ein oder öffne die App dazu. Wenn es ein echtes Problem gibt, siehst du es dort.
+
+Wenn eine Nachricht aussieht, als käme sie von Google, geh auf `myaccount.google.com/notifications`. Echte Sicherheitshinweise sind auf dieser Seite aufgelistet.
+
+## Vier Dinge, auf die du achten solltest
+
+<Fig id="fake-mail" />
+
+1. <strong>Von wem kommt die Nachricht wirklich?</strong> Schau dir die vollständige E-Mail-Adresse an, nicht nur den Namen.
+2. <strong>Drängt sie dich zur Eile?</strong> „Heute“, „letzte Warnung“, „Ihr Konto wird geschlossen“.
+3. <strong>Was will sie?</strong> Ein Passwort, einen Code, eine Kartennummer, eine Zahlung oder einen Download.
+4. <strong>Wohin führt der Link?</strong> Halte am Computer den Mauszeiger darüber, ohne zu klicken. Versuche es auf dem Handy nicht. Nutze die Gewohnheit von oben.
+
+Einer dieser Punkte ist ein Grund, nicht weiterzumachen. Aber eine Nachricht, bei der alle vier Punkte unauffällig sind, kann trotzdem eine Fälschung sein.
+
+## Die Nachricht kommt von jemandem, den du kennst
+
+Dann ist das Konto dieser Person möglicherweise in fremden Händen. Wenn eine befreundete Person plötzlich Geld oder einen Code braucht, ruf sie unter der Nummer an, die du schon hast. Antworte nicht auf die Nachricht.
+
+## Die Nachricht melden
+
+1. Öffne die Nachricht in Gmail auf einem Computer.
+2. Klicke neben „Antworten“ auf die drei Punkte.
+3. Klicke auf **Phishing melden**.
+
+Google bekommt eine Kopie der Nachricht und nutzt sie, um andere zu schützen. Bei gewöhnlicher Werbung, um die du nie gebeten hast, reicht **Spam melden**.
+
+## Du hast schon geklickt
+
+- <strong>Du hast nur geschaut.</strong> Schließe die Seite. Lade nichts herunter und erlaube nichts.
+- <strong>Du hast dein Passwort eingegeben.</strong> Ändere es jetzt, auf der echten Website. Lies danach [Ein Konto zurückholen, in das jemand anderes gelangt ist](/de/howto/hacked/).
+- <strong>Du hast einen Code weitergegeben oder bei einer Aufforderung auf „Ja“ getippt.</strong> Möglicherweise ist gerade jemand in deinem Konto. Melde zuerst unbekannte Geräte ab und ändere dann das Passwort.
+- <strong>Du hast Kartendaten angegeben.</strong> Ruf deine Bank unter der Nummer an, die auf der Karte aufgedruckt ist.
+
+Du musst dich nicht schämen. Diese Nachrichten werden von Leuten gemacht, die das den ganzen Tag tun.
+
+<Quiz
+  q="In einer E-Mail von „Google“ steht, dass dein Konto heute geschlossen wird. Das Logo stimmt und die Sprache ist perfekt. Was tust du?"
+  options={["Auf die Schaltfläche klicken, weil sie echt aussieht", "Antworten und fragen, ob sie echt ist", "Die E-Mail schließen und myaccount.google.com selbst öffnen"]}
+  answer={3}
+  why="Jede Person kann ein Logo kopieren. Wenn mit deinem Konto etwas nicht stimmt, siehst du es auch, wenn du selbst dorthin gehst."
+/>
+
+<Checkpoint id="phishing" items={["Du kannst die vollständige Absenderadresse sehen", "Du weißt, wo Google seine echten Sicherheitshinweise auflistet", "Du öffnest Websites selbst, statt Links in Nachrichten zu nutzen"]} />

@@ -1,0 +1,65 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: who-signed-in
+checked: "2026-12-22"
+for: alle, die sich fragen, ob jemand anderes ihre E-Mails liest
+tldr: Schau dir die Liste deiner Geräte und Details unten rechts in Gmail an. Melde alles ab, was nicht dir gehört.
+description: So liest du die Liste der Geräte und den Anmeldeverlauf deines Google-Kontos, ohne dass dir normale Einträge Angst machen.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Wer deine E-Mails liest, hinterlässt nicht immer eine Spur im Posteingang. Aber das Konto führt eine Liste. Es gibt zwei Stellen, an denen du nachsehen kannst, und beide zeigen auch harmlose Dinge, die seltsam aussehen.
+
+## Die Liste der Geräte
+
+1. Rufe `google.com/devices` auf.
+2. Schau dir jeden Eintrag an: welches Gerät, welcher Ort, welche Uhrzeit.
+3. Wähle einen Eintrag aus, um mehr zu sehen.
+
+Du siehst, wo du gerade angemeldet bist und wo du es in den letzten Wochen warst.
+
+## Der Anmeldeverlauf in Gmail
+
+1. Öffne Gmail auf einem Computer.
+2. Scrolle nach unten. Klicke in der Ecke unten rechts auf **Details**.
+
+Es öffnet sich eine Seite mit den letzten 10 IP-Adressen und ungefähren Standorten, die dein Postfach genutzt haben. Sie zeigt auch, wie die E-Mails gelesen wurden: in einem Browser, auf einem Handy oder über eine andere E-Mail-App.
+
+## Seltsam, aber meistens normal
+
+- <strong>Dasselbe Handy dreimal.</strong> Jeder Browser oder jede App kann eine eigene <Term k="session" text="Sitzung" /> sein.
+- <strong>Eine Stadt in der Nähe, nicht deine.</strong> Der Ort stimmt nur ungefähr. Bei einem Handy kann das der Standort deines Handyanbieters sein.
+- <strong>Eine Uhrzeit, zu der du geschlafen hast.</strong> Apps rufen E-Mails von selbst ab.
+- <strong>Ein Gerät, das du letzten Monat zurückgesetzt hast.</strong> Es kann eine Weile in der Liste bleiben.
+
+## Nicht normal
+
+- eine Art von Gerät, die du noch nie besessen hast
+- ein Land, in dem du noch nicht warst, wenn du kein VPN nutzt
+- eine E-Mail-App, die du nie eingerichtet hast
+
+<Callout type="tip">
+Nicht sicher? Melde diesen Eintrag ab. Wenn er von dir war, meldest du dich einfach wieder an. Das kostet dich eine Minute.
+</Callout>
+
+## Ein Gerät abmelden
+
+Wähle das Gerät in der Liste aus und dann **Abmelden**. Wenn derselbe Gerätename mehrmals vorkommt, melde alle davon ab.
+
+Wenn du wirklich jemand Fremdes gefunden hast, hör hier nicht auf. Ändere dein Passwort und mach weiter mit [Ein Konto zurückholen, in das jemand anderes gelangt ist](/de/howto/hacked/).
+
+<Callout type="ok">
+Du kannst bei jedem Eintrag sagen, wem er gehört.
+</Callout>
+
+<Quiz
+  q="Dein eigenes Handy steht zweimal in der Liste. Was bedeutet das?"
+  options={["Jemand hat dein Handy kopiert", "Höchstwahrscheinlich sind zwei Apps oder Browser darauf angemeldet", "Dein Konto wurde gehackt"]}
+  answer={2}
+  why="Die Liste zählt Sitzungen, nicht nur Geräte. Schau dir die Details an und melde die Sitzung ab, bei der du dir nicht sicher bist."
+/>
+
+<Checkpoint id="who-signed-in" items={["Du hast dir die Liste der Geräte und Details in Gmail angesehen", "Du hast jedes Gerät abgemeldet, das du nicht mehr nutzt", "Nichts in der Liste ist dir ein Rätsel"]} />

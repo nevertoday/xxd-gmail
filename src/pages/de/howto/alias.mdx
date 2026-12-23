@@ -1,0 +1,62 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: alias
+checked: "2026-12-22"
+for: alle, die sich bei Shops sowie für Newsletter und Testzugänge registrieren
+tldr: Setze ein Pluszeichen und ein Wort vor das @. Die E-Mails erreichen dich trotzdem, und ein Filter kann sie sortieren.
+description: Nutze Plus-Adressen in Gmail, um Registrierungen zu sortieren, zu sehen, woher unerwünschte E-Mails kommen, und zu wissen, was sie nicht können.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Wenn du fünfzig Websites dieselbe E-Mail-Adresse gibst und Werbung bekommst, kannst du nicht sagen, welche davon sie weitergegeben hat. Gib jeder eine etwas andere Adresse, und die E-Mail selbst verrät es dir.
+
+## So funktioniert es
+
+Gmail ignoriert ein Pluszeichen und alles danach bis zum @.
+
+<Fig id="alias-parts" />
+
+Wenn deine Adresse `yourname@gmail.com` ist, erreichen dich auch E-Mails an `yourname+shop@gmail.com` und `yourname+shopping@gmail.com`. Du musst diese Adressen nicht erstellen. Tippe einfach eine davon in das Formular ein.
+
+## E-Mails sortieren
+
+1. Öffne in Gmail auf einem Computer die Suchoptionen im Suchfeld.
+2. Gib im Feld **An** die vollständige Adresse mit dem Pluszeichen ein.
+3. Klicke auf **Filter erstellen**.
+4. Wähle ein <Term k="label" text="Label" /> aus oder lass die E-Mails den Posteingang überspringen. Klicke dann auf **Filter erstellen**.
+
+<Callout type="ok">
+Bestelle etwas oder abonniere einen Newsletter. Die E-Mail kommt bereits mit dem Label an.
+</Callout>
+
+Wenn Werbung von Unbekannten bei `yourname+shop@gmail.com` ankommt, weißt du, woher sie die Adresse haben. Ein weiterer Filter schickt alles an diese Adresse in den Papierkorb.
+
+## Was eine Plus-Adresse nicht kann
+
+- <strong>Sie versteckt dich nicht.</strong> Alle können den Teil mit dem Plus entfernen und deine echte Adresse sehen.
+- <strong>Manche Websites lehnen sie ab.</strong> Ihre Formulare akzeptieren kein Pluszeichen.
+- <strong>Sie ist kein zweites Konto.</strong> Alles kommt im selben Posteingang an, mit demselben Passwort.
+
+<Callout type="warn">
+Schreib auf, welche Adresse du für wichtige Websites genutzt hast. Wenn du dort anrufst, wirst du genau nach dieser gefragt. Nutze für deine Bank deine normale Adresse.
+</Callout>
+
+## Häufige Fragen
+
+<Q q="Kann ich dafür auch Punkte verwenden?">
+
+Auch E-Mails mit zusätzlichen Punkten erreichen dich. Aber ein Wort wie „shop“ lässt sich viel leichter erkennen und filtern.
+
+</Q>
+
+<Q q="Kann ich E-Mails von einer Plus-Adresse aus senden?">
+
+Gmail kann E-Mails von anderen Adressen senden, die dir gehören. Du fügst sie in den **Einstellungen** hinzu, dann unter **Alle Einstellungen aufrufen**, dann unter **Konten & Import** bei „Senden als“.
+
+</Q>
+
+<Checkpoint id="alias" items={["Du hast für eine Registrierung eine Plus-Adresse genutzt", "Ein Filter versieht diese E-Mails mit einem Label", "Deine Bank hat weiterhin deine normale Adresse"]} />

@@ -12,7 +12,7 @@ A beginner's guide to Gmail and the Google Account behind it, for people who rea
 
 ## Status
 
-Work in progress, not online yet. English comes first and is the only source text. Other languages, Simplified Chinese included, will be translated from it. Until Simplified Chinese is ready, the root address goes to `/en/`.
+Written in English, the only source text, and translated into nine languages: Simplified Chinese (at the root address), Traditional Chinese, Japanese, Korean, German, French, Spanish, Brazilian Portuguese and Russian. Traditional Chinese follows the Simplified Chinese text, the others follow the English. The translations were drafted with an AI model and each page was then read against the source by an AI agent, not by a native speaker. Corrections are welcome.
 
 ## Content rules
 

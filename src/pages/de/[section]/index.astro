@@ -1,0 +1,9 @@
+---
+// How-to、Wiki、常见问题的目录页
+import Howto from "@/views/HowtoIndex.astro";
+import Wiki from "@/views/WikiIndex.astro";
+import Faq from "@/views/FaqPage.astro";
+export function getStaticPaths() { return ["howto", "wiki", "faq"].map((section) => ({ params: { section } })); }
+const { section } = Astro.params;
+---
+{section === "howto" ? <Howto /> : section === "wiki" ? <Wiki /> : <Faq />}
