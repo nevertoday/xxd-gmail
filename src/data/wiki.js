@@ -31,7 +31,7 @@ export const WIKI = [
     ],
     myths: [
       "“Someone has my address with a dot in it, so they get my mail.” No. All versions with dots are yours. If you get mail for a stranger, the sender mistyped.",
-      "“An address can never be changed.” That was true for a long time. Some accounts now have the option.",
+      "“An address can never be changed.” Google's help page now describes how to do it. But not every account has the option.",
       "“When I delete my address, I can take it again later.” Google doesn't give a deleted address to anyone as a new one.",
     ],
   },
@@ -264,7 +264,7 @@ export const WIKI = [
     ],
     myths: [
       "“The message has a label, so I can delete it from the inbox.” Deleting removes it everywhere. To only clear it from the inbox, archive it.",
-      "“More labels mean more order.” Most people use three or four.",
+      "“More labels mean more order.” Three that you use are better than twenty that you forget.",
     ],
   },
   {
