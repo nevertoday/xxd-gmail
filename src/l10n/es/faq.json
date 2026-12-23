@@ -1,0 +1,90 @@
+{
+  "start": {
+    "title": "Primeros pasos",
+    "items": [
+      [
+        "¿Este sitio es de Google?",
+        "No. Es una guía no oficial. Google no la hace, no la revisa ni le da soporte. Para cualquier cosa sobre tu propia cuenta, las páginas de ayuda de Google son la referencia oficial."
+      ],
+      [
+        "¿Probaste todo esto con una cuenta real?",
+        "No. Los pasos y los nombres de los botones vienen de las páginas de ayuda públicas de Google, leídas en la fecha que ves al final de cada página. Puede que tu pantalla se vea diferente. Si es así, confía en la página de Google y avísame."
+      ],
+      [
+        "¿Gmail es lo mismo que una cuenta de Google?",
+        "No. La cuenta es donde inicias sesión. Gmail es uno de los servicios que usas con ella. Cuando creas una dirección de Gmail, obtienes ambas cosas. Más información en [Cuenta de Google](/es/wiki/google-account/)."
+      ],
+      [
+        "¿Tengo que dar un número de teléfono?",
+        "A veces. Google lo describe como opcional en el formulario de registro, pero puede pedir una comprobación del número de teléfono antes de que crees una cuenta o inicies sesión. Si rechazan tu número, lee [Qué hacer cuando rechazan un número de teléfono](/es/howto/phone-verify-fails/)."
+      ],
+      [
+        "¿Puedo tener más de una cuenta?",
+        "Sí. Google dice que una cuenta personal y una del trabajo, por ejemplo, están bien. Lo que prohíbe es usar varias cuentas para saltarse sus reglas. Recuerda que cada cuenta necesita su propia protección y que tienes que usar cada una."
+      ]
+    ]
+  },
+  "address": {
+    "title": "Dirección y país",
+    "items": [
+      [
+        "¿Puedo cambiar mi dirección @gmail.com?",
+        "Tal vez. Algunas cuentas ahora tienen una opción para hacerlo y otras no. Entonces, la dirección anterior se queda en la cuenta y sigue recibiendo correo. Los límites están en [Cambiar tu dirección @gmail.com](/es/howto/change-address/)."
+      ],
+      [
+        "Otra persona recibe mi correo porque su dirección tiene un punto. ¿Qué puedo hacer?",
+        "Eso no es lo que está pasando. Los puntos no cuentan en las direcciones de Gmail, así que todas las versiones con puntos son tuyas. Si recibes el correo de alguien que no conoces, quien lo envió se equivocó. Avísale, o márcalo como spam (correo no deseado) si parece sospechoso."
+      ],
+      [
+        "¿Puedo volver a usar mi dirección anterior después de eliminarla?",
+        "No para una cuenta nueva. Google no permite a nadie registrar un nombre que se usó y se eliminó, ni siquiera a ti. Si quitaste Gmail hace muy poco tiempo, es posible que todavía puedas recuperar la dirección en la misma cuenta."
+      ],
+      [
+        "Me mudé a otro país. ¿Qué tengo que cambiar?",
+        "Primero tu número de teléfono, si cambia. El país de tu cuenta puede cambiar solo, y es posible que eso tarde aproximadamente un año. El país de Google Play es un ajuste aparte con sus propias reglas. Consulta [El país de tu cuenta](/es/guide/4-country/)."
+      ]
+    ]
+  },
+  "signin": {
+    "title": "Inicio de sesión",
+    "items": [
+      [
+        "¿Puedo llamar a Google para volver a entrar en mi cuenta?",
+        "No. Google dice que no puedes llamarlo para pedir ayuda con el inicio de sesión, y que no trabaja con ningún servicio que ofrezca esto. Usa la página de recuperación: [Volver a entrar después de olvidar tu contraseña](/es/howto/forgot-password/)."
+      ],
+      [
+        "¿Por qué Google me hace esperar durante días?",
+        "Porque todavía no puede saber si eres la persona propietaria de la cuenta o alguien que intenta robarla. Durante la espera, escribe a las direcciones y los números de la cuenta para que la persona propietaria real pueda decir que no. La espera puede ser más larga cuando la verificación en dos pasos está activada."
+      ],
+      [
+        "¿Son suficientes los códigos por mensaje de texto?",
+        "Mucho mejor que nada. Google recomienda sus notificaciones por encima de los mensajes de texto, porque los números de teléfono pueden ser atacados. Una llave de acceso es aún más segura. En cualquier caso, ten códigos de verificación alternativos en papel."
+      ],
+      [
+        "Google me pide escanear un código QR. ¿Es un engaño?",
+        "No necesariamente. En ciertos casos, Google hace esto para comprobar tu número de teléfono. Hazlo solo en una página que hayas abierto tú. Si el código QR llegó en un correo o en una carta, no lo escanees."
+      ]
+    ]
+  },
+  "mail": {
+    "title": "Correo",
+    "items": [
+      [
+        "¿Gmail dejará de mostrar mi correo de Yahoo u otros correos?",
+        "En un navegador, sí: Gmail dejará de recoger correo de otros proveedores en enero de 2027. La aplicación de Gmail en tu teléfono puede seguir mostrándolo. Lo que puedes hacer está en [Seguir leyendo otro buzón de correo después de enero de 2027](/es/howto/other-inbox/)."
+      ],
+      [
+        "¿Puedo retirar un mensaje que envié?",
+        "Solo durante unos segundos. **Deshacer** aparece justo después de enviar. En los ajustes puedes hacer que dure hasta 30 segundos. Después de eso, nadie puede retirarlo."
+      ],
+      [
+        "¿Por qué sigue llegando correo de quien lo envía después de darme de baja?",
+        "Puede tardar unos días hasta que quien lo envía te quite de la lista. Hasta entonces, Gmail lo pone en Spam. Quien envía el correo también puede tener varias listas. Mira en **Gestionar suscripciones** para verlas todas."
+      ],
+      [
+        "¿Google eliminará mi cuenta si no la uso?",
+        "Es posible que sí, después de dos años sin ningún uso. Leer un correo mientras tienes la sesión iniciada es suficiente para que cuente. Consulta [Conservar una cuenta que casi no usas](/es/howto/inactive/)."
+      ]
+    ]
+  }
+}

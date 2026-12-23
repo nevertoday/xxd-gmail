@@ -1,0 +1,70 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: third-party
+checked: "2026-12-22"
+for: cualquier persona que alguna vez haya hecho clic en “Iniciar sesión con Google” o “Permitir”
+tldr: Abre tu página de aplicaciones vinculadas y quita lo que no uses o no conozcas.
+description: Consulta qué aplicaciones y sitios web están conectados a tu cuenta de Google, qué significa cada tipo de vínculo y cómo quitar uno de forma segura.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Hace tres años probaste una aplicación que ordena tu correo. La eliminaste del teléfono ese mismo día. Pero el permiso sigue ahí, y es posible que la aplicación todavía pueda leer tu correo. Eliminar una aplicación no retira lo que permitiste.
+
+## Abre la lista
+
+Ve a `myaccount.google.com/linkedapps`.
+
+Encontrarás distintos tipos de vínculos:
+
+| Tipo | Qué significa |
+| --- | --- |
+| Iniciar sesión con Google | El sitio conoce tu nombre, tu correo y tu foto. Usas Google para iniciar sesión allí |
+| Acceso a tu cuenta de Google | La aplicación puede usar algunos de tus datos, por ejemplo, tu calendario o tu correo |
+| Cuenta vinculada | Google tiene cierto acceso a tu cuenta en otra empresa |
+
+El segundo tipo es el que merece más atención.
+
+## Quita el acceso
+
+1. Selecciona **Acceso a tu cuenta de Google**.
+2. Selecciona una aplicación y luego **Ver detalles**. Lee a qué puede acceder.
+3. Si no la necesitas, selecciona **Quitar acceso** y confirma.
+
+Revisa la lista de arriba abajo. Para cada <Term k="linked-app" text="aplicación vinculada" />, pregúntate: ¿la uso, sé quién la hace y necesita esto?
+
+<Callout type="warn">
+Quitar el acceso no elimina lo que la aplicación ya copió. Si eso te importa, escribe a la empresa y pídele que elimine tus datos.
+</Callout>
+
+## Antes de quitar “Iniciar sesión con Google”
+
+Si quitas este vínculo, Google deja de iniciar sesión por ti en ese sitio. Tu cuenta y tus datos allí se mantienen, pero es posible que ya no puedas entrar.
+
+Así que primero abre el sitio y busca en sus ajustes una forma de añadir una contraseña. Prueba la contraseña. Luego selecciona **Dejar de usar Iniciar sesión con Google**.
+
+<Callout type="ok">
+Una lista corta. Conoces todos los nombres que aparecen en ella.
+</Callout>
+
+## La próxima vez que una aplicación pida permiso
+
+Lee la página antes de seleccionar **Permitir**. Una aplicación de linterna no necesita tu correo. Si pide más de lo que necesita, no lo permitas y busca otra aplicación.
+
+## Preguntas frecuentes
+
+<Q q="Una aplicación hace un mal uso de mis datos. ¿Qué puedo hacer?">
+
+Primero quítale el acceso. En la página de detalles de la aplicación también aparece **Denunciar esta aplicación**.
+
+</Q>
+
+<Q q="¿Es peligroso “Iniciar sesión con Google”?">
+
+Es práctico, y el sitio no recibe tu contraseña de Google. El precio es que dependes de una sola cuenta. Si la pierdes, también pierdes la forma de entrar en esos sitios.
+
+</Q>
+
+<Checkpoint id="third-party" items={["Revisaste todas las aplicaciones que tienen acceso a tu cuenta", "Quitaste las que no usas o no conoces", "Antes de quitar un vínculo de inicio de sesión, te aseguraste de que puedes entrar de otra forma"]} />

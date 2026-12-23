@@ -1,0 +1,75 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hide-addresses
+checked: "2026-12-22"
+for: cualquier persona que escribe a un grupo
+tldr: Pon las direcciones en Cco, no en Para ni en Cc.
+description: Usa Cco para que las personas que reciben el mismo mensaje no vean las direcciones de las demás.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Cuando pones a veinte personas en **Para**, le das a cada una las otras diecinueve direcciones de correo. Una de ellas responde a todo el mundo, otra guarda la lista. No puedes dar marcha atrás.
+
+<Fig id="to-or-bcc" />
+
+## Usa Cco
+
+1. En Gmail, haz clic en **Redactar**.
+2. En el campo **Para**, escribe tu propia dirección.
+3. Abre el campo **Cco**. Está junto a Para y Cc.
+4. Escribe las demás direcciones en **Cco**, con una coma entre ellas.
+5. Mira una vez más **Para** y **Cc**. Ahí solo debería estar tu propia dirección.
+6. Escribe tu mensaje y haz clic en **Enviar**.
+
+<Callout type="ok">
+Abre el mensaje en tu carpeta Enviados. Tu propia dirección está en Para. Todas las demás personas están en Cco.
+</Callout>
+
+## Quién ve qué
+
+| Campo | Quién puede ver a las personas que están ahí |
+| --- | --- |
+| Para | todas las personas que reciben el mensaje |
+| Cc | todas las personas que reciben el mensaje |
+| Cco | solo tú. Las personas en Cco no se ven entre sí |
+
+Alguien en Cco sí ve a las personas en Para y Cc. Si alguien responde con “Responder a todos”, las personas en Cco no reciben esa respuesta.
+
+## Di por qué
+
+Un mensaje en el que quien lo lee no ve su propia dirección parece publicidad. Empieza con una línea: “Escribo a todas las madres y los padres de la clase 4b. Las direcciones están en Cco para que sigan siendo privadas.”
+
+## Lo enviaste mal
+
+Justo después de hacer clic en **Enviar**, Gmail muestra **Deshacer** en la parte inferior de la pantalla durante unos segundos. Puedes alargar ese tiempo: haz clic en **Ajustes**, luego en **Ver todos los ajustes** y busca **Deshacer el envío**.
+
+Después de eso, un mensaje no se puede retirar.
+
+## Si haces esto a menudo
+
+Gmail limita a cuántas personas puedes escribir en un día. Las cifras actuales están en [la página de Google sobre los límites de envío](https://support.google.com/mail/answer/22839). Para un grupo al que le escribes una y otra vez, un Grupo de Google es una herramienta mejor.
+
+<Callout type="no">
+No uses esto para enviar publicidad a personas que nunca la pidieron. Las reglas de Gmail lo prohíben y tu cuenta puede ser limitada o cerrada.
+</Callout>
+
+## Preguntas frecuentes
+
+<Q q="¿Pueden enterarse las personas de que otras también recibieron el mensaje?">
+
+No pueden ver los nombres en Cco. Pero puede que tu texto lo delate, por ejemplo con “Hola a todo el mundo”. En Gmail, una persona en Cco puede ver que la añadieron en Cco.
+
+</Q>
+
+<Quiz
+  q="Alguien en Cco hace clic en “Responder a todos”. ¿Quién recibe la respuesta?"
+  options={["Todas las personas en Cco", "Tú, y las personas en Para y Cc"]}
+  answer={2}
+  why="No puede ver a las demás personas en Cco, así que su respuesta no puede ir ahí."
+/>
+
+<Checkpoint id="hide-addresses" items={["Solo tu propia dirección está en Para", "Todas las demás personas están en Cco", "Tu primera línea dice por qué recibió el mensaje quien lo lee"]} />

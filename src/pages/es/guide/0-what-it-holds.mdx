@@ -1,0 +1,54 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 0
+checked: "2026-12-22"
+tldr: Una cuenta abre muchas cosas. Protege la cuenta, no solo el correo.
+description: Qué abre una cuenta de Google, qué pasa cuando la pierdes y cómo ver qué guarda la tuya.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+La gente dice: “Solo tengo unos correos viejos ahí”. Luego pierden la cuenta, y con ella se van sus fotos, sus contactos y el acceso a otros veinte sitios. Tómate unos minutos para ver qué guarda realmente la tuya.
+
+## Una llave, muchas puertas
+
+Tu <Term k="google-account" text="cuenta de Google" /> es donde inicias sesión. Detrás están Gmail, Drive, Fotos, YouTube, Google Play, Calendar y más.
+
+<Fig id="one-account" />
+
+Si Google desactiva la cuenta o no puedes entrar, todos ellos se cierran a la vez. Cuando la eliminas, pierdes el correo, los archivos, los calendarios y las fotos que hay en ella, y también las aplicaciones y películas que compraste con ella.
+
+## Las puertas que no son de Google
+
+Dos tipos de puertas son fáciles de olvidar:
+
+- <strong>Sitios con un botón “Iniciar sesión con Google”.</strong> Ahí no tienes una contraseña aparte. Sin la cuenta de Google, no puedes usar ese botón.
+- <strong>Sitios que te reconocen por tu dirección de Gmail.</strong> Cuando olvidas una contraseña ahí, envían a tu correo el enlace para restablecerla. Quien lea tu correo puede restablecer esas contraseñas.
+
+Por eso la contraseña de tu correo importa más que casi cualquier otra contraseña que tengas.
+
+## Mira qué guarda la tuya
+
+1. Ve a `myaccount.google.com` y selecciona **Datos y privacidad**. Mira qué servicios de Google usas.
+2. Ve a `myaccount.google.com/linkedapps`. Son aplicaciones y sitios de otras empresas que están conectados a tu cuenta.
+3. Busca en tu bandeja de entrada la palabra “contraseña”. Los remitentes que ves son lugares donde tu dirección de Gmail abre una puerta.
+
+<Callout type="ok">
+Una lista más larga de lo que esperabas. Anota las tres cosas de esa lista que más extrañarías.
+</Callout>
+
+## Cuentas personales, del trabajo y de la escuela
+
+Esta guía trata sobre cuentas personales. Si tu dirección viene de una empresa o de una escuela, se encarga de ella quien la administra. Es posible que esa persona pueda abrirla o desactivarla. No guardes ahí tus fotos privadas ni tu única copia de un documento.
+
+<Quiz
+  q="Alguien se ha colado en tu Gmail y puede leerlo, pero no sabe la contraseña de tu tienda en línea. ¿Está segura la tienda?"
+  options={["Sí, porque las contraseñas son diferentes", "No. Esa persona puede pedirle a la tienda una contraseña nueva y el enlace llega a tu correo"]}
+  answer={2}
+  why="Muchos sitios confían en tu bandeja de entrada. Por eso la bandeja de entrada necesita la mejor cerradura."
+/>
+
+<Checkpoint id="guide-0" items={["Puedes nombrar tres cosas que abre tu cuenta, aparte del correo", "Has mirado la lista de aplicaciones vinculadas", "Sabes si tu cuenta es personal o pertenece a un trabajo o a una escuela"]} />

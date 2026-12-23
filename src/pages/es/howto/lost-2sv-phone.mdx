@@ -1,0 +1,69 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: lost-2sv-phone
+checked: "2026-12-22"
+for: cualquier persona que haya perdido el teléfono, a quien se lo hayan robado o a quien se le haya roto
+tldr: Entra en tu cuenta con un código de verificación alternativo o con otro dispositivo, cierra sesión en el teléfono perdido y luego cambia tu contraseña.
+description: Qué hacer en la primera hora después de perder el teléfono que usas para la verificación en dos pasos, y cómo iniciar sesión sin él.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Un teléfono perdido supone dos problemas. No puedes obtener tus códigos y es posible que otra persona tenga en sus manos un dispositivo con la sesión iniciada en tu cuenta. Resuélvelos en este orden: primero entra en tu cuenta y después deja el teléfono fuera.
+
+## 1. Entra en tu cuenta
+
+Ve a `accounts.google.com` en una computadora o en un dispositivo prestado. Si no es tuyo, usa una ventana privada. Escribe tu dirección de correo y tu contraseña. Cuando Google te pida el segundo paso, selecciona **Probar otra manera** y usa la primera opción de esta lista que tengas:
+
+1. un dispositivo que siga con la sesión iniciada, como una tableta o tu computadora de casa
+2. un <Term k="backup-codes" text="código de verificación alternativo" />
+3. una <Term k="passkey" text="llave de acceso" /> en otro dispositivo, o una llave de seguridad física
+4. otro número de teléfono que añadiste antes a la verificación en dos pasos
+5. una computadora en la que alguna vez marcaste **No volver a preguntar en este ordenador**
+
+¿No tienes nada de eso? Pide a tu compañía telefónica una tarjeta SIM nueva con el mismo número que tenías. Cuando lleguen mensajes de texto a esa tarjeta, podrás volver a recibir códigos.
+
+Si eso tampoco funciona, usa la página de recuperación de Google. Los pasos están en [Volver a entrar después de olvidar tu contraseña](/es/howto/forgot-password/). Con la verificación en dos pasos activada, es posible que Google necesite varios días para comprobar que eres tú.
+
+## 2. Deja el teléfono fuera de tu cuenta
+
+Haz esto en cuanto entres:
+
+1. Ve a `google.com/devices`.
+2. Selecciona el teléfono perdido y luego **Cerrar sesión**. Si aparece varias veces, cierra sesión en cada una.
+3. Cambia tu contraseña de Google.
+4. En **Llaves de acceso y llaves de seguridad**, elimina la llave de acceso que estaba en el teléfono.
+
+<Callout type="ok">
+El teléfono perdido ya no aparece con la sesión iniciada.
+</Callout>
+
+## 3. Fuera de Google
+
+- Pide a tu compañía telefónica que bloquee la tarjeta SIM perdida.
+- Avisa a tu banco si usabas el teléfono para pagar.
+- Si te robaron el teléfono, presenta una denuncia ante la policía. Es posible que una aseguradora te pida esa denuncia.
+
+## 4. Prepárate para la próxima vez
+
+- Crea un nuevo conjunto de códigos de verificación alternativos. El conjunto anterior deja de funcionar.
+- Configura las notificaciones de Google y una llave de acceso en el teléfono nuevo.
+- Practica una vez: [Practica qué hacer si pierdes el teléfono](/es/start/3-lost-phone/).
+
+## Preguntas frecuentes
+
+<Q q="¿Puede abrir mi cuenta la persona que tiene mi teléfono?">
+
+Sí, si puede desbloquear el teléfono. Por eso importa el bloqueo de pantalla, y por eso cerrar sesión en el teléfono va antes que todo lo demás.
+
+</Q>
+
+<Q q="El teléfono solo está roto, no me lo robaron.">
+
+Entonces no tienes que apresurarte. Entra en tu cuenta con otro método y configura el teléfono nuevo. Cierra sesión en el teléfono roto antes de entregarlo para repararlo o reciclarlo.
+
+</Q>
+
+<Checkpoint id="lost-2sv-phone" items={["Entraste en tu cuenta sin el teléfono perdido", "El teléfono perdido tiene la sesión cerrada", "La contraseña es nueva", "Tienes un nuevo conjunto de códigos de verificación alternativos"]} />

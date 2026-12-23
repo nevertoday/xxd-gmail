@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 2
+checked: "2026-12-22"
+need: una computadora. Los filtros se crean ahí
+tldr: Date de baja de lo que no lees, bloquea lo que no para de llegar y deja que un filtro etiquete el correo que importa.
+description: Deja de recibir boletines, bloquea remitentes y usa etiquetas y filtros en Gmail para que el correo importante sea fácil de encontrar.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Una bandeja de entrada llena no solo se ve mal. El mensaje del banco también está ahí, debajo de cuarenta ofertas. Cuando dejas de leer con cuidado, se te pasa el real o te crees uno falso.
+
+Haz estas cuatro cosas en orden. Cada una hace que la siguiente sea más pequeña.
+
+## 1. Deja de recibir boletines
+
+Gmail puede mostrar todas tus suscripciones activas de correo electrónico en un solo lugar.
+
+1. En tu computadora, abre Gmail.
+2. A la izquierda, haz clic en **Más** y luego en **Gestionar suscripciones**.
+3. Junto a quien envía correos que ya no lees, haz clic en **Darse de baja**.
+
+Gmail le pide a quien los envía que te quite de la lista. Eso puede tardar unos días. Hasta entonces, el correo nuevo de quien los envía va a Spam (correo no deseado). Hay remitentes que te hacen terminar en su propio sitio web.
+
+<Callout type="warn">
+Date de baja solo de remitentes que conoces. Si un mensaje parece falso, no toques ningún enlace que contenga, ni siquiera el de “darse de baja”. Márcalo como spam.
+</Callout>
+
+## 2. Bloquea a quien no deja de enviarte correo
+
+Abre un mensaje de quien te envía ese correo. Arriba a la derecha, haz clic en los tres puntos junto a Responder y luego en **Bloquear**. Todo su correo futuro va a Spam.
+
+Bloquear no es lo mismo que darse de baja. Sigues en su lista. Simplemente no ves el correo en tu bandeja de entrada.
+
+## 3. Crea algunas etiquetas
+
+Una <Term k="label" text="etiqueta" /> es un nombre que le pones a los mensajes. No es una carpeta: un mensaje puede tener dos etiquetas y puede seguir en tu bandeja de entrada.
+
+1. En Gmail en tu computadora, busca **Etiquetas** a la izquierda. Al lado, haz clic en **Crear etiqueta**.
+2. Escribe un nombre, por ejemplo Facturas.
+3. Haz clic en **Crear**.
+
+Empieza con tres: Facturas, Familia, Viajes. Con veinte etiquetas dejarás de usarlas.
+
+<Callout type="warn">
+Cuando eliminas un mensaje, desaparece de todas las etiquetas y de la bandeja de entrada. Una etiqueta no es una segunda copia.
+</Callout>
+
+## 4. Deja que un filtro haga el trabajo
+
+Un <Term k="filter" text="filtro" /> revisa el correo nuevo y hace lo que le indicaste.
+
+<Fig id="sorting" />
+
+1. Marca la casilla junto a un mensaje, por ejemplo tu factura de la luz.
+2. Arriba, haz clic en los tres puntos y luego en **Filtrar mensajes similares**.
+3. Revisa qué busca el filtro. Por lo general es la dirección de quien envía el mensaje.
+4. Haz clic en **Crear filtro**.
+5. Elige qué debe pasar: aplicar la etiqueta Facturas. Luego haz clic de nuevo en **Crear filtro**.
+
+Puedes cambiar o eliminar los filtros más adelante. Haz clic en **Ajustes**, luego en **Ver todos los ajustes** y después en **Filtros y direcciones bloqueadas**.
+
+<Callout type="ok">
+La próxima factura llega con su etiqueta ya puesta. Haz clic en la etiqueta a la izquierda y verás todas las facturas juntas.
+</Callout>
+
+Ten cuidado con los filtros que eliminan o reenvían mensajes. Un filtro sigue funcionando mucho después de que te olvides de él. Si desaparece algún correo, revisa primero tus filtros.
+
+## Si el buzón está lleno
+
+El correo deja de llegar cuando tu almacenamiento está lleno. Consulta [Hacer espacio cuando el almacenamiento está lleno](/es/howto/storage-full/).
+
+<Quiz
+  q="Bloqueaste una tienda. ¿Sigues en su lista de correo?"
+  options={["No. Bloquearla te quita de la lista", "Sí. El correo sigue llegando, pero va a Spam"]}
+  answer={2}
+  why="El bloqueo ocurre en tu buzón. Solo darse de baja le pide a quien envía el correo que deje de enviarlo."
+/>
+
+<Checkpoint id="guide-2" items={["Te diste de baja de al menos cinco remitentes", "Tienes dos o tres etiquetas, no veinte", "Un filtro pone una etiqueta al correo que importa", "Sabes dónde está la lista de tus filtros"]} />

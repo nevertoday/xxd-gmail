@@ -1,0 +1,65 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: who-signed-in
+checked: "2026-12-22"
+for: cualquier persona que se pregunte si alguien más está leyendo su correo
+tldr: Revisa tu lista de dispositivos y Detalles, en la esquina inferior derecha de Gmail. Cierra sesión en lo que no sea tuyo.
+description: Cómo leer la lista de dispositivos y el historial de inicio de sesión de tu cuenta de Google sin asustarte por las entradas normales.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quien lee tu correo electrónico no siempre deja rastro en la bandeja de entrada. Pero la cuenta guarda una lista. Hay dos lugares donde mirar, y ambos también muestran cosas inofensivas que parecen extrañas.
+
+## La lista de dispositivos
+
+1. Ve a `google.com/devices`.
+2. Revisa cada entrada: qué dispositivo, qué lugar, qué hora.
+3. Selecciona una entrada para ver más.
+
+Ves dónde tienes la sesión iniciada ahora y dónde iniciaste sesión en las últimas semanas.
+
+## El historial de inicio de sesión en Gmail
+
+1. Abre Gmail en una computadora.
+2. Desplázate hacia abajo. En la esquina inferior derecha, haz clic en **Detalles**.
+
+Se abre una página con las últimas 10 direcciones IP y ubicaciones aproximadas que usaron tu buzón. También muestra cómo se leyó el correo: en un navegador, en un teléfono o a través de otra aplicación de correo.
+
+## Extraño, pero por lo general normal
+
+- <strong>El mismo teléfono tres veces.</strong> Cada navegador o aplicación puede tener su propia <Term k="session" text="sesión" />.
+- <strong>Una ciudad cercana, no la tuya.</strong> El lugar es solo aproximado. En el caso de un teléfono, puede ser la ubicación de tu compañía telefónica.
+- <strong>Una hora a la que estabas durmiendo.</strong> Las aplicaciones buscan correo por sí solas.
+- <strong>Un dispositivo que restableciste el mes pasado.</strong> Puede seguir en la lista un tiempo.
+
+## No es normal
+
+- un tipo de dispositivo que nunca has tenido
+- un país en el que no has estado, cuando no usas una VPN
+- una aplicación de correo que nunca has configurado
+
+<Callout type="tip">
+¿Tienes dudas? Cierra la sesión de esa entrada. Si era tuya, simplemente vuelves a iniciar sesión. Eso te cuesta un minuto.
+</Callout>
+
+## Cerrar sesión en un dispositivo
+
+Selecciona el dispositivo en la lista y luego pulsa **Cerrar sesión**. Si el mismo nombre de dispositivo aparece varias veces, cierra sesión en todos.
+
+Si realmente encontraste a una persona desconocida, no te detengas aquí. Cambia tu contraseña y sigue con [Recuperar una cuenta en la que entró otra persona](/es/howto/hacked/).
+
+<Callout type="ok">
+Puedes decir de quién es cada entrada.
+</Callout>
+
+<Quiz
+  q="Tu propio teléfono aparece dos veces en la lista. ¿Qué significa eso?"
+  options={["Alguien ha copiado tu teléfono", "Lo más probable es que dos aplicaciones o navegadores en el teléfono tengan la sesión iniciada", "Tu cuenta fue hackeada"]}
+  answer={2}
+  why="La lista cuenta sesiones, no solo dispositivos. Mira los detalles y cierra la sesión de la que dudes."
+/>
+
+<Checkpoint id="who-signed-in" items={["Revisaste la lista de dispositivos y Detalles en Gmail", "Cerraste sesión en cada dispositivo que ya no usas", "Nada en la lista es un misterio"]} />

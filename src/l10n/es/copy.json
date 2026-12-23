@@ -1,0 +1,109 @@
+{
+  "brand": {
+    "name": "Gmail para principiantes · no oficial",
+    "desc": "Guía no oficial de Gmail para principiantes: crea tu propia cuenta, protégela bien, vuelve a entrar cuando algo salga mal y mantén la bandeja de entrada ordenada.",
+    "searchPh": "Buscar tareas, términos, preguntas…",
+    "foot": "Este es un sitio no oficial. No está hecho, aprobado ni respaldado por Google. Gmail y Google son marcas comerciales de Google LLC. Lo que dice este sitio se comprobó con las páginas de ayuda públicas de Google el {date}. Si no coinciden, vale lo que diga {help}.",
+    "footHelp": "la propia ayuda de Google"
+  },
+  "officials": {
+    "help": [
+      "Ayuda de Gmail",
+      "Las propias respuestas de Google sobre Gmail"
+    ],
+    "account": [
+      "Ayuda de la cuenta de Google",
+      "Inicio de sesión, contraseñas, recuperación, seguridad"
+    ],
+    "security": [
+      "Página de seguridad de tu cuenta",
+      "Abre tu propia cuenta de Google; allí inicias sesión"
+    ],
+    "recovery": [
+      "Recuperación de la cuenta",
+      "El propio formulario de Google para volver a entrar"
+    ]
+  },
+  "home": {
+    "h1": "Consigue tu propio Gmail, protégelo y encuentra siempre la forma de volver a entrar",
+    "lead": [
+      "Tu contraseña de Gmail abre mucho más que tu correo. ",
+      "Configura ahora las formas de volver a entrar, mientras todavía puedes iniciar sesión",
+      ". Este sitio te muestra cómo hacerlo, un pequeño paso a la vez."
+    ],
+    "cta": "Empieza por la lección 1",
+    "ctaMore": "Tengo un problema ahora mismo",
+    "note": "Este es un sitio no oficial. Nunca te pide que inicies sesión y nunca necesita tu contraseña ni un código.",
+    "painH": "¿Te pasa algo de esto?",
+    "PAIN": [
+      "Tienes una dirección de Gmail porque un teléfono o una aplicación te pidieron una, y nunca miraste sus ajustes.",
+      "No sabes bien si “Gmail” y “cuenta de Google” son lo mismo.",
+      "Estás a punto de cambiar de teléfono o de número y te preguntas qué dejará de funcionar.",
+      "Un correo electrónico dice que hoy cerrarán tu cuenta y no sabes si es real."
+    ],
+    "painEnd": "No necesitas entender de tecnología para arreglar esto. Necesitas aproximadamente una hora, una sola vez, y el orden correcto.",
+    "lessonsH": "Tres lecciones, una cuenta",
+    "lessonsP": "Hazlas en orden. Las tres usan la misma cuenta: la creas, la proteges y luego pones a prueba esa protección.",
+    "lessonsLabel": "Tres lecciones",
+    "lessonDone": "Hecho",
+    "lessonsAllDone": "Las tres lecciones están listas. A partir de aquí, consulta lo que necesites cuando te haga falta.",
+    "laterH": "Cuando necesites más",
+    "laterP": "La guía completa explica cada parte en orden. Cada guía práctica resuelve un problema. La wiki explica una palabra a la vez.",
+    "laterGuide": "Guía completa",
+    "laterHowto": "Guías prácticas",
+    "laterWiki": "Wiki",
+    "fitH": "¿Es para ti?",
+    "yesH": "Sí, si",
+    "noH": "Aquí no, si",
+    "YES": [
+      "usas Gmail solo para leer y enviar correo, y nunca has abierto los ajustes de seguridad",
+      "quieres crear tu primera dirección de Gmail",
+      "ayudas a tu padre o madre, a un hijo o hija, o a una amistad con su cuenta"
+    ],
+    "NO": [
+      "tu dirección viene de una empresa o de una escuela: allí las reglas las fija la persona que administra, así que pregúntale primero",
+      "quieres gestionar una lista de correo o enviar correos de marketing",
+      "quieres que alguien recupere una cuenta por ti: solo la propia página de recuperación de Google puede hacerlo"
+    ],
+    "officialH": "Dónde están las páginas oficiales",
+    "officialP": "Este sitio explica. Google decide. Para conocer la regla actual, ve siempre a la fuente:"
+  },
+  "faq": {
+    "h": "Preguntas frecuentes",
+    "p": [
+      "Respuestas cortas a las preguntas que más hace la gente. ¿No encontraste la tuya? ",
+      "Pregúntame",
+      ", o pulsa ",
+      " para buscar en todo el sitio."
+    ]
+  },
+  "wiki": {
+    "like": "Piénsalo así",
+    "here": "En tu cuenta"
+  },
+  "askHelp": {
+    "summary": "¿No puedes avanzar? Copia esto y pide ayuda",
+    "lead": "Envíale esto a alguien de confianza, o pégalo en un asistente de IA. Indica en qué página estás y qué has hecho. Nunca añadas una contraseña, un código ni un código de verificación alternativo. Nadie que te ayude los necesita.",
+    "title": "Copia este mensaje",
+    "checks": "Cuando termines esta página, cada uno de estos puntos debería cumplirse:",
+    "prompt": "Estoy siguiendo una guía de Gmail para principiantes y no puedo avanzar. Por favor, explícamelo con palabras sencillas, un paso a la vez.\nLa página es “{title}”: {url}\nLo que debería lograrse en esta página: {tldr}\nPrimero pregúntame qué veo en mi pantalla. Usa las propias páginas de ayuda de Google (support.google.com) para los nombres de los botones y las reglas. No me pidas contraseñas ni códigos, y no me envíes a ningún servicio de recuperación de pago."
+  },
+  "contact": {
+    "h": "Preguntas y sugerencias",
+    "p": "¿Algo de aquí no está claro, está desactualizado o falta? Dímelo. Puedo arreglar este sitio. No puedo ver, abrir ni recuperar la cuenta de Google de nadie.",
+    "faq": [
+      "Antes de preguntar, mira las ",
+      "Preguntas frecuentes",
+      ". Puede que tu respuesta esté allí."
+    ],
+    "btnX": "Pregúntame en X",
+    "btnGh": "Pregunta en GitHub",
+    "x": "Quien escribe este sitio está en X",
+    "privacy": "Nunca publiques tu contraseña, códigos, número de teléfono ni tu dirección de correo completa. Tápalos también en las capturas de pantalla."
+  },
+  "og": {
+    "l1": "Consigue tu propio Gmail,",
+    "l2": "y que siga siendo tuyo",
+    "sub": "Tres lecciones cortas, con palabras sencillas"
+  }
+}

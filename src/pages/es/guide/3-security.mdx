@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 3
+checked: "2026-12-22"
+tldr: Recorre la página de seguridad una vez de arriba abajo y haz la Revisión de Seguridad al final.
+description: Qué hace cada ajuste de la página de seguridad de la cuenta de Google, cuáles activar primero y qué revisar dos veces al año.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Mucha gente abre la página de seguridad por primera vez después de que ha pasado algo malo. Con el pánico, cada palabra de esa página parece alarmante. Recórrela una vez en un día tranquilo y sabrás qué es lo normal.
+
+Si ya hiciste [Protege tu cuenta y añade formas de volver a entrar](/es/start/2-lock-it/), ya dejaste atrás la mayor parte del trabajo. Aquí aprenderás para qué sirve cada parte.
+
+Abre `myaccount.google.com` y selecciona **Seguridad e inicio de sesión**.
+
+## Cómo inicias sesión en Google
+
+| Ajuste | Para qué sirve |
+| --- | --- |
+| Contraseña | La primera prueba. Larga y que no uses en ningún otro lugar |
+| Verificación en dos pasos | Pide una segunda prueba después de la contraseña |
+| Llaves de acceso y llaves de seguridad | Iniciar sesión desbloqueando tu propio dispositivo |
+| Teléfono de recuperación | Google puede enviarte un código o una advertencia |
+| Correo de recuperación | Google puede contactarte cuando no tengas acceso a Gmail |
+| Contactos de recuperación | Personas que pueden confirmar que eres tú |
+
+Puede que no veas todas estas opciones. Google dice que algunas dependen de tu región, tu cuenta o tu dispositivo.
+
+## No todos los segundos pasos son igual de seguros
+
+Cualquier segundo paso es mejor que ninguno. Pero no son iguales:
+
+- <strong>La opción más segura: una llave de acceso o una llave de seguridad física.</strong> Una página falsa no puede robarla.
+- <strong>Una buena opción: una <Term k="google-prompt" text="notificación de Google" /> en tu teléfono.</strong> Muestra el dispositivo y el lugar de la persona que inicia sesión. Léela antes de tocar.
+- <strong>Una opción menos segura: un código por mensaje de texto o por llamada.</strong> Google dice que este tipo de códigos puede atacarse a través de tu número de teléfono. Úsalo si no tienes nada mejor.
+- <strong>Para emergencias: <Term k="backup-codes" text="códigos de verificación alternativos" /> en papel.</strong>
+
+Ten dos que no dependan del mismo teléfono.
+
+## Actividad reciente relacionada con la seguridad
+
+Esta lista muestra inicios de sesión y cambios, como un nuevo teléfono de recuperación. En cada caso, pregúntate: ¿fui yo? Si no, selecciona **No, no he sido yo** y sigue los pasos.
+
+## Tus dispositivos
+
+Aquí ves dónde tiene iniciada la sesión tu cuenta, o dónde la tuvo durante las últimas semanas. Puede que un mismo teléfono aparezca varias veces. Eso es normal, porque cada navegador o aplicación cuenta como su propia <Term k="session" text="sesión" />. Más información en [Ver quién ha iniciado sesión en tu cuenta](/es/howto/who-signed-in/).
+
+## Aplicaciones y sitios de otras empresas
+
+Cada <Term k="linked-app" text="aplicación vinculada" /> es una puerta más. Cierra las que no uses. Más información en [Quitar aplicaciones que pueden acceder a tu cuenta](/es/howto/third-party/).
+
+## Termina con la Revisión de Seguridad
+
+Ve a `myaccount.google.com/security-checkup`. Google revisa tus ajustes y te dice qué arreglar. El color indica lo grave que es:
+
+- el azul es un consejo
+- el amarillo es importante
+- el rojo es urgente
+- un escudo verde significa que ahora no hace falta hacer nada
+
+<Callout type="tip">
+Anota una fecha en tu calendario dos veces al año, por ejemplo cuando cambia la hora. Hazte tres preguntas: ¿el número de teléfono sigue siendo mío?, ¿todavía puedo abrir el correo de recuperación? y ¿dónde están mis códigos de verificación alternativos?
+</Callout>
+
+## Si ves una advertencia
+
+Google puede desactivar un método de inicio de sesión que parezca sospechoso y advertirte. Entonces tienes 30 días para decir que fuiste tú quien lo añadió. Pasado ese plazo, se elimina. Así que lee estas advertencias, pero no uses el enlace del mensaje. Abre `myaccount.google.com` por tu cuenta.
+
+Si algo aquí no es tuyo, ve directamente a [Recuperar una cuenta en la que entró otra persona](/es/howto/hacked/).
+
+<Quiz
+  q="Tu único segundo paso es una notificación de Google en tu teléfono. ¿Qué deberías añadir primero?"
+  options={["Un código por mensaje de texto al mismo teléfono", "Códigos de verificación alternativos en papel", "Una contraseña más larga"]}
+  answer={2}
+  why="Un código por mensaje de texto necesita el mismo teléfono. Cuando se pierde, te quedas sin los dos. El papel está en otro lugar."
+/>
+
+<Checkpoint id="guide-3" items={["Tienes dos segundos pasos que no dependen del mismo teléfono", "Conoces cada dispositivo de la lista", "La Revisión de Seguridad no muestra nada en amarillo ni en rojo", "La próxima revisión está en tu calendario"]} />

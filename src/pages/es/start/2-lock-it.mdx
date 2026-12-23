@@ -1,0 +1,109 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 2
+checked: "2026-12-22"
+tldr: Añade un correo y un teléfono de recuperación, activa la verificación en dos pasos, crea una llave de acceso e imprime tus códigos de verificación alternativos.
+description: "Lección dos: configura todo lo que impide que una persona desconocida entre en tu cuenta de Google y te permite volver a entrar."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Ahora mismo una sola contraseña abre tu cuenta. Si una persona desconocida la descubre, ya está dentro. Si la olvidas, puede que te quedes fuera. Esta lección resuelve ambas cosas, y solo funciona de antemano: <mark>no puedes añadir datos de recuperación mientras estés sin acceso.</mark>
+
+<Fig id="ways-in" />
+
+Haz esto en una computadora o un teléfono que sean tuyos. Los cinco ajustes están en una misma página.
+
+## Abre la página correcta
+
+1. Ve a `myaccount.google.com`.
+2. Selecciona **Seguridad e inicio de sesión**.
+3. Busca la sección llamada **Cómo inicias sesión en Google**.
+
+Puede que Google te vuelva a pedir tu contraseña. Es normal en esta página.
+
+## 1. Añade un correo de recuperación
+
+Selecciona **Correo de recuperación** y escribe otra dirección tuya. Usa una que abras con frecuencia, y no la propia dirección de Gmail.
+
+Si no tienes otra dirección, pregúntate quién podría ayudarte en un mal día. Más abajo, el paso 5 también tiene una respuesta para eso.
+
+## 2. Añade un teléfono de recuperación
+
+Selecciona **Teléfono de recuperación** y escribe tu propio número de teléfono móvil. Debería recibir mensajes de texto, ser solo tuyo y quedarse contigo.
+
+<Callout type="warn">
+No pongas aquí el número de una amistad, de una tienda ni de quien te emplea. Quien tenga ese teléfono puede recibir tus códigos.
+</Callout>
+
+## 3. Activa la verificación en dos pasos
+
+Selecciona **Activar verificación en dos pasos** y sigue los pasos. A partir de ahora, una contraseña por sí sola no es suficiente. Google te pide una segunda prueba, por ejemplo una <Term k="google-prompt" text="notificación de Google" /> en tu teléfono.
+
+Esto va acompañado de dos reglas:
+
+- Si aparece una notificación y no estás iniciando sesión, toca **No**.
+- Nunca le leas un código a nadie. Google dice que no te llamará para comprobar un código.
+
+## 4. Crea una llave de acceso
+
+Una <Term k="passkey" text="llave de acceso" /> te permite iniciar sesión con tu huella, tu cara o tu bloqueo de pantalla. No puedes escribirla en una página falsa, porque no hay nada que escribir.
+
+1. En tu propio teléfono o tu propia computadora, ve a `myaccount.google.com/signinoptions/passkeys`.
+2. Selecciona **Crear llave de acceso** y desbloquea el dispositivo cuando te lo pida.
+
+<Callout type="no">
+Nunca crees una llave de acceso en un dispositivo compartido. Cualquier persona que pueda desbloquear ese dispositivo ya puede abrir tu cuenta, incluso después de que cierres sesión.
+</Callout>
+
+## 5. Imprime tus códigos de verificación alternativos
+
+Los <Term k="backup-codes" text="códigos de verificación alternativos" /> son para el día en que ya no tengas el teléfono. Cada uno funciona una vez.
+
+1. En **Cómo inicias sesión en Google**, selecciona **Verificación en dos pasos**.
+2. En **Códigos de verificación alternativos**, selecciona **Continuar** y luego **Obtener códigos de verificación alternativos**.
+3. Selecciona **Imprimir códigos**, o cópialos a mano.
+4. Guarda el papel donde tienes tu pasaporte. No en la funda del teléfono, ni solo como una foto en el teléfono.
+
+<Callout type="ok">
+Una hoja con 10 códigos, de 8 dígitos cada uno. Si alguna vez creas un conjunto nuevo, la hoja anterior deja de funcionar. Tírala.
+</Callout>
+
+Si además tienes a alguien en quien confías por completo, añade a esa persona como <Term k="recovery-contact" text="contacto de recuperación" />. Esa persona puede confirmar que eres tú. No puede abrir tu cuenta ni ver tu correo.
+
+## Parte de esto necesita una semana
+
+Los nuevos datos de recuperación y los nuevos métodos de inicio de sesión pueden tardar hasta 7 días antes de que Google confíe en ellos. Esto te protege: una persona que te robe y cambie tu número de teléfono no puede usarlo de inmediato. También significa que configurar esto de camino al aeropuerto ya es demasiado tarde.
+
+<Quiz
+  q="Alguien llama y dice: “Somos de Google. Léeme el código que te acabamos de enviar”. ¿Qué haces?"
+  options={["Leer el código, porque la persona que llamaba sabía mi nombre", "Pedirle primero su número de identificación laboral", "Colgar, y no leerle el código a nadie"]}
+  answer={3}
+  why="Google no te llama para comprobar un código. La persona que llama está intentando iniciar sesión como tú y necesita ese código para terminar."
+/>
+
+## Si te atascas
+
+<Q q="No encuentro uno de estos ajustes.">
+
+Google dice que no todas las opciones están disponibles en todas las regiones, en todas las cuentas ni en todos los dispositivos. Configura las que tengas. Si tu dirección es del trabajo o de la escuela, lo decide quien administra la cuenta.
+
+</Q>
+
+<Q q="¿Sigo necesitando mi contraseña después de crear una llave de acceso?">
+
+Sí. Una llave de acceso se añade junto a la contraseña. No elimina tu contraseña ni ningún otro método. Todavía puedes elegir iniciar sesión con la contraseña.
+
+</Q>
+
+<Q q="¿Debería usar también una aplicación de autenticación?">
+
+Puedes hacerlo. Una aplicación como Google Authenticator crea códigos sin internet ni servicio móvil, lo que ayuda cuando viajas. Es un extra. Haz primero los cinco pasos.
+
+</Q>
+
+<Checkpoint id="lesson-2" items={["El correo y el teléfono de recuperación son tuyos y están al día", "La verificación en dos pasos está activada", "Tienes una llave de acceso en un dispositivo que solo usas tú", "Tus códigos de verificación alternativos están en papel, y no los guardas con tu teléfono"]} />

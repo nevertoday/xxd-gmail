@@ -1,0 +1,159 @@
+{
+  "site": {
+    "skip": "Saltar al contenido",
+    "menu": "Abrir menú",
+    "search": "Buscar en este sitio",
+    "searchEmpty": "No se encontró nada. Prueba con otra palabra",
+    "look": "Apariencia",
+    "lang": "Idioma",
+    "repo": "Este sitio en GitHub",
+    "authorX": "Quien creó este sitio, en X",
+    "more": "Más: páginas de ayuda oficiales",
+    "moreDefault": "Predeterminado",
+    "askX": [
+      "Quien creó este sitio, en X",
+      "Haz preguntas aquí"
+    ],
+    "askGh": [
+      "Este sitio",
+      "Código fuente; reporta problemas aquí"
+    ],
+    "navLabel": "Navegación del sitio",
+    "start": "Empezar",
+    "home": "Inicio",
+    "lessons": "Tres lecciones",
+    "main": "Guía completa",
+    "ref": "Referencia",
+    "howto": "Guías prácticas",
+    "wiki": "Wiki",
+    "faq": "Preguntas frecuentes",
+    "toc": "En esta página",
+    "section": "Sección",
+    "colon": ": ",
+    "footX": "Preguntas o sugerencias sobre este sitio: {x}.",
+    "footGh": "El código fuente y los comentarios sobre este sitio están en {github}.",
+    "appearance": {
+      "group": "Apariencia",
+      "theme": "Tema",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema",
+      "corners": "Esquinas redondeadas",
+      "cornersDesc": "Si lo desactivas, todas las esquinas quedan cuadradas",
+      "accent": "Color de acento",
+      "accentDesc": "Se usa en botones, selección y foco"
+    },
+    "checked": "Comprobado con las páginas oficiales el {date}",
+    "checkedTip": "Los nombres de los botones y las reglas pueden cambiar después de esta fecha. Si en tu pantalla ves algo distinto, sigue la página de ayuda oficial."
+  },
+  "lesson": {
+    "eyebrow": "Tres lecciones · lección {n} de {total}",
+    "prog": "Progreso: lección {n} de {total}",
+    "nav": "Lección anterior y siguiente",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "title": "Lección {n}: {title}",
+    "tldr": "En una línea"
+  },
+  "guide": {
+    "head": "Paso {n}: {title}",
+    "eyebrow": "Guía completa · paso {n} de {last}",
+    "prog": "Progreso: paso {n} de {last}",
+    "need": "Necesitas: ",
+    "nav": "Paso anterior y siguiente",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "tldr": "En una línea"
+  },
+  "howto": {
+    "name": "Guía práctica",
+    "tldr": "En una línea",
+    "for": "Para: ",
+    "step": "Paso {n} de la guía completa: ",
+    "related": "Artículos relacionados",
+    "more": "Más en “{group}”"
+  },
+  "howtoIndex": {
+    "h": "Guías prácticas",
+    "p": "Una tarea por artículo. Encuentra el que se ajuste a tu situación y síguelo."
+  },
+  "notFound": {
+    "h": "Página no encontrada",
+    "p": [
+      "Puede que el enlace esté mal o que la página se haya movido. Pulsa ",
+      " para buscar, o vuelve a empezar desde aquí:"
+    ],
+    "home": "Inicio",
+    "lesson": "Lección 1",
+    "howto": "Guías prácticas",
+    "faq": "Preguntas frecuentes"
+  },
+  "wikiIndex": {
+    "h": "Wiki",
+    "p1": "Todos los términos de este sitio, explicados con palabras sencillas. Cada uno empieza con una sola frase. Sigue leyendo solo si quieres saber más.",
+    "p2": "También puedes pasar el cursor sobre cualquier palabra con subrayado de puntos para ver una explicación en una línea. Haz clic en ella para venir aquí."
+  },
+  "wikiEntry": {
+    "list": "Lista",
+    "head": [
+      "Nombre",
+      "En palabras sencillas"
+    ],
+    "myths": "Malentendidos comunes",
+    "try": "Pruébalo: ",
+    "step": "Paso {n} de la guía completa: ",
+    "see": "Relacionado: ",
+    "sep": ", "
+  },
+  "callout": {
+    "ok": "Deberías ver",
+    "warn": "Ten cuidado",
+    "no": "No hagas esto",
+    "tip": "Consejo"
+  },
+  "checkpoint": {
+    "title": "Antes de seguir, revisa",
+    "done": "Todo marcado. Esta página está lista."
+  },
+  "quiz": {
+    "title": "Pregunta rápida",
+    "right": "Correcto. ",
+    "wrong": "No del todo. Prueba con otra."
+  },
+  "copy": {
+    "title": "Copia esto",
+    "copy": "Copiar",
+    "titleSlots": "Cambia las partes con línea discontinua por tus propias palabras y luego copia",
+    "slot": "Editable: escribe aquí tus propias palabras"
+  },
+  "progress": {
+    "done": "Completado",
+    "resume": "Sigue donde lo dejaste: {title}",
+    "next": "A continuación: {title}",
+    "reset": "Borrar mi progreso",
+    "resetSure": "Haz clic otra vez para borrarlo",
+    "resetDone": "Progreso borrado."
+  },
+  "tabs": {
+    "label": "Elige"
+  },
+  "fig": {
+    "label": "Diagrama",
+    "replay": "Repetir"
+  },
+  "feedback": {
+    "lead": "¿Algo de esta página no está claro o se ve distinto en tu pantalla?",
+    "x": "Cuéntamelo en X",
+    "gh": "Coméntalo en GitHub",
+    "faq": [
+      ", o consulta las ",
+      "Preguntas frecuentes"
+    ],
+    "end": "."
+  },
+  "root": {
+    "title": "Yendo a la versión en inglés",
+    "p": "Por ahora, este sitio solo está en inglés. ",
+    "a": "Abrir la versión en inglés"
+  }
+}

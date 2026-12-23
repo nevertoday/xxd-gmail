@@ -1,0 +1,82 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: other-inbox
+checked: "2026-12-22"
+for: cualquier persona que lee un buzón de Yahoo, Outlook u otro proveedor dentro de Gmail en un navegador
+tldr: Gmail en la web deja de recoger el correo de otros proveedores en enero de 2027. Configura el reenvío en el otro proveedor o usa la aplicación de Gmail.
+description: Qué termina en enero de 2027 con Gmailify y POP, qué no se ve afectado y cómo seguir recibiendo el correo de tu otra dirección.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Puede que no recibas ningún mensaje de error. El correo de tu otra dirección simplemente deja de aparecer en Gmail y es posible que pienses que nadie te escribe.
+
+## Qué termina
+
+En enero de 2027, Google elimina dos cosas de Gmail:
+
+- <strong>“Consultar el correo de otras cuentas”.</strong> Gmail en la web recogía por ti el correo de otro proveedor. El nombre técnico es POP.
+- <strong>Gmailify.</strong> Le daba a un buzón de otro proveedor algunas funciones de Gmail, como la protección contra el spam (correo no deseado).
+
+Las configuraciones nuevas ya están cerradas. Las que ya existen funcionan hasta el final.
+
+## Qué no cambia
+
+- Los mensajes que ya se recogieron se quedan en Gmail.
+- “Enviar correo como” se mantiene. Puedes seguir enviando correo desde tu otra dirección.
+- Otras aplicaciones de correo, como Outlook, Apple Mail o Thunderbird, pueden seguir abriendo tu Gmail.
+- La aplicación de Gmail en Android, iPhone y iPad puede seguir mostrando tu otro buzón.
+- La importación de una sola vez del correo antiguo sigue disponible.
+
+Google había planeado dejar de ofrecer también “Enviar correo como” para otros proveedores. En diciembre de 2026 cambió ese plan. Es posible que artículos más antiguos sigan diciendo lo contrario.
+
+## ¿Te afecta?
+
+1. Abre Gmail en una computadora.
+2. Haz clic en **Ajustes** y luego en **Ver todos los ajustes**.
+3. Abre **Cuentas e importación**.
+4. Mira en **Consultar el correo de otras cuentas**.
+
+Si aparece alguna dirección ahí, tienes que actuar. Si está vacío, no tienes que hacer nada.
+
+## Elige qué hacer en su lugar
+
+<Fig id="other-inbox" />
+
+<strong>Quieres todo en una sola bandeja de entrada.</strong> Configura el reenvío en el otro proveedor. Busca “Reenvío” en sus ajustes y escribe tu dirección de Gmail.
+
+<strong>Lees principalmente en el teléfono.</strong> Añade el otro buzón a la aplicación de Gmail: toca tu foto arriba a la derecha y luego **Añadir otra cuenta**. Puedes ver todo el correo junto en **Todas las bandejas**.
+
+<strong>No te importa mirar en dos sitios.</strong> Abre la página web o la aplicación del otro proveedor.
+
+Con el reenvío, los dos buzones no saben nada uno del otro. Si eliminas un mensaje en Gmail, se queda en el otro. Así que revisa ahí de vez en cuando, o se llenará.
+
+<Callout type="ok">
+Escribe a tu otra dirección desde el teléfono de alguien de confianza o desde otra cuenta. El mensaje aparece donde ahora lo esperas.
+</Callout>
+
+## Preguntas frecuentes
+
+<Q q="¿Se ve afectada mi propia dirección de Gmail?">
+
+No. El correo a tu dirección @gmail.com llega como antes. Esto solo tiene que ver con el correo de otros proveedores.
+
+</Q>
+
+<Q q="Mi proveedor no ofrece reenvío.">
+
+Entonces añade ese buzón a la aplicación de Gmail en tu teléfono. En una computadora, usa la página web del propio proveedor o un programa de correo.
+
+</Q>
+
+<Quiz
+  q="Lees tu correo de Yahoo en la aplicación de Gmail en tu teléfono. ¿Qué pasa en enero de 2027?"
+  options={["Deja de funcionar", "Sigue funcionando", "Debes crear una nueva dirección de Yahoo"]}
+  answer={2}
+  why="Lo que termina se refiere a Gmail en un navegador web. La aplicación se conecta de otra manera y Google dice que eso se mantiene. Las funciones especiales de Gmailify, como la protección contra el spam de Gmail, ya no se aplican a ese buzón."
+/>
+
+<Checkpoint id="other-inbox" items={["Miraste en “Consultar el correo de otras cuentas”", "Elegiste una de las tres opciones", "Te llegó un mensaje de prueba enviado a tu otra dirección"]} />

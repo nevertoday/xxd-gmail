@@ -1,0 +1,96 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 3
+checked: "2026-12-22"
+tldr: Guarda tu teléfono en un cajón, inicia sesión en una computadora con un código de verificación alternativo y escribe una lista corta para cuando ocurra de verdad.
+description: "Lección tres: un ejercicio seguro. Inicia sesión en tu cuenta de Google sin tu teléfono, antes de que tengas que hacerlo alguna vez."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Copy from "@/components/Copy.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+La gente descubre que le faltan sus códigos el día en que los necesita. Tú vas a comprobarlo hoy, en casa, mientras todavía tienes la sesión iniciada.
+
+<Fig id="drill" />
+
+Necesitas una computadora, tu contraseña y la hoja de <Term k="backup-codes" text="códigos de verificación alternativos" /> de la [lección 2](/es/start/2-lock-it/).
+
+<Callout type="warn">
+Mantén la sesión iniciada en tu ventana normal del navegador durante todo el ejercicio. No quites ningún dispositivo, número ni método. Si algo sale mal, seguirás teniendo una puerta abierta.
+</Callout>
+
+## Primera parte: inicia sesión sin el teléfono
+
+1. Guarda tu teléfono en un cajón. No puedes usarlo hasta que hayas terminado.
+2. En la computadora, abre una ventana privada. Los navegadores la llaman Incógnito, InPrivate o navegación privada.
+3. Ve a `accounts.google.com` e introduce tu dirección de correo.
+4. Introduce tu contraseña. Si primero te pide una llave de acceso, selecciona **Probar otra manera** y busca la opción de contraseña.
+5. Cuando te pida el segundo paso, selecciona **Probar otra manera**.
+6. Selecciona **Introduce uno de los códigos de verificación alternativos de ocho dígitos** y escribe un código de tu hoja.
+
+<Callout type="ok">
+Ya tienes la sesión iniciada, y tu teléfono no salió del cajón.
+</Callout>
+
+Tacha el código que usaste. No volverá a funcionar. Luego cierra la ventana privada.
+
+## Segunda parte: mira qué dejarías sin acceso
+
+En tu ventana normal:
+
+1. Ve a `myaccount.google.com` y selecciona **Seguridad e inicio de sesión**.
+2. En **Tus dispositivos**, selecciona **Gestionar todos los dispositivos**.
+3. Encuentra tu teléfono en la lista y ábrelo. Busca **Cerrar sesión**. <strong>No lo selecciones hoy.</strong>
+
+Esto es lo primero que hay que hacer cuando se pierde un teléfono de verdad. Ahora ya sabes dónde está.
+
+## Tercera parte: escribe la lista
+
+Copia esto, cambia las palabras marcadas y guárdalo junto con tus códigos de verificación alternativos. No escribas tu contraseña en la misma hoja.
+
+<Copy id="lost-phone-list" code={`Si me quedo sin mi teléfono:
+1. Iniciar sesión en [[la computadora de casa]] con un código de verificación alternativo.
+2. Ir a google.com/devices y cerrar sesión en el teléfono perdido.
+3. Cambiar mi contraseña de Google.
+4. Quitar la llave de acceso que estaba en el teléfono.
+5. Pedir a [[mi compañía telefónica]] que bloquee la tarjeta SIM y pase mi número a una nueva.
+6. Llamar a [[mi banco]] si usaba el teléfono para pagar.`} />
+
+## Cuando llegue el día de verdad
+
+Sigue la lista en ese orden. La versión completa está en [Iniciar sesión cuando pierdes tu teléfono](/es/howto/lost-2sv-phone/).
+
+Si no tienes ningún código, ningún segundo dispositivo ni ninguna llave de acceso, solo queda la propia página de recuperación de Google. Puede tardar días, y nadie puede prometer que funcione. Ningún servicio de pago puede hacerlo por ti. Google dice que no trabaja con ninguna empresa que ofrezca esto.
+
+<Quiz
+  q="Hoy usaste un código de verificación alternativo. ¿Qué deberías hacer con los otros nueve?"
+  options={["Guardar la hoja. Los demás códigos siguen funcionando", "Tirarla. Un uso anula toda la hoja", "Tomarle una foto con el teléfono, por si se pierde el papel"]}
+  answer={1}
+  why="Solo se gasta el código que usaste. La hoja entera deja de funcionar únicamente cuando creas un conjunto nuevo. Una foto en el teléfono no sirve de nada cuando lo que perdiste es el teléfono."
+/>
+
+## Si te atascas
+
+<Q q="Nunca me pidió un segundo paso.">
+
+Probablemente iniciaste sesión con una llave de acceso, que ya cuenta como los dos pasos, o esta computadora estaba marcada como de confianza. Prueba de nuevo en una nueva ventana privada y selecciona **Probar otra manera** cuando te ofrezca la llave de acceso.
+
+</Q>
+
+<Q q="No aparece la opción de códigos de verificación alternativos.">
+
+Revisa en tu ventana normal que la verificación en dos pasos esté activada y que hayas creado los códigos. Es posible que un método que acabas de añadir necesite hasta 7 días. Espera una semana y vuelve a hacer el ejercicio.
+
+</Q>
+
+<Q q="Rechazan el código.">
+
+Cada código funciona una vez y un conjunto nuevo anula el anterior. Asegúrate de tener la hoja más reciente. Si tienes dudas, crea un conjunto nuevo ahora, mientras tienes la sesión iniciada.
+
+</Q>
+
+<Checkpoint id="lesson-3" items={["Iniciaste sesión una vez sin tocar tu teléfono", "Tachaste el código que usaste", "Sabes dónde cerrar sesión en un teléfono perdido", "Tu lista está en papel, junto con tus códigos"]} />

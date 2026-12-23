@@ -1,0 +1,271 @@
+{
+  "one-account": {
+    "root": {
+      "t": "Una sola cuenta de Google",
+      "d": "una dirección de correo, una contraseña"
+    },
+    "kids": [
+      "Gmail",
+      "Drive",
+      "Fotos",
+      "YouTube",
+      "Maps",
+      "Sitios donde usas “Iniciar sesión con Google”"
+    ],
+    "cap": "Un solo inicio de sesión abre todo esto. Protege la cuenta, no solo el correo."
+  },
+  "ways-in": {
+    "layers": [
+      {
+        "t": "Correo de recuperación",
+        "d": "Google puede escribirte a otra dirección"
+      },
+      {
+        "t": "Teléfono de recuperación",
+        "d": "Google puede enviarte un código"
+      },
+      {
+        "t": "Verificación en dos pasos",
+        "d": "una contraseña robada no basta"
+      },
+      {
+        "t": "Llave de acceso",
+        "d": "inicia sesión con tu huella, tu rostro o el bloqueo de pantalla"
+      },
+      {
+        "t": "Códigos de verificación alternativos en papel",
+        "d": "funcionan incluso cuando ya no tienes el teléfono"
+      }
+    ],
+    "cap": "Cinco cosas para configurar una sola vez. Cuando ya no tienes el teléfono, la primera y la última siguen en tus manos."
+  },
+  "drill": {
+    "steps": [
+      {
+        "t": "Mantén la sesión iniciada",
+        "d": "tu ventana normal es la red de seguridad"
+      },
+      {
+        "t": "Abre una ventana privada",
+        "d": "no sabe nada de ti"
+      },
+      {
+        "t": "Usa un código de verificación alternativo",
+        "d": "el teléfono se queda en un cajón"
+      },
+      {
+        "t": "Ves tu bandeja de entrada",
+        "d": "ahora sabes que el papel funciona"
+      }
+    ],
+    "cap": "En este ejercicio no se cambia ni se elimina nada. Solo pruebas una forma de entrar."
+  },
+  "signup": {
+    "steps": [
+      {
+        "t": "Tipo de cuenta",
+        "d": "personal, infantil o de trabajo"
+      },
+      {
+        "t": "Dirección de correo",
+        "d": "una dirección de Gmail nueva o una que ya tengas"
+      },
+      {
+        "t": "Contraseña",
+        "d": "larga y que no uses en ningún otro lugar"
+      },
+      {
+        "t": "Número de teléfono",
+        "d": "a menudo opcional, a veces obligatorio"
+      },
+      {
+        "t": "Listo",
+        "d": "se abre la bandeja de entrada"
+      }
+    ],
+    "cap": "El orden en tu pantalla puede variar. Puede que aparezca una comprobación por teléfono en cualquier momento para frenar a quienes envían spam."
+  },
+  "sorting": {
+    "a": {
+      "who": "Sin filtro",
+      "steps": [
+        "La factura llega entre cuarenta boletines",
+        "La buscas todos los meses"
+      ],
+      "end": "Se te pasa una"
+    },
+    "b": {
+      "who": "Con un filtro",
+      "steps": [
+        "Llega la factura",
+        "Gmail revisa tu regla",
+        "Recibe la etiqueta Facturas"
+      ],
+      "end": "Un clic muestra todas las facturas"
+    },
+    "cap": "Creas la regla una sola vez. Gmail la aplica al correo que llega después."
+  },
+  "two-countries": {
+    "layers": [
+      {
+        "t": "País de tu cuenta de Google",
+        "d": "qué empresa de Google te atiende y qué condiciones se aplican"
+      },
+      {
+        "t": "País de Google Play",
+        "d": "qué aplicaciones y otros contenidos encuentras en la tienda"
+      }
+    ],
+    "cap": "Dos ajustes distintos. Cambiar uno no sirve para cambiar el otro."
+  },
+  "new-phone": {
+    "steps": [
+      {
+        "t": "Revisa tus códigos",
+        "d": "busca el papel o imprime unos códigos nuevos"
+      },
+      {
+        "t": "Configura el teléfono nuevo",
+        "d": "inicia sesión mientras el anterior todavía funciona"
+      },
+      {
+        "t": "Pruébalo",
+        "d": "inicia sesión una vez con el teléfono nuevo"
+      },
+      {
+        "t": "Deja ir el anterior",
+        "d": "cierra la sesión en él y luego bórralo"
+      }
+    ],
+    "cap": "El teléfono anterior va al final. Hasta que el nuevo funcione, el anterior es tu llave."
+  },
+  "later": {
+    "layers": [
+      {
+        "t": "Una copia para ti",
+        "d": "Google Takeout: descarga tu correo y tus archivos"
+      },
+      {
+        "t": "Una señal de vida",
+        "d": "usa la cuenta al menos una vez cada dos años"
+      },
+      {
+        "t": "Un plan para otras personas",
+        "d": "Administrador de cuentas inactivas: a quién se avisa y quién recibe qué"
+      }
+    ],
+    "cap": "Tres cosas independientes. Tener una no te da las otras."
+  },
+  "close-doors": {
+    "high": "primero",
+    "low": "luego",
+    "rungs": [
+      {
+        "t": "Contraseña",
+        "d": "cámbiala"
+      },
+      {
+        "t": "Dispositivos",
+        "d": "cierra la sesión en los que no conozcas"
+      },
+      {
+        "t": "Datos de recuperación",
+        "d": "¿siguen siendo tuyos?"
+      },
+      {
+        "t": "Ajustes del correo",
+        "d": "reenvío, filtros, acceso delegado"
+      }
+    ],
+    "cap": "Una contraseña nueva por sí sola no basta. Puede que alguien se haya dejado una forma de volver a entrar."
+  },
+  "fake-mail": {
+    "rows": [
+      {
+        "h": "De",
+        "t": "Seguridad de Google <support@example.com>",
+        "n": 1
+      },
+      {
+        "h": "Asunto",
+        "t": "Tu cuenta se cerrará en 24 horas",
+        "n": 2
+      }
+    ],
+    "body": [
+      {
+        "t": "Estimado/a cliente, detectamos un problema."
+      },
+      {
+        "t": "Confirma tu contraseña aquí para conservar tu cuenta.",
+        "n": 3
+      },
+      {
+        "t": "El botón lleva a: accounts-check.example.com",
+        "n": 4
+      }
+    ],
+    "keys": [
+      "El nombre dice Google, la dirección no.",
+      "Te mete prisa para que no te detengas a pensar.",
+      "Te pide la contraseña. Google no hace eso por correo electrónico.",
+      "El enlace lleva a otro sitio. En una computadora, pasa el cursor por encima sin hacer clic para ver adónde va."
+    ],
+    "cap": "Un ejemplo inventado. Los reales pueden verse mucho mejor que este."
+  },
+  "alias-parts": {
+    "parts": [
+      {
+        "text": "yourname",
+        "label": "tu propio nombre de usuario"
+      },
+      {
+        "text": "+shop",
+        "label": "una palabra que inventas solo para esta tienda"
+      },
+      {
+        "text": "@gmail.com",
+        "label": "se queda igual"
+      }
+    ],
+    "cap": "El correo enviado a esta dirección llega a tu bandeja de entrada normal. No tienes que configurar nada antes."
+  },
+  "to-or-bcc": {
+    "a": {
+      "who": "Veinte personas en Para",
+      "steps": [
+        "Todas las personas reciben el mensaje",
+        "Todas las personas ven las veinte direcciones"
+      ],
+      "end": "Entregaste las direcciones de otras personas"
+    },
+    "b": {
+      "who": "Veinte personas en Cco",
+      "steps": [
+        "Todas las personas reciben el mensaje",
+        "Nadie ve los demás nombres en Cco"
+      ],
+      "end": "La lista se queda contigo"
+    },
+    "cap": "Mismo mensaje, mismas personas. Solo cambia el campo."
+  },
+  "other-inbox": {
+    "a": {
+      "who": "Gmail lo recoge (termina)",
+      "steps": [
+        "El correo llega a tu otra dirección",
+        "Gmail en la web va a recogerlo"
+      ],
+      "end": "Deja de funcionar en enero de 2027"
+    },
+    "b": {
+      "who": "Tu otro proveedor lo reenvía",
+      "steps": [
+        "El correo llega a tu otra dirección",
+        "Ese proveedor envía una copia a Gmail"
+      ],
+      "end": "Sigue funcionando"
+    },
+    "cap": "La diferencia está en quién hace el trabajo. El reenvío se configura en el otro proveedor, no en Gmail."
+  }
+}

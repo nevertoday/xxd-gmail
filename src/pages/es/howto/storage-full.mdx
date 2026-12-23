@@ -1,0 +1,80 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: storage-full
+checked: "2026-12-22"
+for: cualquier persona que vea “almacenamiento lleno” o cuyo correo se haya detenido
+tldr: Vacía primero la Papelera y Spam. Luego busca archivos adjuntos grandes, videos y copias de seguridad del teléfono.
+description: Por qué Gmail se detiene cuando el almacenamiento de Google está lleno, cómo liberar espacio rápido sin perder lo que importa y cómo mantenerlo libre.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Cuando tu almacenamiento está lleno, Gmail no solo se vuelve lento. No puedes enviar correos, y los mensajes para ti vuelven a quien los envía. La invitación o la factura nunca te llega.
+
+## Puede que el problema no sea tu correo
+
+Gmail, Drive y Fotos comparten un mismo espacio. Las copias de seguridad del teléfono también cuentan, y en Android también las de WhatsApp. Así que unos pocos videos largos pueden detener tu correo.
+
+Ve a `one.google.com/storage/management` para ver cuánto espacio tienes y qué lo usa.
+
+## Libera algo de espacio ahora
+
+1. En Gmail desde una computadora, abre **Papelera** a la izquierda. Haz clic en **Vaciar la papelera ahora**.
+2. Abre **Spam**. Haz clic en **Eliminar todos los mensajes de spam ahora**.
+3. Vacía también la papelera en Drive y en Fotos, si los usas.
+
+Lo que está en la Papelera sigue usando espacio hasta que se elimina por completo. Revísalo antes de vaciarla.
+
+<Callout type="warn">
+Después de esto no podrás recuperarlo. Si tienes dudas sobre algo, descárgalo primero.
+</Callout>
+
+## Encuentra lo que ocupa más espacio
+
+Escribe una de estas búsquedas en el cuadro de búsqueda de Gmail:
+
+| Búsqueda | Qué encuentra |
+| --- | --- |
+| `has:attachment larger:10M` | correos con archivos adjuntos grandes |
+| `older_than:2y has:attachment` | correos con archivos adjuntos, de más de dos años |
+
+Elimina lo que no necesites y luego vuelve a vaciar la Papelera.
+
+En Drive, selecciona **Almacenamiento** a la izquierda. Los archivos aparecen con los más grandes primero. En Fotos, busca videos largos y capturas de pantalla.
+
+En Android, las copias de seguridad de WhatsApp pueden ser grandes. En WhatsApp, desactiva **Incluir vídeos** en los ajustes de la copia de seguridad de chats. Cambia esto primero. Si solo eliminas la copia de seguridad, la siguiente será igual de grande.
+
+<Callout type="ok">
+El número en la página de almacenamiento bajará. Google dice que puede tardar de 48 a 72 horas después de eliminar muchos archivos a la vez.
+</Callout>
+
+## Si lo dejas lleno
+
+Si sigues por encima del límite durante dos años, es posible que Google elimine tu contenido en Gmail, Drive y Fotos. Dice que te avisará al menos tres meses antes. Esos mensajes van a una cuenta que es posible que no estés leyendo, así que no los esperes.
+
+También puedes comprar más espacio. Los precios varían según el país y cambian, así que consulta `one.google.com`. Haz limpieza primero. Puede que veas que no necesitas más.
+
+## Preguntas frecuentes
+
+<Q q="¿Se perdieron los mensajes que volvieron?">
+
+Para ti, sí. Las personas que los enviaron recibieron un aviso de que el mensaje no llegó. Pide a las personas importantes que lo envíen de nuevo.
+
+</Q>
+
+<Q q="Hice limpieza y se volvió a llenar enseguida.">
+
+Entonces algo sigue guardándose en una copia de seguridad por sí solo, normalmente fotos o videos del teléfono. Revisa los ajustes de la copia de seguridad antes de eliminar más cosas. Google explica las reglas en [su página sobre el almacenamiento](https://support.google.com/googleone/answer/9312312).
+
+</Q>
+
+<Quiz
+  q="Eliminaste 500 correos grandes y el almacenamiento sigue lleno. ¿Qué es probable que hayas olvidado?"
+  options={["Reiniciar el teléfono", "Vaciar la Papelera", "Cambiar la contraseña"]}
+  answer={2}
+  why="El correo eliminado pasa a la Papelera y sigue usando espacio allí. Después de vaciarla, dale a Google un poco de tiempo para contar de nuevo."
+/>
+
+<Checkpoint id="storage-full" items={["La Papelera y Spam están vacíos", "Sabes qué usa más espacio", "El correo vuelve a llegar. Lo probaste escribiéndote un correo"]} />

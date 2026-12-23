@@ -1,0 +1,106 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: change-address
+checked: "2026-12-22"
+for: cualquier persona que eligió una dirección hace años y se arrepiente
+tldr: Algunas cuentas ahora pueden cambiar a una nueva dirección @gmail.com y conservarlo todo. Busca la opción antes de hacer planes.
+description: Las reglas actuales de Google para cambiar una dirección que termina en @gmail.com, qué se conserva, qué puede fallar y qué hacer si no tienes la opción.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Muchas páginas web dicen que una dirección que termina en @gmail.com nunca se puede cambiar. La página de ayuda de Google ahora describe cómo hacerlo. Pero no todas las cuentas tienen la opción, y algunas cosas pueden fallar en el proceso.
+
+## ¿Tienes la opción?
+
+1. En una computadora, ve a `myaccount.google.com/google-account-email` e inicia sesión.
+2. Selecciona **Información personal**, luego **Correo electrónico** y después **Correo electrónico de tu cuenta de Google**.
+3. Busca **Cambiar el correo de la cuenta de Google**.
+
+Si no lo ves, Google dice que podría no ser posible para tu cuenta. La página de ayuda no menciona ninguna forma de pedirlo. En ese caso, ve a “Si no tienes la opción” más abajo.
+
+Si tu dirección es del trabajo o de la escuela, solo quien administra la cuenta puede cambiarla.
+
+## Qué implica el cambio
+
+- Tu nueva dirección pasa a ser la principal. La antigua se queda en la cuenta como <Term k="alternate-email" text="correo electrónico alternativo" />.
+- El correo enviado a ambas direcciones llega a la misma bandeja de entrada.
+- Puedes iniciar sesión con cualquiera de las dos.
+- Tu correo, tus fotos y tus archivos se conservan.
+- Nadie más podrá obtener nunca tu dirección antigua.
+
+## Los límites
+
+- Después de un cambio, no puedes crear otra dirección @gmail.com nueva durante 12 meses.
+- Puedes hacerlo tres veces en total. Así que una cuenta puede tener cuatro direcciones de este tipo como máximo.
+- Puedes volver a la dirección antigua en cualquier momento.
+- No puedes eliminar la dirección nueva después.
+
+Así que elige el nuevo nombre como si fuera el último.
+
+## Antes de pulsar el botón
+
+Google menciona algunas cosas que pueden causar problemas:
+
+- <strong>Sitios donde usas “Iniciar sesión con Google”.</strong> Puede que algunos no te reconozcan. Añade primero una contraseña allí, si el sitio lo permite.
+- <strong>Un Chromebook.</strong> Copia primero los archivos guardados en él. Tendrás que quitar tu cuenta del dispositivo y volver a añadirla.
+- <strong>Escritorio Remoto de Chrome.</strong> Tienes que volver a configurar las conexiones.
+- <strong>Ajustes de algunas aplicaciones.</strong> Puede que vuelvan a quedar como estaban al principio.
+- <strong>Tarjetas en Google Pay.</strong> Puede que tengas que volver a añadirlas.
+
+Google también recomienda hacer una copia de seguridad. [Haz una copia de seguridad y planifica para más adelante](/es/guide/6-backup/) muestra cómo hacerlo.
+
+## Haz el cambio
+
+1. Selecciona **Cambiar el correo de la cuenta de Google**.
+2. Escribe el nuevo nombre. No puede ser uno que alguien use o haya usado en el pasado.
+3. Selecciona **Cambiar correo**, luego **Sí, cambiar correo** y sigue los pasos.
+
+<Callout type="ok">
+Tu cuenta muestra la nueva dirección. La antigua aparece como correo electrónico alternativo.
+</Callout>
+
+Algunos efectos raros desaparecen al cabo de unas horas. Si algo importante sigue sin funcionar, puedes volver a la dirección anterior.
+
+La dirección antigua seguirá apareciendo en algunos lugares, por ejemplo, en eventos del calendario creados antes del cambio.
+
+## Si no tienes la opción
+
+Puedes crear una segunda cuenta con una dirección mejor y hacer el cambio paso a paso:
+
+1. Créala: [Crea tu propia cuenta](/es/start/1-your-account/).
+2. En el Gmail antiguo, reenvía el correo nuevo a la nueva dirección. [Traer tu correo antiguo a Gmail](/es/howto/move-mail/) lo explica.
+3. Cambia primero la dirección en tu banco, en tu centro médico y en otros lugares importantes.
+4. Conserva la cuenta antigua. Inicia sesión de vez en cuando para que siga activa.
+
+Si solo está mal tu <strong>nombre</strong>, no necesitas nada de esto. El nombre que ve la gente se puede cambiar en tu cuenta, sin una nueva dirección.
+
+<Callout type="no">
+No elimines la cuenta antigua para “liberar” la dirección. Nadie puede registrar una dirección eliminada para una cuenta nueva, y eso te incluye a ti.
+</Callout>
+
+## Preguntas frecuentes
+
+<Q q="¿Puedo añadir o quitar un punto en mi dirección?">
+
+No hace falta. El correo te llega con puntos o sin ellos. La forma en que se muestra la dirección en tu cuenta no se puede cambiar de esta manera.
+
+</Q>
+
+<Q q="¿Todo el mundo tiene que saber mi nueva dirección?">
+
+No. La antigua sigue funcionando. Avisa a la gente cuando te convenga.
+
+</Q>
+
+<Quiz
+  q="Cambiaste tu dirección el mes pasado y ya no te gusta la nueva. ¿Qué puedes hacer ahora?"
+  options={["Crear una tercera dirección hoy", "Volver a la dirección antigua", "Eliminar la dirección nueva"]}
+  answer={2}
+  why="Es posible volver en cualquier momento. Para otra dirección nueva hay que esperar 12 meses, y una dirección nueva no se puede eliminar."
+/>
+
+<Checkpoint id="change-address" items={["Sabes si tu cuenta tiene la opción", "Sabes en qué sitios inicias sesión con Google", "Si hiciste el cambio, llega el correo enviado a ambas direcciones"]} />

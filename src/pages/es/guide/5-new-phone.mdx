@@ -1,0 +1,63 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 5
+checked: "2026-12-22"
+tldr: Configura el nuevo teléfono o número mientras el anterior todavía funciona, espera una semana y solo entonces despréndete del anterior.
+description: El orden seguro para cambiar de teléfono o de número de teléfono sin quedarte sin acceso a tu cuenta de Google.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Alguien vende el teléfono anterior, pone una tarjeta SIM nueva en el nuevo y abre Gmail. Google envía el código al número anterior. Ahora ese número no pertenece a nadie, o pertenece a una persona desconocida.
+
+Lo único que está mal es el orden. <mark>El anterior va al final.</mark>
+
+<Fig id="new-phone" />
+
+## Tienes un teléfono nuevo y conservas el número
+
+1. <strong>Busca tus <Term k="backup-codes" text="códigos de verificación alternativos" />.</strong> Si no los encuentras, crea unos nuevos ahora.
+2. <strong>Inicia sesión en el teléfono nuevo</strong> mientras el anterior todavía está junto a ti. Es posible que aparezca una <Term k="google-prompt" text="notificación de Google" /> en el anterior. Toca **Sí**.
+3. <strong>Mueve tu aplicación de autenticación</strong>, si usas una. Comprueba en el teléfono nuevo que muestra códigos antes de borrar el anterior.
+4. <strong>Crea una <Term k="passkey" text="llave de acceso" /> en el teléfono nuevo.</strong> Puede que pasen hasta 7 días antes de que puedas iniciar sesión con ella.
+5. <strong>Pruébalo.</strong> En una computadora, abre una ventana privada e inicia sesión con la ayuda del teléfono nuevo.
+6. <strong>Cierra sesión en el teléfono anterior.</strong> Ve a `google.com/devices`, elige el teléfono anterior y selecciona **Cerrar sesión**. Si aparece más de una vez, cierra sesión en cada uno.
+7. <strong>Borra el teléfono anterior</strong> y luego véndelo o regálalo.
+
+## Tienes un número nuevo
+
+Empieza mientras la tarjeta SIM anterior todavía funciona. Tu número puede estar guardado en varios lugares, y cambiarlo en uno no lo cambia en los demás:
+
+1. <strong>Teléfono de recuperación.</strong> En **Seguridad e inicio de sesión**, selecciona **Teléfono de recuperación** y edítalo.
+2. <strong>Verificación en dos pasos.</strong> En la misma página, ábrela y cambia el número ahí también.
+3. <strong>Información personal.</strong> Selecciona **Teléfono** y mira qué otros servicios de Google usan el número anterior.
+4. <strong>Otras empresas.</strong> Tu banco, tu aplicación de mensajes y tus tiendas también tienen el número anterior. Google no puede cambiarlo ahí.
+
+<Callout type="warn">
+Es posible que Google necesite hasta 7 días antes de confiar en un número nuevo. Durante esa semana, puede que siga enviando códigos al anterior. Mantén la tarjeta SIM anterior funcionando al menos una o dos semanas.
+</Callout>
+
+Si tienes una llave de acceso o una llave de seguridad en la que Google ya confía, es posible que puedas acortar la espera. Ve a `myaccount.google.com/security`, abre el método nuevo y busca **Aprobar**.
+
+## Vas al extranjero
+
+- ¿Tu número recibirá mensajes de texto allí? Pregunta a tu compañía telefónica.
+- Las notificaciones de Google necesitan internet en el teléfono. Los códigos de verificación alternativos no necesitan nada.
+- Lleva los códigos contigo, pero no en el mismo bolso que el teléfono.
+- Un inicio de sesión desde un lugar nuevo puede generar preguntas adicionales. Mantén la sesión iniciada en el teléfono que llevas contigo.
+
+## Ya no tienes el teléfono anterior
+
+Entonces lee [Iniciar sesión cuando pierdes tu teléfono](/es/howto/lost-2sv-phone/).
+
+<Quiz
+  q="Tu tarjeta SIM nueva llega hoy. ¿Cuándo deberías cancelar la anterior?"
+  options={["Hoy, para no pagar dos veces", "Después de cambiar el número en todas partes, probarlo y esperar una o dos semanas"]}
+  answer={2}
+  why="Es posible que Google envíe códigos al número anterior hasta 7 días después de un cambio. Dos semanas de una tarjeta SIM anterior cuestan menos que una cuenta perdida."
+/>
+
+<Checkpoint id="guide-5" items={["Iniciaste sesión con el teléfono nuevo antes de desprenderte del anterior", "El número está cambiado en Teléfono de recuperación y en Verificación en dos pasos", "El teléfono anterior ya no aparece con la sesión iniciada", "Sabes dónde están tus códigos de verificación alternativos"]} />

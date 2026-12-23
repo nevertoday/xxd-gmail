@@ -14,7 +14,7 @@ export const ALL_LANGS = [
   { code: "ko", name: "한국어", html: "ko", live: false },
   { code: "de", name: "Deutsch", html: "de", live: true },
   { code: "fr", name: "Français", html: "fr", live: false },
-  { code: "es", name: "Español", html: "es", live: false },
+  { code: "es", name: "Español", html: "es", live: true },
   { code: "pt", name: "Português", html: "pt-BR", live: false },
   { code: "ru", name: "Русский", html: "ru", live: false },
 ];

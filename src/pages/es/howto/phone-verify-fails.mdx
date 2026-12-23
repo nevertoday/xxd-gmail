@@ -1,0 +1,68 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phone-verify-fails
+checked: "2026-12-22"
+for: cualquier persona atascada en la comprobación del teléfono
+tldr: Lee el mensaje exacto. Si no llega ningún código, espera o elige una llamada. Si rechazan el número, necesitas otro número real.
+description: Qué significan los mensajes de verificación por teléfono de Google, qué sugiere Google y por qué los números alquilados son una trampa.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Si lo intentas una y otra vez con prisa, solo acumulas más mensajes de error. Las palabras en la pantalla te dicen cuál de los tres problemas tienes.
+
+## No llega ningún código
+
+Google dice que los mensajes pueden llegar tarde en lugares con mucha gente o cuando una compañía telefónica tiene problemas.
+
+1. Espera unos minutos.
+2. Revisa que el teléfono tenga señal y que el número esté bien escrito, con el país correcto.
+3. Elige la llamada en lugar del mensaje de texto. Una llamada también funciona con un número de teléfono fijo.
+4. Si pediste varios códigos, usa solo el más reciente.
+
+## “Este número de teléfono no se puede utilizar para la verificación”
+
+El número en sí no se acepta. Google limita cuántas cuentas se pueden crear con un solo número. No dice cuál es el límite.
+
+Intentar de nuevo con el mismo número no ayuda. Necesitas otro distinto.
+
+## “Este número de teléfono se ha utilizado demasiadas veces para la verificación”
+
+Es un límite parecido. Aquí tiene que ver con la frecuencia con la que se usó un número para hacer comprobaciones. Es posible que un número que conseguiste hace poco haya sido usado mucho por la persona que lo tenía antes que tú.
+
+## ¿Qué otro número puedes usar?
+
+El consejo del propio Google es usar otro número, por ejemplo, el de alguien de tu familia o el de una amistad. Si lo haces:
+
+- Pregúntale primero a esa persona y siéntate a su lado. El código llega a su teléfono.
+- Usa el número solo para esta única comprobación.
+- Después, asegúrate de que no sea tu <strong>teléfono de recuperación</strong>. Ese debería ser un número que te pertenezca solo a ti. Mira en **Seguridad e inicio de sesión**, bajo **Teléfono de recuperación**.
+
+<Callout type="no">
+No uses un sitio web que alquile números para recibir códigos ni compres una cuenta ya creada. Compartes ese número con personas desconocidas. Puede que el próximo código para tu cuenta le llegue a una de ellas.
+</Callout>
+
+## ¿Realmente necesitas una cuenta nueva?
+
+Si alguna vez usaste Gmail, YouTube o un teléfono Android con una tienda de aplicaciones, es posible que ya tengas una cuenta. A menudo es mejor volver a entrar en esa cuenta que crear otra. Empieza por [Volver a entrar después de olvidar tu contraseña](/es/howto/forgot-password/).
+
+<Callout type="ok">
+Se acepta el código y el formulario avanza al siguiente paso.
+</Callout>
+
+## Preguntas frecuentes
+
+<Q q="¿El soporte de Google puede desactivar la comprobación del teléfono por mí?">
+
+La página de ayuda de Google no ofrece ninguna forma de saltársela. Ten cuidado con cualquiera que diga que puede hacerlo por ti.
+
+</Q>
+
+<Q q="Muestra un código QR en lugar de enviar un mensaje de texto. ¿Es real?">
+
+Puede serlo. Google dice que en ciertos casos tienes que escanear un código QR con tu teléfono para verificar un número. Hazlo solo en una página que hayas abierto tú en `accounts.google.com`.
+
+</Q>
+
+<Checkpoint id="phone-verify-fails" items={["Sabes cuál de los tres mensajes te apareció", "El número que usaste es tuyo o de alguien que estuvo de acuerdo", "Tu teléfono de recuperación es tu propio número"]} />

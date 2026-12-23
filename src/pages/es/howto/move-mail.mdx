@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: move-mail
+checked: "2026-12-22"
+for: cualquier persona que cambie de otro servicio de correo o de una dirección de Gmail antigua
+tldr: Importa los mensajes antiguos una sola vez, reenvía los nuevos y luego cambia tu dirección en los lugares importantes.
+description: Trae el correo antiguo y los contactos a Gmail, haz que el correo nuevo te siga y cierra el buzón antiguo solo cuando ya nada dependa de él.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+El error es cerrar el buzón antiguo en cuanto funciona el nuevo. Meses después necesitas una contraseña nueva para algún sitio, y el enlace va a una dirección que ya no existe. Cambiar de correo tiene tres partes, y cerrar el buzón es la última.
+
+## 1. Trae los mensajes antiguos
+
+Es una copia que se hace una sola vez. No mantiene iguales los dos buzones después.
+
+1. En el buzón antiguo, busca en los ajustes el acceso POP y actívalo. Si no lo encuentras, pregunta a tu proveedor.
+2. Abre el Gmail nuevo en una computadora.
+3. Haz clic en **Ajustes** y luego en **Ver todos los ajustes**.
+4. Abre **Cuentas e importación**.
+5. Haz clic en **Importar correo y contactos** y sigue los pasos.
+6. Haz clic en **Comenzar importación**.
+
+Dos límites: las carpetas y las etiquetas no pasan, y no se puede añadir una cuenta de Outlook a Gmail en la web. Para Outlook, añade la cuenta en la aplicación de Gmail de tu teléfono.
+
+<Callout type="ok">
+Los mensajes antiguos aparecen en la bandeja de entrada nueva. Con un buzón grande, esto tarda un rato.
+</Callout>
+
+Si el buzón antiguo también es una cuenta de Gmail, puedes hacer una copia adicional con Google Takeout. Consulta [Haz una copia de seguridad y planifica para más adelante](/es/guide/6-backup/).
+
+## 2. Haz que los mensajes nuevos te sigan
+
+Configura el reenvío en el buzón <strong>antiguo</strong>. En la mayoría de los servicios está en los ajustes, bajo “Reenvío”. Si el antiguo es de Gmail:
+
+1. Abre el Gmail antiguo en una computadora. Haz clic en **Ajustes** y luego en **Ver todos los ajustes**.
+2. Abre **Reenvío y correo POP/IMAP**.
+3. Haz clic en **Añadir una dirección de reenvío** y escribe la dirección nueva.
+4. Abre el mensaje que llega al buzón nuevo y haz clic en el enlace que incluye.
+5. Vuelve a los ajustes. Selecciona **Reenviar una copia del correo entrante a** y conserva la copia de Gmail en la bandeja de entrada.
+6. Haz clic en **Guardar cambios**.
+
+El spam (correo no deseado) no se reenvía. Revisa de vez en cuando la carpeta Spam del buzón antiguo.
+
+<Callout type="warn">
+Es posible que leas que Gmail en la web puede recoger correo de otro buzón por sí solo. Eso termina en enero de 2027. Consulta [Seguir leyendo otro buzón de correo después de enero de 2027](/es/howto/other-inbox/).
+</Callout>
+
+## 3. Avisa a los lugares que importan
+
+Empieza por los que pueden dejarte sin acceso o costarte dinero: banco, oficina de impuestos, seguros, centro médico, compañía telefónica, tiendas en línea donde tienes tu tarjeta. Luego, tus amistades. Después, todo lo demás, cada vez que llegue un mensaje a la dirección antigua.
+
+## 4. Espera antes de cerrar
+
+Conserva el buzón antiguo durante un año. En ese tiempo habrá llegado todo lo que viene una vez al año. Lo que siga llegando a la dirección antigua te muestra lo que olvidaste.
+
+## Preguntas frecuentes
+
+<Q q="¿Puedo responder desde mi dirección antigua en el Gmail nuevo?">
+
+Sí. Google confirmó en diciembre de 2026 que “Enviar correo como” se mantiene, también para direcciones que no son de Gmail. Lo encuentras en **Ajustes**, dentro de **Cuentas e importación**.
+
+</Q>
+
+<Q q="¿Y mis contactos?">
+
+La importación también puede traerlos. Desde otra cuenta de Google, abre Contactos de Google en una computadora, selecciónalos y haz clic en **Exportar**. Luego importa el archivo en la cuenta nueva.
+
+</Q>
+
+<Quiz
+  q="La importación terminó. ¿Los mensajes que lleguen mañana a la dirección antigua también llegan a Gmail?"
+  options={["Sí, la importación sigue funcionando para siempre", "Solo si configuras el reenvío"]}
+  answer={2}
+  why="La importación es una copia que se hace una sola vez. Google la mantiene funcionando solo durante poco tiempo después de eso. El reenvío es lo que hace que el correo nuevo te siga."
+/>
+
+<Checkpoint id="move-mail" items={["Los mensajes antiguos están en el buzón nuevo", "Un mensaje de prueba enviado a la dirección antigua llega a la nueva", "Tu banco tiene la dirección nueva", "El buzón antiguo sigue abierto"]} />

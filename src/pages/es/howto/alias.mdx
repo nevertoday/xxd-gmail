@@ -1,0 +1,62 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: alias
+checked: "2026-12-22"
+for: cualquier persona que se registre en tiendas, boletines y versiones de prueba
+tldr: Añade un signo más y una palabra antes de la @. El correo te sigue llegando y un filtro puede ordenarlo.
+description: Usa direcciones con el signo más en Gmail para ordenar tus registros, ver de dónde viene el correo no deseado y saber qué no pueden hacer.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Cuando das la misma dirección a cincuenta sitios y empieza a llegar publicidad, no puedes saber cuál de ellos la compartió. Dale a cada uno una dirección un poco distinta y el propio correo te lo dirá.
+
+## Cómo funciona
+
+Gmail ignora un signo más y todo lo que va después, hasta la @.
+
+<Fig id="alias-parts" />
+
+Si tu dirección es `yourname@gmail.com`, el correo enviado a `yourname+shop@gmail.com` y `yourname+shopping@gmail.com` también te llega. No tienes que crear estas direcciones. Solo escribe una en el formulario.
+
+## Ordena el correo
+
+1. En Gmail, en una computadora, abre las opciones de búsqueda en el cuadro de búsqueda.
+2. En el campo **Para**, escribe la dirección completa con el signo más.
+3. Haz clic en **Crear filtro**.
+4. Elige una <Term k="label" text="etiqueta" /> o haz que el correo omita la bandeja de entrada. Luego haz clic en **Crear filtro**.
+
+<Callout type="ok">
+Haz un pedido o suscríbete a un boletín. El correo llega con la etiqueta ya puesta.
+</Callout>
+
+Si llega publicidad de desconocidos a `yourname+shop@gmail.com`, sabes de dónde sacaron esa dirección. Otro filtro envía a la Papelera todo lo que llegue a esa dirección.
+
+## Lo que no puede hacer
+
+- <strong>No te oculta.</strong> Cualquiera puede quitar la parte del signo más y ver tu dirección real.
+- <strong>Algunos sitios la rechazan.</strong> Sus formularios no aceptan un signo más.
+- <strong>No es una segunda cuenta.</strong> Todo llega a la misma bandeja de entrada, con la misma contraseña.
+
+<Callout type="warn">
+Anota qué dirección usaste en los sitios que importan. Cuando los llames, te pedirán exactamente esa. Para tu banco, usa tu dirección normal.
+</Callout>
+
+## Preguntas frecuentes
+
+<Q q="¿También puedo usar puntos para esto?">
+
+El correo con puntos adicionales también te llega. Pero una palabra como “tienda” es mucho más fácil de reconocer y de filtrar.
+
+</Q>
+
+<Q q="¿Puedo enviar correo desde una dirección con el signo más?">
+
+Gmail puede enviar correo desde otras direcciones tuyas. Las añades en **Ajustes**, luego en **Ver todos los ajustes**, después en **Cuentas e importación**, bajo “Enviar correo como”.
+
+</Q>
+
+<Checkpoint id="alias" items={["Usaste una dirección con el signo más para un registro", "Un filtro le pone una etiqueta a ese correo", "Tu banco sigue teniendo tu dirección normal"]} />

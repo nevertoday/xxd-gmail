@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hacked
+checked: "2026-12-22"
+for: cualquier persona que vea correos, dispositivos o cambios que no son suyos
+tldr: Entra en tu cuenta, cambia la contraseña, saca los dispositivos desconocidos y luego revisa cada ajuste que quien entró haya podido cambiar.
+description: Pasos para recuperar una cuenta de Google hackeada, incluidos los ajustes de Gmail que la gente olvida revisar.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Mucha gente cambia la contraseña y cree que ya terminó. Una semana después, siguen saliendo correos de la cuenta porque la persona desconocida había configurado el reenvío. Una contraseña nueva es el primer paso, no el último.
+
+Estas son señales que hay que tomar en serio:
+
+- un inicio de sesión o un dispositivo que no conoces
+- tus amistades reciben correos extraños tuyos
+- dejas de recibir correos o faltan mensajes
+- cambiaron tu teléfono o tu correo de recuperación
+
+<Fig id="close-doors" />
+
+## 1. Entra en tu cuenta
+
+Si tu contraseña todavía funciona, inicia sesión en `myaccount.google.com`. Si no funciona, usa la página de recuperación de Google. En [Volver a entrar después de olvidar tu contraseña](/es/howto/forgot-password/) se explica cómo hacerlo bien. Date prisa: si la persona que entró cambió tus datos de recuperación, es posible que Google todavía envíe códigos a los anteriores durante 7 días.
+
+## 2. Cambia la contraseña
+
+En **Seguridad e inicio de sesión**, selecciona **Contraseña**. Elige una que no hayas usado nunca. Después, cámbiala en cada sitio donde hayas usado la misma, empezando por tu banco.
+
+## 3. Saca a quien no debería estar ahí
+
+1. En **Tus dispositivos**, selecciona **Gestionar todos los dispositivos**. Cierra sesión en todo lo que no conozcas.
+2. En **Actividad reciente relacionada con la seguridad**, responde **No, no he sido yo** en cada actividad que no hayas hecho tú.
+3. Revisa el teléfono de recuperación, el correo de recuperación, los contactos de recuperación y las llaves de acceso. Quita lo que no sea tuyo.
+4. Quita las aplicaciones vinculadas que no conozcas. Consulta [Quitar aplicaciones que pueden acceder a tu cuenta](/es/howto/third-party/).
+
+## 4. Revisa los ajustes de Gmail
+
+Esta es la parte que la gente olvida. En Gmail desde una computadora, haz clic en **Ajustes**, luego en **Ver todos los ajustes** y revisa cada uno de estos puntos:
+
+- <strong>Reenvío.</strong> ¿Se está enviando tu correo a una dirección que no conoces?
+- <strong>Filtros y direcciones bloqueadas.</strong> Un filtro puede ocultar o eliminar los correos de tu banco.
+- <strong>Delegación.</strong> ¿Se le dio acceso a otra persona a tu buzón?
+- <strong>Enviar correo como, y tu nombre.</strong> ¿Siguen siendo tuyos?
+- <strong>Respuesta automática.</strong> ¿Hay una respuesta automática que no escribiste tú?
+
+Mira también en la carpeta Enviados y en la Papelera. Pueden mostrar lo que hizo esa persona.
+
+<Callout type="ok">
+Cada dirección, dispositivo, aplicación y regla de tu cuenta es algo que pusiste tú.
+</Callout>
+
+## 5. Cierra la puerta para siempre
+
+Activa la verificación en dos pasos e imprime nuevos códigos de verificación alternativos: [Protege tu cuenta y añade formas de volver a entrar](/es/start/2-lock-it/).
+
+## 6. Piensa más allá de la cuenta
+
+- Avisa a tu banco si había datos de tarjetas o del banco en tu correo o guardados en la cuenta.
+- Avisa a tus contactos de que es posible que los mensajes de tu parte hayan sido falsos.
+- Revisa si tu computadora tiene software dañino. Si sigue ahí, también puede leer la contraseña nueva.
+
+<Callout type="no">
+No respondas a alguien que te escriba y se ofrezca a “hackearla de vuelta”. Muchas veces esa es la segunda estafa.
+</Callout>
+
+## Preguntas frecuentes
+
+<Q q="¿Debería eliminar la cuenta y empezar de nuevo?">
+
+Ahora no. Mientras la cuenta exista, puedes ver qué se abrió, se guardó o se pagó. Google sugiere usar la Revisión de Seguridad para ver eso antes de eliminar nada.
+
+</Q>
+
+<Q q="¿Cómo entraron?">
+
+Muchas veces, por una página falsa, una contraseña que se filtró en otro sitio o software dañino. Puede que nunca lo sepas. Los pasos anteriores son los mismos.
+
+</Q>
+
+<Checkpoint id="hacked" items={["La contraseña es nueva, aquí y en cualquier otro sitio donde hayas usado la anterior", "No queda ningún dispositivo, aplicación, dato de recuperación ni llave de acceso que no conozcas", "El reenvío, los filtros y la delegación están revisados", "La verificación en dos pasos está activada"]} />
