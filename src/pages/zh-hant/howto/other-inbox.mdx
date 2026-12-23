@@ -1,0 +1,82 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: other-inbox
+checked: "2026-12-22"
+for: 在瀏覽器裡用 Gmail 查看 Yahoo、Outlook 或其他信箱的人
+tldr: 2027 年 1 月起，網頁版 Gmail 將停止收取其他信箱服務商的郵件。去另一個服務商那裡設定轉寄，或者改用 Gmail 應用程式。
+description: 2027 年 1 月停用 Gmailify 和 POP，停的是什麼、哪些不受影響，以及怎麼繼續收到另一個信箱地址的郵件。
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+你可能不會看到錯誤訊息。另一個信箱地址的郵件只是不再出現在 Gmail 裡，你可能會以為沒人寄郵件給你。
+
+## 什麼會停用
+
+2027 年 1 月，Google 會從 Gmail 裡移除兩項功能：
+
+- <strong>「查看其他帳戶的郵件」。</strong>網頁版 Gmail 之前會幫你從另一個信箱服務商那裡收取郵件。它的技術名稱叫 POP。
+- <strong>Gmailify。</strong>它能給另一個信箱服務商的信箱加上一些 Gmail 功能，例如垃圾郵件防護。
+
+現在已經不能新增設定了。以前設定好的，在停用前還能繼續用。
+
+## 什麼不會變
+
+- 已經收進來的郵件會留在 Gmail 裡。
+- 「以這個地址寄送郵件」功能會保留。你可以繼續用另一個信箱地址寄郵件。
+- Outlook、Apple Mail 或 Thunderbird 等其他郵件應用程式，依然可以打開你的 Gmail。
+- Android、iPhone 和 iPad 上的 Gmail 應用程式依然可以顯示你的另一個信箱。
+- 一次性匯入舊郵件的功能還在。
+
+Google 原本還打算停掉其他服務商的「以這個地址寄送郵件」功能。2026 年 12 月，Google 改變了這個計畫。早期的文章可能還寫著相反的說法。
+
+## 對你有影響嗎？
+
+1. 在電腦上打開 Gmail。
+2. 點選**設定**，再點選**查看所有設定**。
+3. 打開**帳戶和匯入**。
+4. 看看**查看其他帳戶的郵件**。
+
+如果那裡列著信箱地址，你就需要處理一下。如果那裡是空的，就什麼都不用做。
+
+## 選一種替代辦法
+
+<Fig id="other-inbox" />
+
+<strong>你想把所有郵件都放在一個收件匣裡。</strong>去另一個信箱服務商那裡設定轉寄。在它的設定裡找「轉寄」，然後填上你的 Gmail 信箱地址。
+
+<strong>你平時主要在手機上看郵件。</strong>把另一個信箱加到 Gmail 應用程式裡：點一下右上角的頭像，然後點**新增其他帳戶**。你可以在 **All inboxes** 裡一起查看所有郵件。
+
+<strong>你不介意分兩個地方看。</strong>打開另一個服務商的網站或應用程式。
+
+如果用轉寄，兩個信箱彼此並不知道對方的情況。你在 Gmail 裡刪掉一封郵件，另一個信箱裡還會留著。所以要時不時進去看一眼，不然它會裝滿。
+
+<Callout type="ok">
+用朋友的手機或另一個帳戶，給你的另一個信箱地址寫一封郵件。這封郵件出現在你剛選好的那個地方。
+</Callout>
+
+## 大家常問的問題
+
+<Q q="我自己的 Gmail 信箱地址會受影響嗎？">
+
+不會。寄到你 @gmail.com 信箱地址的郵件和以前一樣照常送達。這只涉及來自其他信箱服務商的郵件。
+
+</Q>
+
+<Q q="我的信箱服務商不提供轉寄功能。">
+
+那就把那個信箱加到手機上的 Gmail 應用程式裡。在電腦上，用這個服務商自己的網站，或者用郵件程式。
+
+</Q>
+
+<Quiz
+  q="你在手機的 Gmail 應用程式裡查看 Yahoo 郵件。2027 年 1 月會發生什麼事？"
+  options={["它會停用", "它還能繼續用", "你必須建立一個新的 Yahoo 信箱地址"]}
+  answer={2}
+  why="這次停用針對的是網頁瀏覽器裡的 Gmail。這個應用程式採用的是另一種連線方式，Google 說這種方式會保留。像 Gmail 的垃圾郵件防護這類 Gmailify 專屬功能，將不再適用於那個信箱。"
+/>
+
+<Checkpoint id="other-inbox" items={["你看了「查看其他帳戶的郵件」", "你選好了三種辦法中的一種", "寄到你另一個信箱地址的測試郵件已經收到"]} />

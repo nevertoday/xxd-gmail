@@ -1,0 +1,62 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: alias
+checked: "2026-12-22"
+for: 在購物網站註冊、訂閱電子報和申請試用的人
+tldr: 在 @ 前面加上一個加號和一個詞。郵件照樣能送到你這裡，篩選器也能把這些郵件分類。
+description: 在 Gmail 裡用帶加號的信箱地址把註冊郵件分類，看出不想要的郵件是從哪裡來的，並了解它做不到什麼。
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+把同一個信箱地址留給 50 個網站，後來開始收到廣告，你沒辦法分辨是哪一家把地址傳出去的。給每一家留一個稍微不同的地址，郵件自己就會告訴你。
+
+## 原理是什麼
+
+Gmail 會忽略加號以及加號後面的所有內容，直到 @ 為止。
+
+<Fig id="alias-parts" />
+
+如果你的信箱地址是 `yourname@gmail.com`，寄到 `yourname+shop@gmail.com` 和 `yourname+shopping@gmail.com` 的郵件也一樣會送到你這裡。你不需要建立這些地址。直接在表單裡填一個就好。
+
+## 把郵件分類
+
+1. 在電腦上的 Gmail 裡，打開搜尋框裡的搜尋選項。
+2. 在**收件者**這一欄裡，填入帶加號的完整信箱地址。
+3. 點選**建立篩選器**。
+4. 選擇一個<Term k="label" text="標籤" />，或者讓郵件跳過收件匣。然後點選**建立篩選器**。
+
+<Callout type="ok">
+下個訂單，或者訂閱一份電子報。郵件送到時，上面就已經帶有這個標籤了。
+</Callout>
+
+如果有陌生人寄來的廣告送到 `yourname+shop@gmail.com`，你就知道他們是從哪裡拿到這個地址的。再建立一個篩選器，就能把寄到這個地址的所有郵件都放進「垃圾桶」。
+
+## 它做不到什麼
+
+- <strong>它沒辦法把你藏起來。</strong>任何人都可以把加號和後面的部分刪掉，看到你真正的信箱地址。
+- <strong>有些網站會拒絕這種地址。</strong>它們的表單不接受加號。
+- <strong>它不是第二個帳戶。</strong>所有郵件都會送到同一個收件匣，用的也是同一個密碼。
+
+<Callout type="warn">
+記下你在重要網站上用的是哪個地址。你打電話聯絡他們時，對方要核對的就是那個地址，一個字都不能差。至於銀行，用你原本不帶加號的地址。
+</Callout>
+
+## 大家常問的問題
+
+<Q q="我也能用點（.）來做這件事嗎？">
+
+多加了點的信箱地址，郵件一樣能送到你這裡。但像「shop」這樣的詞，認起來和篩選起來都要容易得多。
+
+</Q>
+
+<Q q="我可以用帶加號的信箱地址寄郵件嗎？">
+
+Gmail 可以用你自己的其他信箱地址寄郵件。進入**設定**，點選**查看所有設定**，再切換到**帳戶和匯入**，在「以這個地址寄送郵件」下方新增這些地址。
+
+</Q>
+
+<Checkpoint id="alias" items={["你用帶加號的信箱地址完成了一次註冊", "篩選器會幫那些郵件貼上標籤", "你的銀行留的還是原本不帶加號的地址"]} />

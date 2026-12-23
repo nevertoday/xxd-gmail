@@ -1,0 +1,95 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 1
+checked: "2026-12-22"
+tldr: 打開 Google 自己的註冊頁面，選擇個人帳戶，挑一個能一直用下去的名字。
+description: "第 1 課：在 Google 自己的頁面上建立一個帶有 Gmail 信箱地址的 Google 帳戶，並了解這個帳戶是用來做什麼的。"
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+很多人的 Gmail 信箱地址都是別人幫忙註冊的，比如店員、孩子或朋友。後來有一天，Google 問了一個只有對方才能回答的問題。這一課會讓你擁有一個自己親手建立的帳戶，裡面的資料也都是你自己的。
+
+請先準備好下面這些：
+
+- 你自己的手機
+- 另一個你能打開的信箱地址（如果你有的話）
+- 紙和筆
+
+## 先分清兩個名字，它們是兩回事
+
+Google 說得很清楚：Gmail 帳戶和 Google 帳戶是兩回事。你登入的是 <Term k="google-account" text="Google 帳戶" />。Gmail 是你可以用這個帳戶使用的一項服務。
+
+你在註冊 Gmail 信箱地址的時候，會同時拿到這兩樣東西。所以大家才會把它們弄混。
+
+<Fig id="one-account" />
+
+## 建立帳戶
+
+1. 如果你在這台裝置上已經登入了某個 Google 帳戶，先登出。
+2. 自己在瀏覽器裡輸入 `accounts.google.com`。不要從訊息或廣告裡的連結點進去。
+3. 選擇**建立帳戶**，再選擇**個人用途**。
+4. 輸入你的姓名、生日以及系統要求填寫的其他資料。請填真實資料。Google 說，準確的資料有助於保障帳戶安全。
+5. 選擇你的信箱地址。可以直接用 Google 推薦的，也可以自己取一個。
+6. 設定一個密碼，然後跟著步驟一直做到完成。
+
+註冊途中，Google 可能會要你驗證一個手機號碼。這很正常。如果手機號碼被拒絕，請看[手機號碼被拒絕時怎麼辦](/zh-hant/howto/phone-verify-fails/)。
+
+## 選一個能大聲唸出來的信箱地址
+
+以後你會把這個信箱地址留給銀行、醫生和學校。盡量取簡短、穩重一點的。用你的名字加個數字就行。
+
+- 長度在 6 到 30 個字元之間：字母、數字和點。
+- 有沒有點都一樣。`yourname@gmail.com` 和 `your.name@gmail.com` 是同一個地址，寄到這兩個地址的郵件你都能收到。
+- 如果一個名字被拒絕，可能是因為它已被使用、和現有的名字太接近，或者以前曾被別人刪除過。換一個就行。
+
+<Callout type="warn">
+不要把出生年份或手機號碼寫進信箱地址裡。你寫信聯絡的每個人都會看到它。
+</Callout>
+
+## 設一個別處都不用的密碼
+
+如果你在兩個地方用同一個密碼，某家小店發生資料外洩，你的郵件也會被打開。密碼長度至少要有 12 個字元。用幾個只有你自己明白意思的詞，比一串雜亂的字元更好記。
+
+你可以把密碼寫下來。把紙放在上了鎖的地方，別放在桌面上。
+
+## 看看結果
+
+打開 `mail.google.com`。然後選擇右上角的大頭貼或姓名首字母。
+
+<Callout type="ok">
+你的收件匣，以及名字旁邊以 `@gmail.com` 結尾的新信箱地址。這個地址就是你的 Google 帳戶信箱。
+</Callout>
+
+<Quiz
+  q="你把手機上的 Gmail 應用程式刪掉了，你的 Google 帳戶會怎麼樣？"
+  options={["它也會一起被刪掉", "不會怎麼樣，帳戶還在", "帳戶會被鎖住，直到你重新安裝這個應用程式"]}
+  answer={2}
+  why="這個應用程式只是查看你郵件的一個視窗。帳戶本身在 Google 那邊，你用任何瀏覽器都能打開它。"
+/>
+
+## 如果卡住了
+
+<Q q="我已經有一個 Gmail 信箱地址了，還需要一個新的嗎？">
+
+如果你能自己登入，而且密碼也是你自己設的，就不需要。這三課都用那個帳戶就行。如果是別人幫你註冊的，先改掉密碼，再在第 2 課裡檢查找回帳戶的資料。
+
+</Q>
+
+<Q q="可以用不是 Gmail 的信箱地址嗎？">
+
+可以。你可以用自己已經有的信箱地址來建立一個 Google 帳戶。這樣你就得到了一個沒有 Gmail 的 Google 帳戶。在這幾課裡，請選擇 Gmail 信箱地址。
+
+</Q>
+
+<Q q="要滿幾歲才能註冊？">
+
+在大多數國家/地區是 13 歲。有些地方的年齡要求更高。Google 有一份[按國家/地區列出的清單](https://support.google.com/accounts/answer/1350409)。如果孩子年齡更小，家長可以用 Family Link 來建立帳戶。
+
+</Q>
+
+<Checkpoint id="lesson-1" items={["你能在 <code>mail.google.com</code> 打開自己的收件匣", "密碼是你自己選的，而且你在別的地方都沒用過", "你能說清楚 Gmail 和 Google 帳戶的差別"]} />

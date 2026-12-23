@@ -9,7 +9,7 @@ export const ROOT = "zh";
 export const ALL_LANGS = [
   { code: "en", name: "English", html: "en", live: true },
   { code: "zh", name: "简体中文", html: "zh-CN", live: true },
-  { code: "zh-hant", name: "繁體中文", html: "zh-Hant", live: false },
+  { code: "zh-hant", name: "繁體中文", html: "zh-Hant", live: true },
   { code: "ja", name: "日本語", html: "ja", live: true },
   { code: "ko", name: "한국어", html: "ko", live: false },
   { code: "de", name: "Deutsch", html: "de", live: true },

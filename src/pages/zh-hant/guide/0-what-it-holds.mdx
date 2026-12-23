@@ -1,0 +1,54 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 0
+checked: "2026-12-22"
+tldr: 一個帳戶能打開很多東西。要保護整個帳戶，不只是郵件。
+description: Google 帳戶能打開哪些東西、不見了會怎樣，以及怎麼查看你的帳戶裡裝著什麼。
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+很多人會說：「我裡面只有一些舊郵件。」不過一旦帳戶不見了，裡面的照片、聯絡人，還有另外 20 個網站的登入方式，都會跟著一起沒了。花幾分鐘看看，你的帳戶裡到底裝著什麼。
+
+## 一把鑰匙，很多扇門
+
+你登入的就是你的 <Term k="google-account" text="Google 帳戶" />。它背後是 Gmail、Google 雲端硬碟、Google 相簿、YouTube、Google Play、Google 日曆等等。
+
+<Fig id="one-account" />
+
+如果 Google 停用了這個帳戶，或者你無法登入，上面這些都會一起關閉。刪掉帳戶後，你會失去裡面的郵件、檔案、日曆和照片，還有用這個帳戶買過的應用程式和電影。
+
+## 不屬於 Google 的門
+
+有兩類門很容易被忽略：
+
+- <strong>帶有「使用 Google 帳戶登入」按鈕的網站。</strong>你在這些網站上沒有單獨的密碼。沒有 Google 帳戶，你就無法使用那個按鈕。
+- <strong>憑你的 Gmail 信箱地址認出你的網站。</strong>你在那裡忘了密碼，網站就會把重設連結寄到你的信箱。看到你郵件的人，就能重設這些密碼。
+
+這就是為什麼你的信箱密碼幾乎比你其他任何密碼都更重要。
+
+## 看看你的帳戶裡裝著什麼
+
+1. 打開 `myaccount.google.com`，選擇**資料和隱私權**。看看你在用哪些 Google 服務。
+2. 打開 `myaccount.google.com/linkedapps`。這些是其他公司連結到你帳戶的應用程式和網站。
+3. 在收件匣裡搜尋「密碼」這個詞。你看到的這些寄件者，就是你的 Gmail 信箱地址能打開的門。
+
+<Callout type="ok">
+一份比你預想中更長的清單。把清單上你最捨不得失去的三樣東西寫下來。
+</Callout>
+
+## 個人、工作和學校帳戶
+
+這份指南講的是個人帳戶。如果你的信箱地址來自公司或學校，會有管理員負責管理這個帳戶。對方也許能打開它，或者把它關掉。別把你的私人照片，或者只有這一份的文件放在裡面。
+
+<Quiz
+  q="小偷能看到你的 Gmail 郵件，但不知道你購物網站的密碼。你的購物網站帳戶安全嗎？"
+  options={["安全，因為密碼不一樣", "不安全。小偷可以向購物網站申請新密碼，連結會寄到你的信箱"]}
+  answer={2}
+  why="很多網站都信任你的收件匣。所以收件匣需要最好的鎖。"
+/>
+
+<Checkpoint id="guide-0" items={["除了郵件之外，你能說出你的帳戶還能打開哪三樣東西", "你已經查看了連結的應用程式清單", "你知道自己的帳戶是個人帳戶，還是屬於工作或學校"]} />

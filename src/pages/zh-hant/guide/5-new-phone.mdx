@@ -1,0 +1,63 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 5
+checked: "2026-12-22"
+tldr: 先在舊手機或舊號碼還能用的時候把新的設定好，等上一週，然後才處理掉舊的。
+description: 更換手機或手機號碼的安全順序，以免無法登入你的 Google 帳戶。
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+常見的情況是這樣的。有人把舊手機賣了，在新手機裡裝了一張新 SIM 卡，然後打開 Gmail。Google 把驗證碼傳到舊號碼。而那個號碼現在已經沒人用了，或者已經屬於陌生人了。
+
+只是順序不對。<mark>舊的留到最後。</mark>
+
+<Fig id="new-phone" />
+
+## 換了新手機，保留原號碼
+
+1. <strong>找到你的<Term k="backup-codes" text="備用碼" />。</strong>如果找不到，現在就建立一份新的。
+2. <strong>在新手機上登入</strong>，這時舊手機還在你手邊。舊手機上可能會彈出 <Term k="google-prompt" text="Google 提示" />。點一下**是**。
+3. <strong>轉移你的身分驗證器應用程式</strong>（如果你有在用的話）。先在新手機上確認它能顯示驗證碼，然後再清空舊手機。
+4. <strong>在新手機上建立一組<Term k="passkey" text="密碼金鑰" />。</strong>可能要等最多 7 天，之後才能用它登入。
+5. <strong>測試一下。</strong>在電腦上打開一個無痕視窗，用新手機協助登入。
+6. <strong>讓舊手機登出帳戶。</strong>前往 `google.com/devices`，選取舊手機，再選擇**登出**。如果它出現不只一次，把每一個都登出。
+7. <strong>清空舊手機</strong>，然後再賣掉或送人。
+
+## 換了新號碼
+
+趁舊 SIM 卡還能用的時候就開始操作。你的手機號碼可能會儲存在好幾個地方，改了其中一處，其他地方不會跟著變：
+
+1. <strong>備援電話號碼。</strong>在**安全性與登入**裡，選擇**備援電話號碼**並修改。
+2. <strong>兩步驟驗證。</strong>在同一個頁面裡，打開它，把那裡的號碼也改掉。
+3. <strong>個人資訊。</strong>選擇**電話**，看看還有哪些 Google 服務在用舊號碼。
+4. <strong>其他公司。</strong>你的銀行、訊息應用程式和商店也都有這個舊號碼。Google 改不了那裡的號碼。
+
+<Callout type="warn">
+Google 最多可能需要 7 天，才會信任新號碼。在這一週裡，它可能還是會把驗證碼傳到舊號碼。舊 SIM 卡至少還要保持能用一兩週。
+</Callout>
+
+如果你有 Google 已經信任的密碼金鑰或安全金鑰，你也許能縮短等待時間。前往 `myaccount.google.com/security`，打開新的方式，找一下**核准**。
+
+## 準備出國
+
+- 你的手機號碼到了那邊還能收到簡訊嗎？問一下你的電信業者。
+- Google 提示需要手機有網路。備用碼什麼都不需要。
+- 把備用碼帶在身邊，但不要和手機放在同一個包包裡。
+- 在新地方登入可能會遇到額外的提問。隨身帶的那支手機要保持登入狀態。
+
+## 舊手機已經沒了
+
+那就看看[手機不見了怎麼登入](/zh-hant/howto/lost-2sv-phone/)。
+
+<Quiz
+  q="你的新 SIM 卡今天到了。舊的那張應該什麼時候停用？"
+  options={["今天就停用，省得付兩份錢", "把所有地方的號碼都改完、測試過，並且等上一兩週之後"]}
+  answer={2}
+  why="在更改後的最多 7 天內，Google 仍可能會把驗證碼傳到舊號碼。多留兩週舊 SIM 卡的費用，比失去一個帳戶的代價小得多。"
+/>
+
+<Checkpoint id="guide-5" items={["你在處理掉舊手機前，已經先用新手機登入過了", "備援電話號碼和兩步驟驗證裡的號碼都已經改好了", "舊手機不再顯示為已登入", "你知道自己的備用碼放在哪裡"]} />
