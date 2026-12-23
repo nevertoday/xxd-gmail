@@ -1,0 +1,57 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: bought-accounts
+checked: "2026-12-22"
+for: toute personne à qui on a proposé un compte prêt à l’emploi, ou qui en utilise déjà un
+tldr: Le vendeur l’a créé et peut donc le reprendre. Créez le vôtre et déplacez ce qui compte.
+description: Pourquoi les comptes Google achetés ou empruntés cessent de fonctionner, ce qui est en jeu et comment passer à votre propre compte.
+---
+import Callout from "@/components/Callout.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+import Quiz from "@/components/Quiz.astro";
+
+Un compte prêt à l’emploi coûte peu et fonctionne tout de suite. Puis, quelques mois plus tard, il demande un code qui arrive sur un téléphone que vous n’avez jamais vu. Vos e-mails, vos photos et les applications que vous avez payées se trouvent derrière cette question.
+
+## Ce qui peut mal tourner
+
+- <strong>Le vendeur connaît les réponses.</strong> Il connaît le premier mot de passe, la date de naissance et peut-être le numéro de téléphone de récupération. La page de récupération de Google aide la personne qui peut répondre. C’est le vendeur.
+- <strong>Il a peut-être été volé.</strong> Son véritable propriétaire peut demander à Google de le lui rendre.
+- <strong>Il a peut-être été créé par un programme.</strong> Google indique qu’il ne faut pas utiliser de programmes pour créer de faux comptes. Google repère les comptes créés pour commettre des abus et les désactive.
+- <strong>Il a peut-être un passé.</strong> Si quelqu’un a envoyé du spam avec ce compte, vous héritez des ennuis.
+
+Google indique aussi que vous ne devriez pas utiliser le compte d’une autre personne, sauf si cette personne l’a clairement autorisé. Et vous ne pouvez vendre aucune partie de ses services.
+
+Changer le mot de passe et le numéro de téléphone rend le compte plus sûr, mais cela n’en fait pas le vôtre. Vous ne pouvez toujours pas savoir qui d’autre possède d’anciennes informations de récupération, ni comment le compte a été créé.
+
+## Vous en utilisez déjà un
+
+Ne paniquez pas et n’attendez pas. Changez de compte tant qu’il fonctionne encore :
+
+1. Créez votre propre compte : [Créer votre propre compte](/fr/start/1-your-account/).
+2. Verrouillez-le : [Protéger votre compte et ajouter des moyens de récupérer l’accès](/fr/start/2-lock-it/).
+3. Remplacez votre adresse e-mail par la nouvelle auprès de votre banque et sur chaque site important.
+4. Copiez ce qui vous appartient. La page [Faire une sauvegarde et prévoir la suite](/fr/guide/6-backup/) montre comment le télécharger.
+5. Arrêtez d’utiliser l’ancien compte. Supprimez votre carte bancaire et vos données personnelles de ce compte.
+
+Les applications et les films payés avec l’ancien compte restent liés à ce compte. Comparez cela à ce qu’il en coûte de tout perdre un jour que vous n’avez pas choisi.
+
+<Callout type="warn">
+N’utilisez jamais un compte acheté pour votre banque, vos impôts, votre travail ou la seule copie de vos photos.
+</Callout>
+
+## Si vous en vouliez un parce que la création de compte a échoué
+
+Dans ce cas, le vrai problème, c’est la création de compte. Lisez [Que faire quand un numéro de téléphone est refusé](/fr/howto/phone-verify-fails/). Cela prend plus de temps que d’en acheter un, mais vous ne le faites qu’une seule fois.
+
+<Quiz
+  q="Vous avez acheté un compte et changé le mot de passe, le téléphone et l’adresse e-mail qui y figurent. Est-il à vous maintenant ?"
+  options={["Oui, toutes les informations sont à moi", "Non. Quelqu’un d’autre l’a créé et connaît son historique"]}
+  answer={2}
+  why="La récupération ne se limite pas aux informations actuelles. Vous ne pouvez pas vérifier qui a créé le compte, ni ce qui a été fait avec."
+/>
+
+<Callout type="ok">
+Vos sites importants ont une adresse e-mail que vous avez créée vous-même, et il ne reste rien de ce qui vous appartient dans le compte acheté.
+</Callout>
+
+<Checkpoint id="bought-accounts" items={["Votre banque et vos sites importants utilisent une adresse e-mail que vous avez créée vous-même", "Vos propres données sont copiées depuis le compte acheté", "Votre carte bancaire est supprimée de ce compte"]} />

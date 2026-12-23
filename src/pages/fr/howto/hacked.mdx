@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hacked
+checked: "2026-12-22"
+for: toute personne qui voit des e-mails, des appareils ou des modifications qui ne sont pas les siens
+tldr: Accédez au compte, changez le mot de passe, déconnectez les appareils inconnus, puis vérifiez chaque paramètre qu’un voleur aurait pu modifier.
+description: Étapes pour reprendre un compte Google piraté, y compris les paramètres Gmail que l’on oublie de vérifier.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Beaucoup de gens changent de mot de passe et pensent que c’est terminé. Une semaine plus tard, des e-mails partent encore du compte, parce que l’inconnu avait configuré le transfert. Un nouveau mot de passe est la première étape, pas la dernière.
+
+Voici des signes à prendre au sérieux :
+
+- une connexion ou un appareil que vous ne connaissez pas
+- des amis reçoivent des messages étranges de votre part
+- vous ne recevez plus d’e-mails, ou des messages manquent
+- on a modifié votre numéro de téléphone de récupération ou votre adresse e-mail de récupération
+
+<Fig id="close-doors" />
+
+## 1. Accéder au compte
+
+Si votre mot de passe fonctionne encore, connectez-vous sur `myaccount.google.com`. S’il ne fonctionne plus, utilisez la page de récupération de Google. Vous verrez comment bien vous y prendre dans [Récupérer l’accès après avoir oublié votre mot de passe](/fr/howto/forgot-password/). Faites vite : si un voleur a modifié vos informations de récupération, Google peut encore envoyer des codes aux anciennes pendant 7 jours.
+
+## 2. Changer le mot de passe
+
+Dans **Sécurité et connexion**, sélectionnez **Mot de passe**. Choisissez-en un que vous n’avez jamais utilisé. Ensuite, changez-le sur chaque site où vous avez utilisé le même, en commençant par votre banque.
+
+## 3. Expulser qui n’a pas sa place
+
+1. Sous **Vos appareils**, sélectionnez **Gérer tous les appareils**. Déconnectez tout ce que vous ne connaissez pas.
+2. Sous **Activité récente liée à la sécurité de votre compte**, répondez **Non, sécuriser mon compte** pour chaque événement qui ne venait pas de vous.
+3. Vérifiez le numéro de téléphone de récupération, l’adresse e-mail de récupération, les contacts pour la récupération et les clés d’accès. Retirez ce qui n’est pas à vous.
+4. Retirez les applications associées que vous ne connaissez pas. Consultez [Retirer les applications qui peuvent accéder à votre compte](/fr/howto/third-party/).
+
+## 4. Vérifier les paramètres Gmail
+
+C’est la partie que les gens oublient. Dans Gmail sur un ordinateur, cliquez sur **Paramètres**, puis sur **Afficher tous les paramètres**, et regardez chacun de ces points :
+
+- <strong>Transfert.</strong> Vos e-mails sont-ils envoyés à une adresse que vous ne connaissez pas ?
+- <strong>Filtres et adresses bloquées.</strong> Un filtre peut masquer ou supprimer les e-mails de votre banque.
+- <strong>Délégation d’accès.</strong> L’accès à votre boîte de messagerie a-t-il été donné à une autre personne ?
+- <strong>Envoyer des e-mails en tant que, et votre nom.</strong> Sont-ils toujours les vôtres ?
+- <strong>Réponse automatique.</strong> Y a-t-il un message automatique que vous n’avez pas écrit ?
+
+Regardez aussi dans le dossier Messages envoyés et dans la Corbeille. Ils peuvent montrer ce que la personne a fait.
+
+<Callout type="ok">
+Chaque adresse, chaque appareil, chaque application et chaque règle de votre compte est quelque chose que vous y avez mis.
+</Callout>
+
+## 5. Fermer la porte pour de bon
+
+Activez la validation en deux étapes et imprimez de nouveaux codes de secours : [Protéger votre compte et ajouter des moyens de récupérer l’accès](/fr/start/2-lock-it/).
+
+## 6. Penser à l’extérieur du compte
+
+- Prévenez votre banque si des données de carte ou bancaires se trouvaient dans vos e-mails ou étaient enregistrées dans le compte.
+- Prévenez vos contacts que des messages venant de vous étaient peut-être faux.
+- Vérifiez s’il y a des logiciels malveillants sur votre ordinateur. S’il en reste, ils peuvent aussi lire le nouveau mot de passe.
+
+<Callout type="no">
+Ne répondez pas à quelqu’un qui vous écrit et propose de « le pirater pour le récupérer ». C’est souvent la deuxième arnaque.
+</Callout>
+
+## Questions fréquentes
+
+<Q q="Dois-je supprimer le compte et recommencer ?">
+
+Pas maintenant. Tant que le compte existe, vous pouvez voir ce qui a été ouvert, enregistré ou payé. Google suggère d’utiliser le Check-up Sécurité pour regarder cela avant de supprimer quoi que ce soit.
+
+</Q>
+
+<Q q="Comment est-on entré ?">
+
+Souvent par une fausse page, un mot de passe qui a fuité ailleurs ou un logiciel malveillant. Vous ne le saurez peut-être jamais. Les étapes ci-dessus sont les mêmes.
+
+</Q>
+
+<Checkpoint id="hacked" items={["Le mot de passe est nouveau, ici et partout où vous utilisiez l’ancien", "Il ne reste ni appareil, ni application, ni information de récupération, ni clé d’accès inconnus", "Le transfert, les filtres et la délégation d’accès sont vérifiés", "La validation en deux étapes est activée"]} />

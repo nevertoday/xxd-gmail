@@ -1,0 +1,54 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 0
+checked: "2026-12-22"
+tldr: Un seul compte ouvre beaucoup de choses. Protégez le compte, pas seulement vos e-mails.
+description: Ce qu’un compte Google ouvre, ce qui arrive quand vous le perdez et comment voir ce que contient le vôtre.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Les gens disent : « Je n’ai que quelques vieux e-mails là-dedans ». Puis ils perdent le compte, et leurs photos, leurs contacts et le moyen de se connecter à vingt autres sites disparaissent avec. Prenez quelques minutes pour voir ce que contient vraiment le vôtre.
+
+## Une seule clé, de nombreuses portes
+
+C’est à votre <Term k="google-account" text="compte Google" /> que vous vous connectez. Derrière lui se trouvent Gmail, Drive, Photos, YouTube, Google Play, Agenda et bien d’autres encore.
+
+<Fig id="one-account" />
+
+Si Google désactive le compte, ou si vous ne pouvez pas y accéder, tout cela se ferme en même temps. Quand vous le supprimez, vous perdez les e-mails, les fichiers, les agendas et les photos qu’il contient, ainsi que les applications et les films que vous avez achetés avec.
+
+## Les portes qui ne sont pas à Google
+
+Deux types de portes sont faciles à oublier :
+
+- <strong>Les sites qui ont un bouton « Se connecter avec Google ».</strong> Sur ces sites, vous n’avez pas de mot de passe à part. Sans le compte Google, vous ne pouvez pas utiliser ce bouton.
+- <strong>Les sites qui vous connaissent par votre adresse Gmail.</strong> Quand vous y oubliez un mot de passe, ils envoient le lien de réinitialisation par e-mail. Toute personne qui lit vos e-mails peut réinitialiser ces mots de passe.
+
+C’est pourquoi le mot de passe de votre adresse e-mail est plus important que presque tous vos autres mots de passe.
+
+## Voir ce que contient le vôtre
+
+1. Allez sur `myaccount.google.com` et sélectionnez **Données et confidentialité**. Regardez quels services Google vous utilisez.
+2. Allez sur `myaccount.google.com/linkedapps`. Ce sont des applications et des sites d’autres entreprises qui sont associés à votre compte.
+3. Cherchez les mots « mot de passe » dans votre boîte de réception. Les expéditeurs que vous voyez sont des endroits où votre adresse Gmail ouvre une porte.
+
+<Callout type="ok">
+Une liste plus longue que prévu. Notez les trois choses de cette liste qui vous manqueraient le plus.
+</Callout>
+
+## Comptes personnels, professionnels et scolaires
+
+Ce guide concerne les comptes personnels. Si votre adresse vient d’une entreprise ou d’une école, un administrateur s’en occupe. Il est possible que cet administrateur puisse l’ouvrir ou la désactiver. N’y gardez pas vos photos privées ni votre seule copie d’un document.
+
+<Quiz
+  q="Un voleur peut lire vos e-mails Gmail, mais ne connaît pas le mot de passe de votre boutique en ligne. La boutique est-elle en sécurité ?"
+  options={["Oui, parce que les mots de passe sont différents", "Non. Le voleur peut demander un nouveau mot de passe à la boutique, et le lien arrive dans vos e-mails"]}
+  answer={2}
+  why="Beaucoup de sites font confiance à votre boîte de réception. C’est pourquoi elle a besoin de la meilleure protection."
+/>
+
+<Checkpoint id="guide-0" items={["Vous pouvez citer trois choses que votre compte ouvre, à part les e-mails", "Vous avez regardé la liste des applications associées", "Vous savez si votre compte est personnel ou s’il appartient à une entreprise ou à une école"]} />

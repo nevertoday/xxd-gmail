@@ -1,0 +1,60 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phishing
+checked: "2026-12-22"
+for: toute personne qui reçoit un message qui l’inquiète
+tldr: N’utilisez pas le lien dans le message. Ouvrez le site vous-même et regardez directement.
+description: Quatre points à vérifier dans un e-mail suspect, une habitude qui vous protège même quand vous passez à côté, et quoi faire si vous avez déjà cliqué.
+---
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Un faux bien fait ressemble exactement au vrai. Ne comptez donc pas sur les fautes d’orthographe ni sur les images de mauvaise qualité. Comptez sur une habitude qui fonctionne même quand le faux est parfait.
+
+## L’habitude
+
+<mark>N’entrez jamais de mot de passe sur une page ouverte depuis un message.</mark> Fermez le message. Tapez vous-même l’adresse du site, ou ouvrez son application. S’il y a un vrai problème, vous le verrez à cet endroit.
+
+Pour un message qui semble venir de Google, allez sur `myaccount.google.com/notifications`. Les vrais avis de sécurité sont listés sur cette page.
+
+## Quatre points à regarder
+
+<Fig id="fake-mail" />
+
+1. <strong>Qui l’a vraiment envoyé ?</strong> Regardez l’adresse e-mail complète, pas seulement le nom.
+2. <strong>Est-ce qu’il vous presse ?</strong> « Aujourd’hui », « dernier avis », « votre compte sera fermé ».
+3. <strong>Que demande-t-il ?</strong> Un mot de passe, un code, un numéro de carte, un paiement ou un téléchargement.
+4. <strong>Où mène le lien ?</strong> Sur un ordinateur, maintenez le pointeur dessus sans cliquer. Sur un téléphone, n’essayez pas. Suivez l’habitude ci-dessus.
+
+Un seul de ces points est une raison de vous arrêter. Mais un message qui passe ces quatre vérifications peut quand même être un faux.
+
+## Le message vient de quelqu’un que vous connaissez
+
+Il se peut alors que son compte soit entre les mains de quelqu’un d’autre. Si un ami ou une amie a soudainement besoin d’argent ou d’un code, téléphonez-lui au numéro que vous avez déjà. Ne répondez pas au message.
+
+## Signaler le message
+
+1. Dans Gmail sur un ordinateur, ouvrez le message.
+2. À côté de Répondre, cliquez sur les trois points.
+3. Cliquez sur **Signaler comme hameçonnage**.
+
+Google reçoit une copie du message et l’utilise pour protéger les autres. Pour de la publicité ordinaire que vous n’avez jamais demandée, **Signaler comme spam** suffit.
+
+## Vous avez déjà cliqué
+
+- <strong>Vous avez seulement regardé.</strong> Fermez la page. Ne téléchargez rien et n’autorisez rien.
+- <strong>Vous avez entré votre mot de passe.</strong> Changez-le maintenant, sur le vrai site. Lisez ensuite [Reprendre un compte auquel quelqu’un d’autre a accédé](/fr/howto/hacked/).
+- <strong>Vous avez donné un code ou appuyé sur Oui sur une invite.</strong> Quelqu’un est peut-être dans votre compte en ce moment. Déconnectez d’abord les appareils inconnus, puis changez le mot de passe.
+- <strong>Vous avez donné les informations de votre carte.</strong> Appelez votre banque, au numéro imprimé sur la carte.
+
+Vous n’avez pas à avoir honte. Ces messages sont créés par des gens qui font ça toute la journée.
+
+<Quiz
+  q="Un e-mail de « Google » dit que votre compte sera fermé aujourd’hui. Le logo est le bon et la langue est parfaite. Que faites-vous ?"
+  options={["Cliquer sur le bouton, parce qu’il a l’air vrai", "Répondre et demander si c’est vrai", "Le fermer et ouvrir myaccount.google.com vous-même"]}
+  answer={3}
+  why="N’importe qui peut copier un logo. Si quelque chose ne va pas avec votre compte, vous le verrez aussi en y allant vous-même."
+/>
+
+<Checkpoint id="phishing" items={["Vous pouvez voir l’adresse e-mail complète d’un expéditeur", "Vous savez où Google liste ses vrais avis de sécurité", "Vous ouvrez les sites vous-même au lieu d’utiliser les liens dans les messages"]} />

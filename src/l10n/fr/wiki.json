@@ -1,0 +1,330 @@
+{
+  "groups": {
+    "Your account": "Votre compte",
+    "Getting in and back in": "Se connecter et récupérer l’accès",
+    "Staying safe": "Rester en sécurité",
+    "Everyday mail": "Vos e-mails au quotidien"
+  },
+  "entries": {
+    "google-account": {
+      "title": "Compte Google",
+      "one": "Un compte Google est le compte auquel vous vous connectez. Gmail est l’un des services que vous pouvez ouvrir avec ce compte.",
+      "like": "Imaginez un immeuble avec une seule porte d’entrée. Le compte est la clé de cette porte. Gmail est une pièce à l’intérieur. Si vous perdez la clé, vous perdez toutes les pièces, pas seulement une.",
+      "here": [
+        "La même connexion ouvre aussi YouTube, Google Play, Google Drive, Agenda et Photos. Vous voyez votre compte lorsque vous sélectionnez votre photo ou votre initiale en haut à droite d’une page Google.",
+        "Vous pouvez aussi avoir un compte Google sans Gmail. Au moment de créer un compte, vous pouvez utiliser une adresse e-mail que vous avez déjà."
+      ],
+      "myths": [
+        "« J’utilise seulement Gmail, donc je n’ai pas de compte Google. » ==Il faut un compte Google pour utiliser Gmail.== Si vous avez l’un, vous avez l’autre.",
+        "« Si je supprime l’application Gmail, mon compte disparaît. » L’application n’est qu’un moyen d’ouvrir vos e-mails. Le compte reste."
+      ]
+    },
+    "gmail-address": {
+      "title": "Adresse Gmail",
+      "one": "Votre adresse Gmail se termine par @gmail.com. On vous écrit à cette adresse, et vous vous en servez pour vous connecter.",
+      "like": "C’est comme le nom sur votre boîte aux lettres. Les lettres vous parviennent grâce à lui. Ce n’est pas un secret, et ce n’est pas la clé.",
+      "here": [
+        "La partie avant le @ est votre nom d’utilisateur. Elle peut contenir de 6 à 30 caractères : des lettres, des chiffres et des points.",
+        "Les points ne changent rien. `yourname@gmail.com` et `your.name@gmail.com` forment une seule adresse, et personne d’autre ne peut prendre la version avec des points."
+      ],
+      "myths": [
+        "« Quelqu’un a mon adresse avec un point, donc cette personne reçoit mes e-mails. » Non. Toutes les versions avec des points sont à vous. Si vous recevez un e-mail destiné à une personne que vous ne connaissez pas, c’est que l’expéditeur a fait une faute de frappe.",
+        "« Une adresse ne peut jamais être modifiée. » La page d’aide de Google explique désormais comment le faire. Mais tous les comptes n’ont pas cette option.",
+        "« Quand je supprime mon adresse, je peux la reprendre plus tard. » Google ne redonne une adresse supprimée à personne comme nouvelle adresse."
+      ]
+    },
+    "alternate-email": {
+      "title": "Adresse e-mail secondaire",
+      "one": "Une adresse e-mail secondaire est une autre adresse de votre compte avec laquelle vous pouvez aussi vous connecter.",
+      "like": "C’est un deuxième nom sur la même boîte aux lettres. Les deux noms mènent à la même personne.",
+      "here": [
+        "Si vous changez votre adresse @gmail.com, l’ancienne reste sur le compte comme adresse e-mail secondaire. Vous continuez de recevoir les messages qui y sont envoyés.",
+        "Vous pouvez aussi ajouter une adresse d’un autre fournisseur. Allez sur `myaccount.google.com`, sélectionnez **Informations personnelles**, puis **Adresses e-mail**."
+      ],
+      "listTitle": "Plusieurs adresses, plusieurs rôles",
+      "listHead": [
+        "Adresse",
+        "À quoi elle sert"
+      ],
+      "list": [
+        [
+          "Adresse e-mail du compte Google",
+          "L’adresse principale. Vous l’utilisez pour vous connecter, et les autres la voient"
+        ],
+        [
+          "Adresse e-mail secondaire",
+          "Vous pouvez aussi l’utiliser pour vous connecter"
+        ],
+        [
+          "Adresse e-mail de récupération",
+          "Google vous y écrit quand vous n’avez plus accès à votre compte"
+        ],
+        [
+          "Adresse e-mail de contact",
+          "Google y envoie des informations sur votre compte, si vous en indiquez une"
+        ]
+      ],
+      "myths": [
+        "« Adresse e-mail secondaire et adresse e-mail de récupération, c’est pareil. » Elles ont des rôles différents. Vérifiez que vous avez bien une adresse e-mail de récupération, même si vous avez une adresse secondaire."
+      ]
+    },
+    "account-country": {
+      "title": "Pays du compte",
+      "one": "Le pays que Google associe à votre compte. Il détermine quelles conditions s’appliquent et quelle société Google vous fournit le service.",
+      "like": "C’est comme la loi dont dépend un contrat. On y fait rarement attention, mais c’est écrit dedans.",
+      "here": [
+        "Pour un nouveau compte, c’est l’endroit où vous l’avez créé. Au bout d’un an, Google se base sur l’endroit où vous utilisez le plus souvent ses services.",
+        "Pour le voir, connectez-vous et ouvrez les Conditions d’utilisation de Google. La version spécifique au pays se trouve vers le haut de la page."
+      ],
+      "myths": [
+        "« Si je le change, j’aurai d’autres applications. » Non. La boutique suit le pays Google Play, qui est un autre paramètre.",
+        "« Un voyage en vacances le change. » Google indique que les voyages fréquents ne le modifient généralement pas. Après un déménagement, cela peut prendre environ un an."
+      ]
+    },
+    "inactive-account": {
+      "title": "Compte inactif",
+      "one": "Un compte Google personnel que personne n’a utilisé pendant deux ans. Google peut le supprimer avec tout ce qu’il contient.",
+      "like": "Imaginez un casier dans une gare que personne n’a ouvert depuis des années. Un jour, le personnel le vide.",
+      "here": [
+        "L’utiliser signifie avoir une session ouverte et faire une action : lire un e-mail, regarder une vidéo, lancer une recherche. Un petit geste suffit.",
+        "Avant de supprimer quoi que ce soit, Google écrit à ce compte et à son adresse e-mail de récupération."
+      ],
+      "myths": [
+        "« Mon téléphone est allumé tous les jours, donc tous mes comptes sont actifs. » Google compte chaque compte séparément.",
+        "« Google le supprime le jour exact. » Google indique qu’il se réserve le droit de le faire. Ne comptez pas sur un délai supplémentaire."
+      ]
+    },
+    "inactive-account-manager": {
+      "title": "Gestionnaire de compte inactif",
+      "one": "Un plan prévu dans votre compte : quelles personnes Google doit prévenir, et ce qu’elles peuvent télécharger, si vous cessez de l’utiliser.",
+      "like": "C’est comme laisser une lettre cachetée à une personne de confiance. Elle n’est ouverte que lorsque le moment arrive.",
+      "here": [
+        "Vous choisissez combien de temps Google attend, et jusqu’à 10 personnes. Pour chacune, vous décidez quelles données elle reçoit, ou si elle reçoit seulement un message.",
+        "Vous le trouvez sur `myaccount.google.com/inactive`. Vous pouvez le modifier ou le désactiver à tout moment."
+      ],
+      "myths": [
+        "« Les personnes que je désigne peuvent lire mes e-mails dès maintenant. » Elles n’ont aucune nouvelle tant que le plan ne démarre pas.",
+        "« Ma famille pourra entrer de toute façon. » Google ne donne jamais les mots de passe. Sans plan, elle doit envoyer une demande, et c’est Google qui décide."
+      ]
+    },
+    "storage": {
+      "title": "Espace de stockage Google",
+      "one": "L’espace que partagent Gmail, Drive et Photos. Quand il est plein, les e-mails s’arrêtent aussi.",
+      "like": "Trois personnes partagent un placard. Si l’une le remplit de cartons, les autres ne peuvent plus rien y mettre.",
+      "here": [
+        "Spam et la Corbeille occupent de l’espace tant que vous ne les videz pas. Sur Android, les sauvegardes du téléphone et celles de WhatsApp comptent aussi.",
+        "Pour voir ce qui prend le plus de place, allez sur `one.google.com/storage/management`."
+      ],
+      "myths": [
+        "« Je l’ai supprimé, donc l’espace est libre. » Seulement après avoir vidé la Corbeille. Ensuite, le chiffre peut mettre de 48 à 72 heures pour changer.",
+        "« Les fichiers que d’autres partagent avec moi utilisent mon espace. » Dans Drive, un fichier ne compte que pour la personne qui en est propriétaire."
+      ]
+    },
+    "recovery-email": {
+      "title": "Adresse e-mail de récupération",
+      "one": "Une autre de vos adresses e-mail. Google l’utilise pour vous aider à récupérer l’accès à votre compte et pour vous prévenir.",
+      "like": "C’est comme donner un deuxième numéro de téléphone à la personne qui gère l’immeuble, au cas où vous ne répondriez pas au premier.",
+      "here": [
+        "Google peut y envoyer un code quand vous n’avez plus accès à votre compte. Il y envoie aussi un avertissement si quelque chose semble anormal, ou si votre espace de stockage est presque plein.",
+        "Choisissez une adresse que vous consultez régulièrement, et pas l’adresse Gmail elle-même."
+      ],
+      "myths": [
+        "« Je pourrai l’ajouter quand j’en aurai besoin. » Vous ne pouvez pas l’ajouter quand vous n’avez plus accès à votre compte.",
+        "« Mon ancienne adresse d’école fera l’affaire. » Seulement si vous pouvez toujours l’ouvrir. Vérifiez une fois par an."
+      ]
+    },
+    "recovery-phone": {
+      "title": "Numéro de téléphone de récupération",
+      "one": "Votre propre numéro de mobile. Google peut y envoyer un code quand vous n’avez plus accès à votre compte.",
+      "like": "C’est le numéro que la banque appelle pour demander : était-ce bien vous ?",
+      "here": [
+        "Google conseille un téléphone mobile qui reçoit des SMS, qui n’appartient qu’à vous et qui reste avec vous.",
+        "Après l’avoir modifié, cela peut prendre jusqu’à 7 jours avant que Google se fie au nouveau numéro."
+      ],
+      "myths": [
+        "« C’est le même que le numéro pour la validation en deux étapes. » Ce sont deux paramètres différents. Quand votre numéro change, modifiez les deux.",
+        "« Ma nouvelle carte SIM suffit. » Le compte garde l’ancien numéro tant que vous ne le modifiez pas."
+      ]
+    },
+    "recovery-contact": {
+      "title": "Contact pour la récupération",
+      "one": "Une personne de confiance qui peut confirmer à Google que c’est bien vous.",
+      "like": "Vous avez perdu votre clé, et une personne du voisinage dit à la personne qui dépanne la serrure : oui, cette personne vit bien ici. La personne du voisinage ne reçoit jamais de clé.",
+      "here": [
+        "Cette personne a besoin d’un compte Google. Vous l’invitez, et elle a 7 jours pour accepter. Ensuite, il faut encore 7 jours avant qu’elle puisse vous aider.",
+        "Quand vous n’avez plus accès à votre compte, Google vous affiche un nombre. Vous le dites à cette personne, et elle choisit le même nombre sur son propre appareil. Ce nombre reste valable 15 minutes, alors appelez-la."
+      ],
+      "myths": [
+        "« Cette personne peut lire mes e-mails. » Elle n’obtient aucun accès à votre compte.",
+        "« Elle verra mes alertes de sécurité. » Non. Celles-ci vont à votre adresse e-mail et à votre numéro de téléphone de récupération.",
+        "« Tout le monde peut en avoir un. » Les comptes professionnels, les comptes d’enfants et les comptes inscrits au Programme Protection Avancée ne peuvent pas en ajouter."
+      ]
+    },
+    "backup-codes": {
+      "title": "Codes de secours",
+      "one": "Une série de 10 codes pour la deuxième étape. Chacun fonctionne une seule fois, et aucun n’a besoin de votre téléphone.",
+      "like": "Ce sont des doubles de clés dans une enveloppe cachetée. Vous espérez ne jamais en avoir besoin, et c’est rassurant de savoir qu’ils existent.",
+      "here": [
+        "Vous ne pouvez les avoir que si la validation en deux étapes est activée. Imprimez-les et rangez-les avec votre passeport.",
+        "Pour en utiliser un, sélectionnez **Essayer une autre méthode** quand Google demande la deuxième étape."
+      ],
+      "myths": [
+        "« Un code remplace mon mot de passe. » Non. C’est la deuxième étape. Vous avez toujours besoin du mot de passe.",
+        "« J’ai créé une nouvelle série, donc j’en ai maintenant vingt. » Une nouvelle série annule l’ancienne.",
+        "« L’assistance m’en a demandé un. » Google ne demande un code de secours que sur la page de connexion. Toute autre personne cherche à vous voler."
+      ]
+    },
+    "two-step": {
+      "title": "Validation en deux étapes",
+      "one": "Après le mot de passe, Google demande une deuxième preuve qu’il s’agit bien de vous.",
+      "like": "Un distributeur de billets demande votre carte et votre code secret. L’un sans l’autre ne sert à rien.",
+      "here": [
+        "La deuxième preuve peut être un appui sur votre téléphone, un code venant d’une application, un code par SMS, une clé de sécurité ou un code de secours.",
+        "Sur un appareil que personne d’autre n’utilise, vous pouvez cocher une case pour que Google ne la demande pas à chaque fois."
+      ],
+      "myths": [
+        "« C’est trop contraignant. » Sur vos propres appareils, vous le remarquez rarement.",
+        "« Maintenant, personne ne peut plus me piéger. » Une personne qui cherche à vous voler peut toujours vous demander le code. Ne le lisez jamais à haute voix à qui que ce soit.",
+        "« Ça demande deux mots de passe. » Non. La deuxième preuve est quelque chose que vous avez, pas quelque chose que vous retenez."
+      ]
+    },
+    "passkey": {
+      "title": "Clé d’accès",
+      "one": "Un moyen de vous connecter en déverrouillant votre propre appareil, avec votre empreinte digitale, votre visage ou votre code PIN.",
+      "like": "Un mot de passe est un mot que n’importe qui peut répéter. Une clé d’accès est une clé dans votre poche. Personne ne peut l’entendre par hasard.",
+      "here": [
+        "Vous en créez une par appareil, ou vous en gardez une sur une clé de sécurité physique. Elle compte pour les deux étapes, car vous avez l’appareil et vous pouvez le déverrouiller.",
+        "Votre empreinte digitale ou votre visage reste sur l’appareil. Google ne les reçoit pas.",
+        "Si vous perdez l’appareil, connectez-vous ailleurs et supprimez sa clé d’accès."
+      ],
+      "myths": [
+        "« Avec une clé d’accès, je n’ai plus de mot de passe. » Votre mot de passe reste, et vous pouvez toujours l’utiliser.",
+        "« Je peux la configurer sur l’ordinateur de la bibliothèque. » Jamais sur un appareil partagé. Quiconque peut le déverrouiller peut ouvrir votre compte."
+      ]
+    },
+    "google-prompt": {
+      "title": "Invite Google",
+      "one": "Un message sur votre téléphone qui demande si c’est bien vous qui vous connectez. Vous appuyez sur Oui ou sur Non.",
+      "like": "Quelqu’un sonne à votre porte, et vous regardez par la fenêtre avant d’ouvrir.",
+      "here": [
+        "Elle apparaît sur les téléphones qui sont connectés à votre compte. Elle indique l’appareil et le lieu de la personne qui se connecte.",
+        "Google la recommande plutôt que les codes par SMS, car elle n’est envoyée qu’aux appareils où vous avez une session ouverte."
+      ],
+      "myths": [
+        "« J’appuie juste sur Oui pour la faire disparaître. » Cela laisse entrer une personne inconnue. ==Si vous n’êtes pas en train de vous connecter, appuyez sur Non.==",
+        "« Il faut du réseau téléphonique. » Il faut Internet. Le Wi-Fi suffit."
+      ]
+    },
+    "phishing": {
+      "title": "Hameçonnage",
+      "one": "Un message ou une page qui se fait passer pour quelqu’un en qui vous avez confiance, pour que vous donniez votre mot de passe, votre code ou votre argent.",
+      "like": "Un homme en uniforme sonne à la porte et dit qu’il doit relever le compteur. L’uniforme ne prouve rien.",
+      "here": [
+        "Gmail en déplace beaucoup dans Spam ou affiche un avertissement. Il ne les repère pas tous.",
+        "Google indique que Gmail ne demande jamais votre mot de passe par e-mail."
+      ],
+      "myths": [
+        "« Je verrais bien que c’est un faux. » Les plus réussis ont l’air parfaits. Ouvrez le site vous-même, et peu importe.",
+        "« Ça vient d’un ami ou d’une amie, donc c’est sans danger. » Son compte est peut-être celui qui a été volé."
+      ]
+    },
+    "linked-app": {
+      "title": "Application associée",
+      "one": "Une application ou un site d’une autre entreprise qui est connecté à votre compte Google.",
+      "like": "Vous avez donné une clé à la personne qui fait le ménage. Quand elle ne vient plus, vous devriez lui redemander la clé.",
+      "here": [
+        "Certaines associations permettent seulement de vous connecter. D’autres autorisent l’application à lire ou à modifier des choses, comme votre agenda ou vos e-mails.",
+        "Vous les voyez toutes sur `myaccount.google.com/linkedapps`, et vous pouvez retirer chacune d’elles."
+      ],
+      "myths": [
+        "« J’ai supprimé l’application, donc elle n’a plus accès. » L’autorisation reste tant que vous ne la supprimez pas.",
+        "« Quand je la retire, mes données là-bas sont supprimées. » Ce n’est pas le cas. Vous devez le demander à cette entreprise."
+      ]
+    },
+    "session": {
+      "title": "Session",
+      "one": "Une période de connexion, dans un navigateur ou une application sur un appareil.",
+      "like": "Vous pouvez entrer dans le même bâtiment par trois portes en une journée. La personne qui garde l’entrée note trois lignes, mais c’est toujours vous.",
+      "here": [
+        "Dans la liste de vos appareils, un même téléphone peut apparaître plusieurs fois. Un nouveau navigateur, une nouvelle application ou une fenêtre de navigation privée démarre à chaque fois une session.",
+        "Pour couper complètement l’accès à un appareil, déconnectez-vous de chaque session qui porte son nom."
+      ],
+      "myths": [
+        "« Trois entrées veulent dire trois personnes inconnues. » Le plus souvent, il s’agit de trois de vos propres sessions.",
+        "« L’heure indique quand quelqu’un a lu mes e-mails. » Pas toujours. Les applications se connectent toutes seules en arrière-plan."
+      ]
+    },
+    "label": {
+      "title": "Libellé",
+      "one": "Un nom que vous mettez sur un message, pour pouvoir le retrouver avec d’autres messages semblables.",
+      "like": "Un dossier est une boîte, et une feuille de papier ne peut être que dans une seule boîte. Un libellé est un autocollant, et une feuille peut en avoir trois.",
+      "here": [
+        "Cliquez sur un libellé à gauche, et vous voyez tout ce qui le porte. Vous êtes la seule personne à voir vos libellés. Les personnes à qui vous écrivez ne les voient pas."
+      ],
+      "myths": [
+        "« Le message a un libellé, donc je peux le supprimer de la boîte de réception. » Le supprimer le retire de partout. Pour l’enlever seulement de la boîte de réception, archivez-le.",
+        "« Plus de libellés, c’est plus d’ordre. » Trois que vous utilisez valent mieux que vingt que vous oubliez."
+      ]
+    },
+    "filter": {
+      "title": "Filtre",
+      "one": "Une règle que Gmail applique aux nouveaux messages : si un message ressemble à ceci, faire cela.",
+      "like": "Quelqu’un trie votre courrier avant que vous rentriez chez vous. Les factures à gauche, les publicités à la poubelle.",
+      "here": [
+        "Un filtre peut ajouter un libellé, archiver, supprimer, marquer d’une étoile ou transférer. Vous le créez sur un ordinateur.",
+        "Tous vos filtres se trouvent dans **Paramètres**, sous **Filtres et adresses bloquées**."
+      ],
+      "myths": [
+        "« Un filtre ne peut pas faire de mal. » Un filtre oublié peut cacher des e-mails importants pendant des années. Après une intrusion, regardez ici en premier.",
+        "« Il attrape aussi toutes les réponses. » Une réponse n’est filtrée que si elle correspond elle-même à la règle."
+      ]
+    },
+    "alias": {
+      "title": "Alias",
+      "one": "Une autre forme de votre adresse qui vous parvient aussi, par exemple avec un signe plus et un mot.",
+      "like": "Vos amis et amies vous appellent par un nom et vos collègues par un autre. Les deux noms vous désignent, et vous pouvez savoir qui vous appelle.",
+      "here": [
+        "Les e-mails envoyés à `yourname+shop@gmail.com` arrivent sur `yourname@gmail.com`. Vous n’avez rien à configurer."
+      ],
+      "myths": [
+        "« Ça cache ma vraie adresse. » Non. Tout le monde peut voir ce qui se trouve avant le signe plus."
+      ]
+    },
+    "bcc": {
+      "title": "Cci",
+      "one": "Un champ pour les personnes qui doivent recevoir un message sans que les autres voient leur adresse.",
+      "like": "Vous mettez la même lettre dans vingt enveloppes. Personne ne trouve la liste des dix-neuf autres.",
+      "here": [
+        "Les personnes en Cci voient qui est dans les champs À et Cc. Elles ne se voient pas entre elles.",
+        "Si quelqu’un clique sur « Répondre à tous », les personnes en Cci ne reçoivent pas cette réponse."
+      ],
+      "myths": [
+        "« Cc est la façon polie d’écrire à plusieurs personnes. » En Cc, tout le monde voit toutes les adresses."
+      ]
+    },
+    "pop-imap": {
+      "title": "POP et IMAP",
+      "one": "Deux façons pour un logiciel de messagerie de récupérer les e-mails chez un fournisseur. POP télécharge des copies. IMAP affiche la même boîte de messagerie partout.",
+      "like": "POP vous apporte une photocopie du courrier. IMAP vous donne une fenêtre sur la boîte aux lettres elle-même.",
+      "here": [
+        "Avec IMAP, un message que vous supprimez sur le téléphone disparaît aussi sur l’ordinateur. Avec POP, ces changements restent le plus souvent sur un seul appareil.",
+        "En janvier 2027, Gmail sur le web cesse d’utiliser POP pour récupérer les e-mails d’autres fournisseurs. Les autres applications de messagerie peuvent toujours ouvrir votre Gmail avec POP ou IMAP."
+      ],
+      "myths": [
+        "« Gmail arrête complètement POP. » Seulement la récupération depuis d’autres boîtes de messagerie, dans le navigateur. L’application Gmail pour Android peut toujours le faire."
+      ]
+    },
+    "takeout": {
+      "title": "Google Takeout",
+      "one": "La page de Google elle-même pour télécharger une copie de vos données.",
+      "like": "Vous photocopiez vos papiers et vous gardez les copies chez votre sœur. Les originaux restent là où ils sont.",
+      "here": [
+        "Vous choisissez les services, et Google vous envoie un lien quand les fichiers sont prêts. Les fichiers restent disponibles pendant environ 7 jours."
+      ],
+      "myths": [
+        "« Une exportation supprime mes données chez Google. » Elle crée seulement une copie.",
+        "« Enregistré dans Google Drive, c’est sauvegardé. » Si vous perdez le compte, vous perdez aussi cette copie."
+      ]
+    }
+  }
+}

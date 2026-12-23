@@ -1,0 +1,70 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: third-party
+checked: "2026-12-22"
+for: toute personne qui a déjà cliqué sur « Se connecter avec Google » ou « Autoriser »
+tldr: Ouvrez la page de vos applications associées et retirez celles que vous n’utilisez pas ou que vous ne connaissez pas.
+description: Voyez quelles applications et quels sites sont connectés à votre compte Google, ce que signifie chaque type de lien et comment en retirer un en toute sécurité.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Il y a trois ans, vous avez essayé une application qui trie vos e-mails. Vous l’avez supprimée du téléphone le jour même. Mais l’autorisation est toujours là, et il se peut que l’application puisse encore lire vos e-mails. Supprimer une application n’annule pas ce que vous avez autorisé.
+
+## Ouvrir la liste
+
+Allez sur `myaccount.google.com/linkedapps`.
+
+Vous trouverez différents types de liens :
+
+| Type | Ce que cela signifie |
+| --- | --- |
+| Se connecter avec Google | Le site connaît votre nom, votre adresse e-mail et votre photo. Vous utilisez Google pour vous y connecter |
+| Accès à votre compte Google | L’application peut utiliser certaines de vos données, par exemple votre agenda ou vos e-mails |
+| Compte associé | Google a un certain accès à votre compte chez une autre entreprise |
+
+Le deuxième type mérite le plus d’attention.
+
+## Supprimer l’accès
+
+1. Sélectionnez **Accès à votre compte Google**.
+2. Sélectionnez une application, puis **Afficher les détails**. Lisez ce à quoi elle peut accéder.
+3. Si vous n’en avez pas besoin, sélectionnez **Supprimer l’accès** et confirmez.
+
+Parcourez la liste de haut en bas. Pour chaque <Term k="linked-app" text="application associée" />, demandez-vous : est-ce que je l’utilise, est-ce que je sais qui l’a créée et est-ce qu’elle a besoin de ça ?
+
+<Callout type="warn">
+Supprimer l’accès ne supprime pas ce que l’application a déjà copié. Si c’est important, écrivez à l’entreprise et demandez-lui de supprimer vos données.
+</Callout>
+
+## Avant de retirer « Se connecter avec Google »
+
+Si vous retirez ce lien, Google arrête de vous connecter à ce site. Votre compte et vos données y restent, mais il se peut que vous ne puissiez plus y accéder.
+
+Ouvrez donc d’abord le site et cherchez dans ses paramètres un moyen d’ajouter un mot de passe. Testez le mot de passe. Ensuite, sélectionnez **Ne plus utiliser Se connecter avec Google**.
+
+<Callout type="ok">
+Une liste courte. Vous connaissez chaque nom qui y figure.
+</Callout>
+
+## La prochaine fois qu’une application demande l’accès
+
+Lisez la page avant de sélectionner **Autoriser**. Une application de lampe torche n’a pas besoin de vos e-mails. Si elle demande plus que ce dont elle a besoin, ne l’autorisez pas et cherchez une autre application.
+
+## Questions fréquentes
+
+<Q q="Une application fait un mauvais usage de mes données. Que puis-je faire ?">
+
+Supprimez d’abord son accès. Sur la page de détails de l’application, il y a aussi **Signaler cette application**.
+
+</Q>
+
+<Q q="« Se connecter avec Google » est-il dangereux ?">
+
+C’est pratique, et le site ne reçoit pas votre mot de passe Google. Le prix à payer, c’est que vous dépendez d’un seul compte. Si vous le perdez, vous perdez aussi le moyen d’accéder à ces sites.
+
+</Q>
+
+<Checkpoint id="third-party" items={["Vous avez regardé chaque application qui a accès à votre compte", "Vous avez retiré celles que vous n’utilisez pas ou que vous ne connaissez pas", "Avant de retirer un lien de connexion, vous avez vérifié que vous pouvez vous connecter d’une autre façon"]} />

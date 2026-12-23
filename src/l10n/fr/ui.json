@@ -1,0 +1,159 @@
+{
+  "site": {
+    "skip": "Aller au contenu",
+    "menu": "Ouvrir le menu",
+    "search": "Rechercher sur ce site",
+    "searchEmpty": "Aucun résultat. Essayez un autre mot",
+    "look": "Apparence",
+    "lang": "Langue",
+    "repo": "Ce site sur GitHub",
+    "authorX": "L’auteur sur X",
+    "more": "Plus : pages d’aide officielles",
+    "moreDefault": "Par défaut",
+    "askX": [
+      "L’auteur sur X",
+      "Posez vos questions ici"
+    ],
+    "askGh": [
+      "Ce site",
+      "Code source ; signalez les problèmes ici"
+    ],
+    "navLabel": "Navigation du site",
+    "start": "Commencer",
+    "home": "Accueil",
+    "lessons": "Trois leçons",
+    "main": "Guide complet",
+    "ref": "Référence",
+    "howto": "Guides pratiques",
+    "wiki": "Wiki",
+    "faq": "FAQ",
+    "toc": "Sur cette page",
+    "section": "Section",
+    "colon": " : ",
+    "footX": "Questions ou suggestions à propos de ce site : {x}.",
+    "footGh": "Le code source et les retours sur ce site sont sur {github}.",
+    "appearance": {
+      "group": "Apparence",
+      "theme": "Thème",
+      "light": "Clair",
+      "dark": "Sombre",
+      "system": "Système",
+      "corners": "Coins arrondis",
+      "cornersDesc": "Si l’option est désactivée, tous les coins restent carrés",
+      "accent": "Couleur d’accentuation",
+      "accentDesc": "Utilisée pour les boutons, la sélection et l’élément actif"
+    },
+    "checked": "Vérifié sur les pages officielles le {date}",
+    "checkedTip": "Le nom des boutons et les règles peuvent changer après cette date. Si votre écran affiche autre chose, suivez la page d’aide officielle."
+  },
+  "lesson": {
+    "eyebrow": "Trois leçons · leçon {n} sur {total}",
+    "prog": "Progression : leçon {n} sur {total}",
+    "nav": "Leçon précédente et leçon suivante",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "title": "Leçon {n} : {title}",
+    "tldr": "En une phrase"
+  },
+  "guide": {
+    "head": "Étape {n} : {title}",
+    "eyebrow": "Guide complet · étape {n} sur {last}",
+    "prog": "Progression : étape {n} sur {last}",
+    "need": "Il vous faut : ",
+    "nav": "Étape précédente et étape suivante",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "tldr": "En une phrase"
+  },
+  "howto": {
+    "name": "Guide pratique",
+    "tldr": "En une phrase",
+    "for": "Pour : ",
+    "step": "Étape {n} du guide complet : ",
+    "related": "Articles liés",
+    "more": "Autres articles dans « {group} »"
+  },
+  "howtoIndex": {
+    "h": "Guides pratiques",
+    "p": "Une tâche par article. Trouvez celui qui correspond à votre situation et suivez-le."
+  },
+  "notFound": {
+    "h": "Page introuvable",
+    "p": [
+      "Le lien est peut-être incorrect, ou la page a été déplacée. Appuyez sur ",
+      " pour rechercher, ou repartez d’ici :"
+    ],
+    "home": "Accueil",
+    "lesson": "Leçon 1",
+    "howto": "Guides pratiques",
+    "faq": "FAQ"
+  },
+  "wikiIndex": {
+    "h": "Wiki",
+    "p1": "Chaque terme de ce site, expliqué avec des mots simples. Chacun commence par une seule phrase. Lisez la suite uniquement si vous voulez en savoir plus.",
+    "p2": "Vous pouvez aussi passer le curseur sur n’importe quel mot souligné en pointillé pour voir une explication en une ligne. Cliquez dessus pour venir ici."
+  },
+  "wikiEntry": {
+    "list": "Liste",
+    "head": [
+      "Nom",
+      "En mots simples"
+    ],
+    "myths": "Confusions fréquentes",
+    "try": "Essayez : ",
+    "step": "Étape {n} du guide complet : ",
+    "see": "Voir aussi : ",
+    "sep": ", "
+  },
+  "callout": {
+    "ok": "Vous devriez voir",
+    "warn": "Faites attention",
+    "no": "Ne faites pas ça",
+    "tip": "Conseil"
+  },
+  "checkpoint": {
+    "title": "Avant de continuer, vérifiez",
+    "done": "Tout est coché. Cette page est terminée."
+  },
+  "quiz": {
+    "title": "Question rapide",
+    "right": "Exact. ",
+    "wrong": "Pas tout à fait. Essayez une autre réponse."
+  },
+  "copy": {
+    "title": "Copiez ceci",
+    "copy": "Copier",
+    "titleSlots": "Remplacez les parties en pointillé par vos propres mots, puis copiez",
+    "slot": "Modifiable : écrivez vos propres mots ici"
+  },
+  "progress": {
+    "done": "Terminé",
+    "resume": "Reprendre là où vous en étiez : {title}",
+    "next": "À suivre : {title}",
+    "reset": "Effacer ma progression",
+    "resetSure": "Cliquez à nouveau pour l’effacer",
+    "resetDone": "Progression effacée."
+  },
+  "tabs": {
+    "label": "Choisir"
+  },
+  "fig": {
+    "label": "Schéma",
+    "replay": "Rejouer"
+  },
+  "feedback": {
+    "lead": "Quelque chose n’est pas clair sur cette page, ou est différent sur votre écran ?",
+    "x": "Dites-le-moi sur X",
+    "gh": "Signalez-le sur GitHub",
+    "faq": [
+      ", ou consultez la ",
+      "FAQ"
+    ],
+    "end": "."
+  },
+  "root": {
+    "title": "Ouverture de la version anglaise",
+    "p": "Ce site n’est disponible qu’en anglais pour le moment. ",
+    "a": "Ouvrir la version anglaise"
+  }
+}

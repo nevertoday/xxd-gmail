@@ -1,0 +1,82 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: other-inbox
+checked: "2026-12-22"
+for: toute personne qui lit une boîte de messagerie Yahoo, Outlook ou autre dans Gmail depuis un navigateur
+tldr: Gmail sur le web cesse de récupérer les e-mails d’autres fournisseurs en janvier 2027. Configurez le transfert chez l’autre fournisseur, ou utilisez l’application Gmail.
+description: Ce qui prend fin en janvier 2027 avec Gmailify et POP, ce qui n’est pas concerné, et comment continuer à recevoir les e-mails de votre autre adresse.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Il se peut que vous ne receviez pas de message d’erreur. Les e-mails de votre autre adresse cessent tout simplement d’apparaître dans Gmail, et il est possible que vous pensiez que personne ne vous écrit.
+
+## Ce qui prend fin
+
+En janvier 2027, Google retire deux fonctions de Gmail :
+
+- <strong>« Consulter d’autres comptes de messagerie ».</strong> Gmail sur le web récupérait pour vous les e-mails d’un autre fournisseur. Son nom technique est POP.
+- <strong>Gmailify.</strong> Cette option apportait à une boîte de messagerie d’un autre fournisseur certaines fonctions de Gmail, comme la protection contre le spam.
+
+Les nouvelles configurations ne sont déjà plus possibles. Celles qui existent déjà fonctionnent jusqu’à la fin.
+
+## Ce qui ne change pas
+
+- Les messages déjà récupérés restent dans Gmail.
+- L’option « Envoyer des e-mails en tant que » reste disponible. Vous pouvez continuer à envoyer des messages depuis votre autre adresse.
+- Les autres applications de messagerie, comme Outlook, Apple Mail ou Thunderbird, peuvent toujours ouvrir votre boîte Gmail.
+- L’application Gmail sur Android, iPhone et iPad peut toujours afficher votre autre boîte de messagerie.
+- L’importation en une seule fois des anciens e-mails est toujours disponible.
+
+Google avait prévu de mettre fin à « Envoyer des e-mails en tant que » pour les autres fournisseurs aussi. En décembre 2026, l’entreprise a changé de plan. Il se peut que des articles plus anciens disent encore le contraire.
+
+## Cela vous concerne-t-il ?
+
+1. Ouvrez Gmail sur un ordinateur.
+2. Cliquez sur **Paramètres**, puis sur **Afficher tous les paramètres**.
+3. Ouvrez **Comptes et importation**.
+4. Regardez sous **Consulter d’autres comptes de messagerie**.
+
+Si une adresse y est affichée, vous devez agir. Si c’est vide, vous n’avez rien à faire.
+
+## Choisir quoi faire à la place
+
+<Fig id="other-inbox" />
+
+<strong>Vous voulez tout avoir dans une seule boîte de réception.</strong> Configurez le transfert chez l’autre fournisseur. Cherchez « Transfert » dans ses paramètres et saisissez votre adresse Gmail.
+
+<strong>Vous lisez surtout sur votre téléphone.</strong> Ajoutez l’autre boîte de messagerie dans l’application Gmail : appuyez sur votre photo en haut à droite, puis sur **Ajouter un autre compte**. Vous pouvez voir tous vos messages ensemble sous **Toutes les boîtes**.
+
+<strong>Avoir deux endroits différents ne vous dérange pas.</strong> Ouvrez le site web ou l’application de l’autre fournisseur.
+
+Avec le transfert, les deux boîtes de messagerie ne savent rien l’une de l’autre. Si vous supprimez un message dans Gmail, il reste dans l’autre boîte. Pensez donc à y jeter un œil de temps en temps, sinon elle va se remplir.
+
+<Callout type="ok">
+Écrivez à votre autre adresse depuis le téléphone d’un ami ou d’une amie, ou depuis un autre compte. Le message apparaît là où vous l’attendez désormais.
+</Callout>
+
+## Questions fréquentes
+
+<Q q="Ma propre adresse Gmail est-elle concernée ?">
+
+Non. Les e-mails envoyés à votre adresse @gmail.com arrivent comme avant. Cela concerne uniquement les e-mails provenant d’autres fournisseurs.
+
+</Q>
+
+<Q q="Mon fournisseur ne propose pas le transfert.">
+
+Dans ce cas, ajoutez cette boîte de messagerie dans l’application Gmail de votre téléphone. Sur un ordinateur, utilisez le site web du fournisseur ou un logiciel de messagerie.
+
+</Q>
+
+<Quiz
+  q="Vous lisez vos e-mails Yahoo dans l’application Gmail sur votre téléphone. Que se passe-t-il en janvier 2027 ?"
+  options={["Cela s’arrête", "Cela continue de fonctionner", "Vous devez créer une nouvelle adresse Yahoo"]}
+  answer={2}
+  why="Cet arrêt concerne Gmail dans un navigateur web. L’application se connecte d’une autre façon, et Google indique que cela reste en place. Les fonctions spéciales de Gmailify, comme la protection contre le spam de Gmail, ne s’appliquent plus à cette boîte de messagerie."
+/>
+
+<Checkpoint id="other-inbox" items={["Vous avez regardé sous « Consulter d’autres comptes de messagerie »", "Vous avez choisi l’une des trois solutions", "Un message de test envoyé à votre autre adresse vous est parvenu"]} />

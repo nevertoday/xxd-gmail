@@ -1,0 +1,75 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hide-addresses
+checked: "2026-12-22"
+for: toute personne qui écrit à un groupe
+tldr: Mettez les adresses en Cci, pas dans À ni en Cc.
+description: Utilisez Cci pour que les personnes qui reçoivent le même message ne voient pas les adresses des autres.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quand vous mettez vingt personnes dans **À**, vous donnez à chacune d’elles les dix-neuf autres adresses. Une personne répond à tout le monde, une autre enregistre la liste. Vous ne pouvez pas revenir en arrière.
+
+<Fig id="to-or-bcc" />
+
+## Utiliser Cci
+
+1. Dans Gmail, cliquez sur **Nouveau message**.
+2. Dans le champ **À**, entrez votre propre adresse.
+3. Ouvrez le champ **Cci**. Il se trouve à côté de À et Cc.
+4. Entrez les autres adresses dans **Cci**, en les séparant par une virgule.
+5. Regardez encore une fois **À** et **Cc**. Seule votre propre adresse devrait s’y trouver.
+6. Écrivez votre message et cliquez sur **Envoyer**.
+
+<Callout type="ok">
+Ouvrez le message dans votre dossier Messages envoyés. Votre propre adresse se trouve dans À. Toutes les autres personnes sont en Cci.
+</Callout>
+
+## Qui voit quoi
+
+| Champ | Qui peut voir les personnes qui y figurent |
+| --- | --- |
+| À | toutes les personnes qui reçoivent le message |
+| Cc | toutes les personnes qui reçoivent le message |
+| Cci | uniquement vous. Les personnes en Cci ne se voient pas entre elles |
+
+Une personne en Cci voit bien les personnes dans À et Cc. Si quelqu’un répond avec « Répondre à tous », les personnes en Cci ne reçoivent pas cette réponse.
+
+## Expliquer pourquoi
+
+Un message où la personne qui le lit ne voit pas sa propre adresse ressemble à de la publicité. Commencez par une phrase : « J’écris à tous les parents de la classe 4b. Les adresses sont en Cci pour qu’elles restent privées. »
+
+## Vous avez fait une erreur lors de l’envoi
+
+Juste après avoir cliqué sur **Envoyer**, Gmail affiche **Annuler** en bas de l’écran pendant quelques secondes. Vous pouvez allonger ce délai : cliquez sur **Paramètres**, puis sur **Afficher tous les paramètres**, et cherchez **Annuler l’envoi**.
+
+Après cela, un message ne peut plus être rappelé.
+
+## Si vous le faites souvent
+
+Gmail limite le nombre de personnes à qui vous pouvez écrire en une journée. Les chiffres actuels figurent sur [la page de Google sur les limites d’envoi](https://support.google.com/mail/answer/22839). Pour un groupe auquel vous écrivez régulièrement, un groupe Google est un meilleur outil.
+
+<Callout type="no">
+N’utilisez pas cette méthode pour faire de la publicité à des personnes qui n’ont rien demandé. Les règles de Gmail l’interdisent, et votre compte peut être limité ou fermé.
+</Callout>
+
+## Questions fréquentes
+
+<Q q="Les personnes qui reçoivent le message peuvent-elles savoir que d’autres l’ont aussi reçu ?">
+
+Elles ne peuvent pas voir les noms en Cci. Mais votre texte peut le laisser deviner, par exemple avec « Bonjour à tous ». Dans Gmail, une personne en Cci peut voir qu’elle a été ajoutée en Cci.
+
+</Q>
+
+<Quiz
+  q="Une personne en Cci clique sur « Répondre à tous ». Qui reçoit la réponse ?"
+  options={["Toutes les personnes en Cci", "Vous, et les personnes dans À et Cc"]}
+  answer={2}
+  why="Cette personne ne peut pas voir les autres personnes en Cci, donc sa réponse ne peut pas leur être envoyée."
+/>
+
+<Checkpoint id="hide-addresses" items={["Seule votre propre adresse est dans À", "Toutes les autres personnes sont en Cci", "Votre première phrase indique pourquoi la personne a reçu le message"]} />

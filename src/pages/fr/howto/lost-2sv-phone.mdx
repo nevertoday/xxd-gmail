@@ -1,0 +1,69 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: lost-2sv-phone
+checked: "2026-12-22"
+for: toute personne dont le téléphone est perdu, volé ou cassé
+tldr: Connectez-vous avec un code de secours ou un autre appareil, déconnectez le téléphone perdu, puis changez votre mot de passe.
+description: Que faire dans la première heure après avoir perdu le téléphone que vous utilisez pour la validation en deux étapes, et comment vous connecter sans lui.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Un téléphone perdu pose deux problèmes. Vous ne pouvez pas obtenir vos codes, et il se peut que quelqu’un d’autre ait entre les mains un appareil connecté à votre compte. Réglez-les dans cet ordre : accédez d’abord à votre compte, puis empêchez ce téléphone d’y accéder.
+
+## 1. Accéder à votre compte
+
+Allez sur `accounts.google.com` depuis un ordinateur ou un appareil emprunté. S’il ne vous appartient pas, utilisez une fenêtre de navigation privée. Entrez votre adresse e-mail et votre mot de passe. Quand Google vous demande la deuxième étape, sélectionnez **Essayer une autre méthode**, et utilisez le premier élément de cette liste dont vous disposez :
+
+1. un appareil encore connecté, comme une tablette ou votre ordinateur à la maison
+2. un <Term k="backup-codes" text="code de secours" />
+3. une <Term k="passkey" text="clé d’accès" /> sur un autre appareil, ou une clé de sécurité physique
+4. un autre numéro de téléphone que vous avez ajouté auparavant à la validation en deux étapes
+5. un ordinateur sur lequel vous avez déjà coché **Ne plus me demander sur cet ordinateur**
+
+Rien de tout cela ? Demandez à votre opérateur téléphonique une nouvelle carte SIM avec le même numéro qu’avant. Quand les SMS arrivent dessus, vous pouvez de nouveau recevoir des codes.
+
+Si cela ne fonctionne pas non plus, utilisez la page de récupération de Google. Les étapes se trouvent dans [Récupérer l’accès après avoir oublié votre mot de passe](/fr/howto/forgot-password/). Avec la validation en deux étapes activée, Google peut avoir besoin de plusieurs jours pour vérifier qu’il s’agit bien de vous.
+
+## 2. Couper l’accès du téléphone à votre compte
+
+Faites ceci dès que vous avez accès à votre compte :
+
+1. Allez sur `google.com/devices`.
+2. Sélectionnez le téléphone perdu, puis **Se déconnecter**. S’il y apparaît plusieurs fois, déconnectez-le partout où il figure.
+3. Changez votre mot de passe Google.
+4. Sous **Clés d’accès et clés de sécurité**, supprimez la clé d’accès qui se trouvait sur le téléphone.
+
+<Callout type="ok">
+Le téléphone perdu n’apparaît plus comme connecté.
+</Callout>
+
+## 3. En dehors de Google
+
+- Demandez à votre opérateur téléphonique de bloquer la carte SIM perdue.
+- Prévenez votre banque si vous utilisiez le téléphone pour payer.
+- Si le téléphone a été volé, déclarez-le à la police. Un assureur peut demander cette déclaration.
+
+## 4. Se préparer pour la prochaine fois
+
+- Créez une nouvelle série de codes de secours. L’ancienne série cesse de fonctionner.
+- Configurez des invites Google et une clé d’accès sur le nouveau téléphone.
+- Entraînez-vous une fois : [Simuler la perte de votre téléphone](/fr/start/3-lost-phone/).
+
+## Questions fréquentes
+
+<Q q="La personne qui a mon téléphone peut-elle accéder à mon compte ?">
+
+Oui, si elle peut déverrouiller le téléphone. C’est pourquoi le verrouillage de l’écran est important, et pourquoi déconnecter le téléphone passe avant tout le reste.
+
+</Q>
+
+<Q q="Le téléphone est seulement cassé, pas volé.">
+
+Dans ce cas, vous n’avez pas à vous presser. Accédez à votre compte par un autre moyen et configurez le nouveau téléphone. Déconnectez le téléphone cassé avant de le remettre pour réparation ou recyclage.
+
+</Q>
+
+<Checkpoint id="lost-2sv-phone" items={["Vous avez accédé à votre compte sans le téléphone perdu", "Le téléphone perdu est déconnecté", "Le mot de passe a été changé", "Vous avez une nouvelle série de codes de secours"]} />

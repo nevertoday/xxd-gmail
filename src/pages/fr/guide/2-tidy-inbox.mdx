@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 2
+checked: "2026-12-22"
+need: un ordinateur. C’est là que se créent les filtres
+tldr: Désabonnez-vous de ce que vous ne lisez pas, bloquez ce qui ne s’arrête pas et laissez un filtre appliquer un libellé aux messages qui comptent.
+description: Arrêtez les newsletters, bloquez les expéditeurs et utilisez des libellés et des filtres dans Gmail pour que les messages importants soient faciles à trouver.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Une boîte de réception pleine n’est pas seulement désagréable à voir. Le message de la banque s’y trouve aussi, sous quarante offres. Quand vous arrêtez de lire attentivement, vous ratez le vrai message, ou vous croyez à un faux.
+
+Faites ces quatre choses dans l’ordre. Chacune allège la suivante.
+
+## 1. Arrêter les newsletters
+
+Gmail peut afficher tous vos abonnements par e-mail actifs au même endroit.
+
+1. Sur votre ordinateur, ouvrez Gmail.
+2. À gauche, cliquez sur **Plus**, puis sur **Gérer les abonnements**.
+3. À côté d’un expéditeur que vous ne lisez plus, cliquez sur **Se désabonner**.
+
+Gmail demande à l’expéditeur de vous retirer de la liste. Cela peut prendre quelques jours. En attendant, les nouveaux messages de cet expéditeur vont dans Spam. Certains expéditeurs vous obligent à terminer sur leur propre site web.
+
+<Callout type="warn">
+Désabonnez-vous uniquement des expéditeurs que vous connaissez. Si un message a l’air faux, ne touchez à aucun lien qu’il contient, pas même « se désabonner ». Signalez-le comme spam.
+</Callout>
+
+## 2. Bloquer ceux qui ne s’arrêtent pas
+
+Ouvrez un message de l’expéditeur. En haut à droite, cliquez sur les trois points à côté de Répondre, puis sur **Bloquer**. Tous ses futurs messages vont dans Spam.
+
+Bloquer n’est pas la même chose que se désabonner. Vous restez sur sa liste. Vous ne voyez tout simplement pas les messages dans votre boîte de réception.
+
+## 3. Créer quelques libellés
+
+Un <Term k="label" text="libellé" /> est un nom que vous mettez sur des messages. Ce n’est pas un dossier : un même message peut avoir deux libellés, et il peut toujours se trouver dans votre boîte de réception.
+
+1. Dans Gmail sur votre ordinateur, trouvez **Libellés** à gauche. À côté, cliquez sur **Nouveau libellé**.
+2. Saisissez un nom, par exemple Factures.
+3. Cliquez sur **Créer**.
+
+Commencez avec trois : Factures, Famille, Voyages. Avec vingt libellés, vous arrêterez de les utiliser.
+
+<Callout type="warn">
+Quand vous supprimez un message, il disparaît de tous les libellés et de la boîte de réception. Un libellé n’est pas une deuxième copie.
+</Callout>
+
+## 4. Laisser un filtre faire le travail
+
+Un <Term k="filter" text="filtre" /> examine les nouveaux messages et fait ce que vous lui avez demandé.
+
+<Fig id="sorting" />
+
+1. Cochez la case à côté d’un message, par exemple votre facture d’électricité.
+2. En haut, cliquez sur les trois points, puis sur **Filtrer les messages similaires**.
+3. Vérifiez ce que le filtre recherche. Le plus souvent, c’est l’adresse de l’expéditeur.
+4. Cliquez sur **Créer un filtre**.
+5. Choisissez ce qui doit se passer : appliquer le libellé Factures. Cliquez ensuite de nouveau sur **Créer un filtre**.
+
+Vous pouvez modifier ou supprimer les filtres plus tard. Cliquez sur **Paramètres**, puis sur **Afficher tous les paramètres**, puis sur **Filtres et adresses bloquées**.
+
+<Callout type="ok">
+La prochaine facture arrive avec son libellé déjà appliqué. Cliquez sur le libellé à gauche, et vous voyez toutes les factures ensemble.
+</Callout>
+
+Faites attention aux filtres qui suppriment ou transfèrent des messages. Un filtre continue de fonctionner longtemps après que vous l’avez oublié. Si des messages disparaissent, vérifiez d’abord vos filtres.
+
+## Si la boîte de messagerie est pleine
+
+Les messages n’arrivent plus quand votre espace de stockage est plein. Consultez [Faire de la place quand l’espace de stockage est plein](/fr/howto/storage-full/).
+
+<Quiz
+  q="Vous avez bloqué une boutique. Êtes-vous toujours sur sa liste de diffusion ?"
+  options={["Non. Le blocage vous retire de la liste", "Oui. Les messages arrivent toujours, mais ils vont dans Spam"]}
+  answer={2}
+  why="Le blocage se fait dans votre boîte de messagerie. Seul le désabonnement demande à l’expéditeur d’arrêter."
+/>
+
+<Checkpoint id="guide-2" items={["Vous avez annulé votre abonnement auprès d’au moins cinq expéditeurs", "Vous avez deux ou trois libellés, pas vingt", "Un filtre applique un libellé aux messages qui comptent", "Vous savez où se trouve la liste de vos filtres"]} />

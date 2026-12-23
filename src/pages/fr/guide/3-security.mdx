@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 3
+checked: "2026-12-22"
+tldr: Parcourez la page de sécurité une fois de haut en bas et lancez le Check-up Sécurité à la fin.
+description: Ce que fait chaque paramètre sur la page de sécurité du compte Google, lesquels activer en premier et ce qu’il faut vérifier deux fois par an.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Beaucoup de gens ouvrent la page de sécurité pour la première fois après qu’un problème est arrivé. Dans la panique, chaque mot y paraît alarmant. Parcourez-la une fois un jour calme, et vous saurez ce qui est normal.
+
+Si vous avez suivi [Protéger votre compte et ajouter des moyens de récupérer l’accès](/fr/start/2-lock-it/), le plus gros du travail est derrière vous. Ici, vous apprenez à quoi sert chaque partie.
+
+Ouvrez `myaccount.google.com` et sélectionnez **Sécurité et connexion**.
+
+## Comment vous connecter à Google
+
+| Paramètre | À quoi il sert |
+| --- | --- |
+| Mot de passe | La première preuve. Long, et utilisé nulle part ailleurs |
+| Validation en deux étapes | Demande une deuxième preuve après le mot de passe |
+| Clés d’accès et clés de sécurité | Se connecter en déverrouillant votre propre appareil |
+| Numéro de téléphone de récupération | Google peut vous envoyer un code ou un avertissement |
+| Adresse e-mail de récupération | Google peut vous joindre quand vous n’avez plus accès à Gmail |
+| Contacts pour la récupération | Des personnes qui peuvent confirmer que c’est bien vous |
+
+Il se peut que vous ne les voyiez pas tous. Google indique que certains dépendent de votre région, de votre compte ou de votre appareil.
+
+## Toutes les deuxièmes étapes n’ont pas la même solidité
+
+N’importe quelle deuxième étape vaut mieux que rien. Mais elles ne sont pas toutes équivalentes :
+
+- <strong>La plus solide : une clé d’accès ou une clé de sécurité physique.</strong> Une fausse page ne peut pas la voler.
+- <strong>Une bonne option : une <Term k="google-prompt" text="invite Google" /> sur votre téléphone.</strong> Elle affiche l’appareil et le lieu de la personne qui se connecte. Lisez-la avant d’appuyer.
+- <strong>Moins solide : un code par SMS ou par appel.</strong> Google indique qu’ils peuvent être attaqués via votre numéro de téléphone. Utilisez-le si vous n’avez rien de mieux.
+- <strong>En cas d’urgence : des <Term k="backup-codes" text="codes de secours" /> sur papier.</strong>
+
+Ayez-en deux qui ne dépendent pas du même téléphone.
+
+## Activité récente liée à la sécurité de votre compte
+
+Cette liste affiche les connexions et les modifications, comme un nouveau numéro de téléphone de récupération. Pour chaque élément, demandez-vous : était-ce moi ? Si ce n’est pas le cas, sélectionnez **Non, sécuriser mon compte** et suivez les étapes.
+
+## Vos appareils
+
+Ici, vous voyez où votre compte est connecté, ou l’a été au cours des dernières semaines. Un même téléphone peut apparaître plusieurs fois. C’est normal, car chaque navigateur ou application compte comme une <Term k="session" text="session" /> distincte. Plus de détails dans [Voir qui s’est connecté à votre compte](/fr/howto/who-signed-in/).
+
+## Applications et sites d’autres entreprises
+
+Chaque <Term k="linked-app" text="application associée" /> est une porte de plus. Fermez celles que vous n’utilisez pas. Plus de détails dans [Retirer les applications qui peuvent accéder à votre compte](/fr/howto/third-party/).
+
+## Terminer par le Check-up Sécurité
+
+Allez sur `myaccount.google.com/security-checkup`. Google examine vos paramètres et vous indique ce qu’il faut corriger. La couleur indique à quel point c’est sérieux :
+
+- le bleu est un conseil
+- le jaune est important
+- le rouge est urgent
+- un bouclier vert signifie qu’il n’y a rien à faire pour le moment
+
+<Callout type="tip">
+Notez une date dans votre agenda deux fois par an, par exemple au changement d’heure. Posez-vous trois questions : le numéro de téléphone est-il toujours le mien, puis-je toujours ouvrir l’adresse e-mail de récupération et où sont mes codes de secours ?
+</Callout>
+
+## Si vous voyez un avertissement
+
+Google peut désactiver une méthode de connexion qui paraît suspecte et vous avertir. Vous avez alors 30 jours pour indiquer que c’est vous qui l’avez ajoutée. Passé ce délai, elle est supprimée. Lisez donc ces avertissements, mais n’utilisez pas le lien dans le message. Ouvrez `myaccount.google.com` vous-même.
+
+Si quelque chose ici n’est pas à vous, allez directement à [Reprendre un compte auquel quelqu’un d’autre a accédé](/fr/howto/hacked/).
+
+<Quiz
+  q="Votre seule deuxième étape est une invite Google sur votre téléphone. Que devriez-vous ajouter en premier ?"
+  options={["Un code par SMS sur le même téléphone", "Des codes de secours sur papier", "Un mot de passe plus long"]}
+  answer={2}
+  why="Un code par SMS nécessite le même téléphone. Quand il est perdu, les deux disparaissent. Le papier est ailleurs."
+/>
+
+<Checkpoint id="guide-3" items={["Vous avez deux deuxièmes étapes qui ne dépendent pas du même téléphone", "Vous connaissez chaque appareil de la liste", "Le Check-up Sécurité n’affiche rien en jaune ni en rouge", "La prochaine vérification est dans votre agenda"]} />

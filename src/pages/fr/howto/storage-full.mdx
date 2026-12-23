@@ -1,0 +1,80 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: storage-full
+checked: "2026-12-22"
+for: toute personne qui voit « espace de stockage plein », ou dont les e-mails ne passent plus
+tldr: Videz d’abord la corbeille et les spams. Cherchez ensuite les grosses pièces jointes, les vidéos et les sauvegardes du téléphone.
+description: Pourquoi Gmail s’arrête quand l’espace de stockage Google est plein, comment libérer de l’espace rapidement sans perdre ce qui compte, et comment le garder libre.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quand votre espace de stockage est plein, Gmail ne fait pas que ralentir. Vous ne pouvez plus envoyer de messages, et ceux qui vous sont adressés repartent vers l’expéditeur. L’invitation ou la facture ne vous arrive jamais.
+
+## Le problème ne vient peut-être pas de vos e-mails
+
+Gmail, Drive et Photos partagent un même espace. Les sauvegardes du téléphone comptent aussi, et sur Android, les sauvegardes WhatsApp également. Quelques longues vidéos peuvent donc bloquer vos e-mails.
+
+Allez sur `one.google.com/storage/management` pour voir de combien d’espace vous disposez et ce qui l’utilise.
+
+## Libérer de l’espace maintenant
+
+1. Dans Gmail sur un ordinateur, ouvrez **Corbeille** à gauche. Cliquez sur **Vider la corbeille**.
+2. Ouvrez **Spam**. Cliquez sur **Supprimer tous les messages de spam**.
+3. Videz aussi la corbeille dans Drive et dans Photos, si vous les utilisez.
+
+Les éléments dans la corbeille occupent toujours de l’espace tant qu’ils ne sont pas supprimés définitivement. Parcourez-les avant de la vider.
+
+<Callout type="warn">
+Après cela, vous ne pourrez plus les récupérer. Si vous avez un doute sur un élément, téléchargez-le d’abord.
+</Callout>
+
+## Trouver les gros éléments
+
+Tapez l’une de ces formules dans la barre de recherche de Gmail :
+
+| Recherche | Trouve |
+| --- | --- |
+| `has:attachment larger:10M` | les e-mails avec de grosses pièces jointes |
+| `older_than:2y has:attachment` | les e-mails avec pièces jointes de plus de deux ans |
+
+Supprimez ce dont vous n’avez pas besoin, puis videz à nouveau la corbeille.
+
+Dans Drive, sélectionnez **Espace de stockage** à gauche. Les fichiers sont classés du plus gros au plus petit. Pour Photos, cherchez les longues vidéos et les captures d’écran.
+
+Sur Android, les sauvegardes WhatsApp peuvent être volumineuses. Dans WhatsApp, désactivez **Inclure les vidéos** dans les paramètres de sauvegarde des discussions. Modifiez ce réglage d’abord. Si vous supprimez seulement la sauvegarde, la suivante sera tout aussi grosse.
+
+<Callout type="ok">
+Le chiffre sur la page de l’espace de stockage baisse. Google indique que cela peut prendre 48 à 72 heures après la suppression de nombreux fichiers en une fois.
+</Callout>
+
+## Si vous le laissez plein
+
+Si vous restez au-dessus de la limite pendant deux ans, Google peut supprimer votre contenu dans Gmail, Drive et Photos. Google indique qu’il vous préviendra au moins trois mois à l’avance. Ces messages arrivent sur un compte que vous ne consultez peut-être pas, alors ne les attendez pas.
+
+Vous pouvez aussi acheter plus d’espace. Les prix varient selon le pays et changent, alors regardez sur `one.google.com`. Faites d’abord du tri. Vous verrez peut-être que vous n’avez pas besoin de plus d’espace.
+
+## Questions fréquentes
+
+<Q q="Les messages qui sont repartis sont-ils perdus ?">
+
+Pour vous, oui. Les expéditeurs ont reçu un avis indiquant que le message n’est pas arrivé. Demandez aux expéditeurs importants de vous le renvoyer.
+
+</Q>
+
+<Q q="J’ai fait du tri, et l’espace s’est à nouveau rempli tout de suite.">
+
+Alors quelque chose continue de se sauvegarder tout seul, le plus souvent des photos ou des vidéos du téléphone. Regardez les paramètres de sauvegarde avant de supprimer d’autres éléments. Google explique les règles sur [sa page sur l’espace de stockage](https://support.google.com/googleone/answer/9312312).
+
+</Q>
+
+<Quiz
+  q="Vous avez supprimé 500 gros e-mails, et l’espace de stockage est toujours plein. Qu’avez-vous probablement oublié ?"
+  options={["De redémarrer le téléphone", "De vider la corbeille", "De changer de mot de passe"]}
+  answer={2}
+  why="Les e-mails supprimés vont dans la corbeille et y occupent toujours de l’espace. Après l’avoir vidée, laissez à Google un peu de temps pour recompter."
+/>
+
+<Checkpoint id="storage-full" items={["La corbeille et les spams sont vides", "Vous savez ce qui utilise le plus d’espace", "Les e-mails arrivent de nouveau. Vous l’avez testé en vous écrivant à vous-même"]} />

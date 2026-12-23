@@ -1,0 +1,89 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 6
+checked: "2026-12-22"
+tldr: Téléchargez une copie avec Google Takeout et indiquez dans le Gestionnaire de compte inactif qui doit recevoir quoi.
+description: Faites votre propre copie de vos données Google, gardez le compte actif et décidez de ce qu’il deviendra si vous ne pouvez plus l’utiliser.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Vos e-mails et vos photos sont chez Google, et nulle part ailleurs. Si vous perdez le compte, il n’y a pas de deuxième copie. Et s’il vous arrive quelque chose, votre famille ne peut pas simplement se connecter : Google ne donne pas les mots de passe, même dans ce cas.
+
+<Fig id="later" />
+
+## 1. Faire votre propre copie
+
+Google Takeout rassemble vos données dans des fichiers que vous pouvez télécharger.
+
+1. Allez sur `takeout.google.com` et connectez-vous.
+2. Tous les services qui contiennent vos données sont sélectionnés. Retirez ceux dont vous n’avez pas besoin. Pour commencer, gardez vos e-mails, vos contacts et vos photos.
+3. Sélectionnez **Étape suivante**.
+4. Choisissez comment récupérer vos fichiers. **Envoyer le lien de téléchargement par e-mail** est le plus simple.
+5. Sélectionnez **Créer une exportation**.
+6. Attendez l’e-mail. Cela peut prendre quelques minutes ou plusieurs jours, selon la quantité de données que vous avez.
+7. Téléchargez les fichiers sur votre propre ordinateur ou sur un disque externe.
+
+<Callout type="ok">
+Un ou plusieurs fichiers ZIP. Ouvrez le fichier appelé archive_browser.html pour voir ce qu’il y a dedans.
+</Callout>
+
+Trois choses à savoir :
+
+- Le lien fonctionne pendant environ 7 jours. Passé ce délai, vous demandez une nouvelle exportation.
+- Une exportation est une copie. Rien n’est supprimé de votre compte.
+- Si vous l’enregistrez sur Google Drive, elle utilise votre espace de stockage et reste dans le compte que vous voulez protéger.
+
+<Callout type="warn">
+Ces fichiers contiennent tous vos e-mails, lisibles par toute personne qui les ouvre. Ne les téléchargez pas sur un ordinateur partagé. Rangez le disque là où vous gardez vos papiers importants.
+</Callout>
+
+Vous pouvez aussi choisir **Exportations planifiées** : une exportation tous les 2 mois pendant un an. Pensez à télécharger chacune d’elles.
+
+## 2. Garder le compte actif
+
+Google peut supprimer un compte personnel que personne n’a utilisé pendant deux ans, avec tout ce qu’il contient. Lire un e-mail lorsque votre session est ouverte compte comme une utilisation. Si vous avez un deuxième compte que vous ouvrez rarement, lisez [Garder un compte que vous utilisez rarement](/fr/howto/inactive/).
+
+## 3. Décider de ce qui se passera plus tard
+
+Le Gestionnaire de compte inactif est l’outil de Google pour le jour où vous arrêtez d’utiliser le compte, quelle qu’en soit la raison.
+
+1. Allez sur `myaccount.google.com/inactive`.
+2. Choisissez combien de temps Google doit attendre avant d’agir.
+3. Choisissez jusqu’à 10 personnes à prévenir.
+4. Pour chaque personne, choisissez si elle reçoit uniquement un message, ou aussi une partie de vos données. Vous pouvez donner des éléments différents à différentes personnes.
+5. Ajoutez un numéro de téléphone mobile pour chaque personne qui reçoit des données. Google l’utilise pour s’assurer que la bonne personne les télécharge.
+
+Ces personnes ne reçoivent rien pendant que vous configurez cela. Elles reçoivent un message uniquement quand le plan démarre. Prévenez-les donc vous-même, sinon il se peut qu’elles le prennent pour un faux message.
+
+Google indique aussi que ce plan n’annule pas ses propres règles concernant les comptes inactifs et les comptes pleins.
+
+## Sans plan
+
+Des membres de la famille peuvent envoyer une demande à Google après un décès. Google examine chaque demande avec soin. Dans certains cas, il ferme le compte ou transmet une partie du contenu. Il ne transmet jamais les mots de passe. C’est lent, à un moment où personne ne veut de formulaires en plus.
+
+## Questions fréquentes
+
+<Q q="Devrais-je laisser mon mot de passe dans une enveloppe scellée ?">
+
+C’est votre décision, mais cela a un point faible. Si la validation en deux étapes est activée, le mot de passe seul ne suffit pas, et les codes peuvent ne plus être valides. Le plan dans votre compte fonctionne toujours quand votre mot de passe a changé.
+
+</Q>
+
+<Q q="À quelle fréquence devrais-je faire une copie ?">
+
+Demandez-vous ce que vous pourriez supporter de perdre. Pour la plupart des gens, deux fois par an est un bon début. Faites-le en même temps que la vérification de sécurité dans [Les paramètres de sécurité, un par un](/fr/guide/3-security/).
+
+</Q>
+
+<Quiz
+  q="Vous avez tout exporté vers Google Drive. Est-ce une sauvegarde contre la perte du compte ?"
+  options={["Oui, parce que c’est dans le cloud", "Non. Si le compte vous est fermé, ce Drive l’est aussi"]}
+  answer={2}
+  why="Une sauvegarde doit se trouver à un endroit hors de portée du problème. Téléchargez-la ou envoyez-la vers un autre service."
+/>
+
+<Checkpoint id="guide-6" items={["Vous avez une exportation sur votre propre ordinateur ou sur un disque, et vous l’avez ouverte", "Vous avez un plan dans le Gestionnaire de compte inactif, ou vous avez décidé que vous n’en voulez pas", "Les personnes incluses dans le plan sont au courant"]} />

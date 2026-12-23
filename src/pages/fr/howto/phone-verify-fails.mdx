@@ -1,0 +1,68 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phone-verify-fails
+checked: "2026-12-22"
+for: toute personne bloquée lors de la vérification du numéro de téléphone
+tldr: Lisez le message exact. Pas de code veut dire qu’il faut attendre ou choisir un appel. Un numéro refusé veut dire qu’il vous faut un autre vrai numéro.
+description: Ce que signifient les messages de Google lors de la vérification du numéro de téléphone, ce que Google suggère et pourquoi les numéros loués sont un piège.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Si vous réessayez sans cesse dans la précipitation, vous ne faites qu’accumuler davantage de messages d’erreur. Les mots à l’écran vous indiquent lequel des trois problèmes vous rencontrez.
+
+## Aucun code n’arrive
+
+Google indique que les SMS peuvent arriver en retard dans les endroits très fréquentés ou quand un opérateur téléphonique a des problèmes.
+
+1. Attendez quelques minutes.
+2. Vérifiez que le téléphone a du réseau et que le numéro est saisi correctement, avec le bon pays.
+3. Choisissez l’appel plutôt que le SMS. Un appel fonctionne aussi avec un numéro de téléphone fixe.
+4. Si vous avez demandé plusieurs codes, utilisez uniquement le plus récent.
+
+## « Ce numéro de téléphone ne peut pas être utilisé pour la validation »
+
+Le numéro lui-même n’est pas accepté. Google limite le nombre de comptes qu’un même numéro peut créer. Google n’indique pas quelle est cette limite.
+
+Réessayer avec le même numéro ne sert à rien. Il vous en faut un autre.
+
+## « Ce numéro de téléphone a été utilisé trop de fois pour la validation »
+
+C’est une limite similaire. Ici, il s’agit du nombre de fois où un numéro a servi pour des vérifications. Un numéro que vous avez obtenu récemment peut avoir été beaucoup utilisé par la personne qui l’avait avant vous.
+
+## Quel autre numéro pouvez-vous utiliser ?
+
+Google conseille lui-même d’utiliser un autre numéro, par exemple celui d’un membre de votre famille ou d’un ami. Si vous le faites :
+
+- Demandez d’abord à la personne et asseyez-vous à côté d’elle. Le code arrive sur son téléphone.
+- Utilisez le numéro uniquement pour cette seule vérification.
+- Ensuite, assurez-vous qu’il ne s’agit pas de votre <strong>numéro de téléphone de récupération</strong>. Ce devrait être un numéro qui n’appartient qu’à vous. Regardez dans **Sécurité et connexion**, sous **Numéro de téléphone de récupération**.
+
+<Callout type="no">
+N’utilisez pas de site qui loue des numéros pour recevoir des codes, et n’achetez pas de compte déjà créé. Vous partagez ce numéro avec des inconnus. Le prochain code pour votre compte peut arriver chez l’un d’eux.
+</Callout>
+
+## Avez-vous vraiment besoin d’un nouveau compte ?
+
+Si vous avez déjà utilisé Gmail, YouTube ou un téléphone Android avec un magasin d’applications, il se peut que vous ayez déjà un compte. Récupérer l’accès à ce compte vaut souvent mieux que d’en créer un autre. Commencez par [Récupérer l’accès après avoir oublié votre mot de passe](/fr/howto/forgot-password/).
+
+<Callout type="ok">
+Le code est accepté et le formulaire passe à l’étape suivante.
+</Callout>
+
+## Questions fréquentes
+
+<Q q="L’assistance Google peut-elle désactiver la vérification du numéro de téléphone pour moi ?">
+
+La page d’aide de Google ne propose aucun moyen de l’éviter. Faites attention à toute personne qui dit pouvoir le faire pour vous.
+
+</Q>
+
+<Q q="L’écran affiche un QR code au lieu d’envoyer un SMS. Est-ce authentique ?">
+
+Cela peut l’être. Google indique que, dans certains cas, vous devez scanner un QR code avec votre téléphone pour vérifier un numéro. Faites-le uniquement sur une page que vous avez ouverte vous-même sur `accounts.google.com`.
+
+</Q>
+
+<Checkpoint id="phone-verify-fails" items={["Vous savez lequel des trois messages vous avez reçu", "Le numéro que vous avez utilisé vous appartient, ou appartient à quelqu’un qui a donné son accord", "Votre numéro de téléphone de récupération est votre propre numéro"]} />

@@ -1,0 +1,71 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 1
+checked: "2026-12-22"
+tldr: Donnez vos vraies informations, choisissez l’adresse avec soin et utilisez un numéro de téléphone que vous aurez encore l’année prochaine.
+description: À quoi sert chaque question du formulaire de création de compte Google, ce que Google indique à propos des numéros de téléphone et comment garder le nouveau compte.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Un formulaire de création de compte donne l’impression d’être une étape à passer vite. Mais les informations que vous donnez aujourd’hui sont celles que Google peut vous demander le jour où vous n’avez plus accès à votre compte. Une date de naissance inventée est facile à taper et difficile à retenir.
+
+Si vous n’avez jamais créé de compte, commencez par [Créer votre propre compte](/fr/start/1-your-account/). Cette page explique les raisons derrière ce formulaire.
+
+<Fig id="signup" />
+
+## Quel type de compte
+
+- **Pour mon usage personnel** : pour vous. Ce guide porte sur celui-ci.
+- **Pour mon enfant** : un parent le crée et le gère.
+- **Pour le travail ou mon entreprise** : Google oriente vers un produit payant, Google Workspace, qui peut mieux convenir à une entreprise.
+
+Chaque pays a un âge minimum pour gérer son propre compte. Consultez [la liste de Google](https://support.google.com/accounts/answer/1350409).
+
+## L’adresse
+
+Votre adresse apparaîtra sur des formulaires pendant des années. Google fixe quelques limites :
+
+- 6 à 30 caractères, avec des lettres, des chiffres et des points
+- pas de tirets, de tirets du bas ni de signes plus
+- pas deux points de suite, et pas de point au début ni à la fin
+
+Si le nom que vous voulez est pris, ne l’attendez pas. Google ne redonne pas un nom que quelqu’un a utilisé et supprimé.
+
+Il se peut que vous puissiez changer l’adresse plus tard, mais ce n’est pas possible sur tous les comptes. Lisez [Changer votre adresse @gmail.com](/fr/howto/change-address/). Il vaut mieux bien choisir dès maintenant.
+
+## Le numéro de téléphone
+
+Les pages d’aide de Google disent deux choses qui semblent se contredire. Les deux sont vraies :
+
+- Sur le formulaire de création de compte, l’ajout d’un numéro de téléphone est présenté comme facultatif.
+- Parfois, Google exige une vérification par téléphone avant que vous puissiez créer un compte ou vous connecter. Google indique que c’est pour bloquer les spammeurs et confirmer que vous êtes une vraie personne.
+
+Le formulaire peut donc vous laisser passer cette étape, ou non. C’est la décision de Google, pas la vôtre.
+
+Si Google le demande, il envoie un code par SMS ou par appel. Votre opérateur téléphonique peut vous le facturer comme un message ou un appel normal. Dans certains cas, vous scannez plutôt un QR code avec votre téléphone.
+
+<Callout type="no">
+N’utilisez pas de sites web qui vous prêtent un numéro de téléphone pour un code. Quelqu’un d’autre récupère ce numéro après vous. Si Google y envoie de nouveau un code un jour, c’est cette personne qui le reçoit, pas vous.
+</Callout>
+
+Un même numéro ne peut pas être utilisé pour un nombre illimité de comptes. Google limite cela et ne publie pas ce nombre. Si le vôtre est refusé, consultez [Que faire quand un numéro de téléphone est refusé](/fr/howto/phone-verify-fails/).
+
+## Ne faites pas semblant d’être ailleurs
+
+Certains guides vous disent de cacher votre position ou de donner une adresse étrangère pour que la création de compte se passe plus facilement. Cela crée des problèmes plus tard. Quand vous n’avez plus accès à votre compte, Google vous conseille d’essayer depuis un endroit où vous vous connectez d’habitude. Si votre compte n’a jamais vu qu’un endroit fictif, vous ne pouvez pas y aller.
+
+## Juste après la création du compte
+
+Un compte qui n’a qu’un mot de passe n’est pas terminé. Suivez [Protéger votre compte et ajouter des moyens de récupérer l’accès](/fr/start/2-lock-it/) le jour même. Certaines protections prennent jusqu’à une semaine avant d’être prises en compte.
+
+<Quiz
+  q="Quel numéro de téléphone devriez-vous utiliser comme numéro de téléphone de récupération ?"
+  options={["N’importe quel numéro qui peut recevoir un code aujourd’hui", "Votre propre numéro de portable, que vous utilisez tous les jours", "Le numéro de votre employeur, parce qu’il ne change jamais"]}
+  answer={2}
+  why="Vous en aurez besoin un mauvais jour, peut-être dans des années. Il doit être entre vos mains à ce moment-là."
+/>
+
+<Checkpoint id="guide-1" items={["Le nom et la date de naissance du compte sont des informations que vous pourrez encore donner dans cinq ans", "Le numéro de téléphone est le vôtre", "Vous savez pourquoi Google peut demander une vérification par téléphone"]} />

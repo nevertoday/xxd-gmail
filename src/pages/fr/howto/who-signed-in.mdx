@@ -1,0 +1,65 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: who-signed-in
+checked: "2026-12-22"
+for: toute personne qui se demande si quelqu’un d’autre lit ses e-mails
+tldr: Consultez la liste de vos appareils et Détails en bas à droite de Gmail. Déconnectez ce qui n’est pas à vous.
+description: Comment lire la liste des appareils et l’historique de connexion de votre compte Google sans avoir peur des entrées normales.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quelqu’un qui lit vos e-mails ne laisse pas toujours de trace dans la boîte de réception. Mais le compte garde une liste. Il y a deux endroits où regarder, et tous les deux affichent aussi des choses sans danger qui semblent étranges.
+
+## La liste des appareils
+
+1. Allez sur `google.com/devices`.
+2. Regardez chaque entrée : quel appareil, quel endroit, quelle heure.
+3. Sélectionnez une entrée pour en voir plus.
+
+Vous voyez où vous avez une session ouverte en ce moment, et où vous en avez ouvert une ces dernières semaines.
+
+## L’historique de connexion dans Gmail
+
+1. Ouvrez Gmail sur un ordinateur.
+2. Faites défiler vers le bas. En bas à droite, cliquez sur **Détails**.
+
+Une page s’ouvre avec les 10 dernières adresses IP et les lieux approximatifs qui ont utilisé votre boîte de messagerie. Elle montre aussi comment les e-mails ont été lus : dans un navigateur, sur un téléphone ou via une autre application de messagerie.
+
+## Étrange, mais le plus souvent normal
+
+- <strong>Le même téléphone trois fois.</strong> Chaque navigateur ou application peut avoir sa propre <Term k="session" text="session" />.
+- <strong>Une ville voisine, pas la vôtre.</strong> L’endroit n’est qu’approximatif. Pour un téléphone, il peut s’agir de l’emplacement de votre opérateur téléphonique.
+- <strong>Une heure où vous dormiez.</strong> Les applications récupèrent les e-mails toutes seules.
+- <strong>Un appareil que vous avez réinitialisé le mois dernier.</strong> Il peut rester dans la liste pendant un certain temps.
+
+## Pas normal
+
+- un type d’appareil que vous n’avez jamais possédé
+- un pays où vous n’avez pas été, quand vous n’utilisez pas de VPN
+- une application de messagerie que vous n’avez jamais configurée
+
+<Callout type="tip">
+Un doute ? Déconnectez cette entrée. Si c’était la vôtre, il vous suffit de vous reconnecter. Cela vous coûte une minute.
+</Callout>
+
+## Déconnecter un appareil
+
+Sélectionnez l’appareil dans la liste, puis choisissez **Se déconnecter**. Si le même nom d’appareil apparaît plusieurs fois, déconnectez-les tous.
+
+Si vous avez trouvé quelqu’un que vous ne connaissez vraiment pas, ne vous arrêtez pas là. Changez votre mot de passe et continuez avec [Reprendre un compte auquel quelqu’un d’autre a accédé](/fr/howto/hacked/).
+
+<Callout type="ok">
+Vous pouvez dire à qui appartient chaque entrée.
+</Callout>
+
+<Quiz
+  q="Votre propre téléphone apparaît deux fois dans la liste. Qu’est-ce que cela signifie ?"
+  options={["Quelqu’un a copié votre téléphone", "Le plus probable, c’est que deux applications ou navigateurs dessus sont connectés", "Votre compte a été piraté"]}
+  answer={2}
+  why="La liste compte les sessions, pas seulement les appareils. Regardez les détails, et déconnectez celle sur laquelle vous avez un doute."
+/>
+
+<Checkpoint id="who-signed-in" items={["Vous avez consulté la liste des appareils et Détails dans Gmail", "Vous avez déconnecté chaque appareil que vous n’utilisez plus", "Rien dans la liste n’est un mystère"]} />

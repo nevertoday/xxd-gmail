@@ -1,0 +1,63 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 5
+checked: "2026-12-22"
+tldr: Configurez le nouveau téléphone ou le nouveau numéro pendant que l’ancien fonctionne encore, attendez une semaine, et ne vous séparez de l’ancien qu’ensuite.
+description: L’ordre sûr pour changer de téléphone ou de numéro de téléphone sans perdre l’accès à votre compte Google.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Voici comment ça se passe d’habitude. Quelqu’un vend son ancien téléphone, met une nouvelle carte SIM dans le nouveau et ouvre Gmail. Google envoie le code à l’ancien numéro. Ce numéro n’appartient plus à personne, ou à une personne inconnue.
+
+C’est seulement l’ordre qui n’est pas le bon. <mark>L’ancien part en dernier.</mark>
+
+<Fig id="new-phone" />
+
+## Vous avez un nouveau téléphone et vous gardez votre numéro
+
+1. <strong>Retrouvez vos <Term k="backup-codes" text="codes de secours" />.</strong> Si vous ne les trouvez pas, créez une nouvelle série maintenant.
+2. <strong>Connectez-vous sur le nouveau téléphone</strong> pendant que l’ancien est encore à côté de vous. Une <Term k="google-prompt" text="invite Google" /> peut apparaître sur l’ancien. Appuyez sur **Oui**.
+3. <strong>Transférez votre application d’authentification</strong>, si vous en utilisez une. Vérifiez sur le nouveau téléphone qu’elle affiche des codes avant d’effacer l’ancien.
+4. <strong>Créez une <Term k="passkey" text="clé d’accès" /> sur le nouveau téléphone.</strong> Cela peut prendre jusqu’à 7 jours avant de pouvoir l’utiliser pour vous connecter.
+5. <strong>Faites un test.</strong> Sur un ordinateur, ouvrez une fenêtre de navigation privée et connectez-vous à l’aide du nouveau téléphone.
+6. <strong>Déconnectez l’ancien téléphone.</strong> Allez sur `google.com/devices`, choisissez l’ancien téléphone et sélectionnez **Se déconnecter**. S’il apparaît plusieurs fois, déconnectez chacune de ses entrées.
+7. <strong>Effacez l’ancien téléphone</strong>, puis vendez-le ou donnez-le.
+
+## Vous avez un nouveau numéro
+
+Commencez pendant que l’ancienne carte SIM fonctionne encore. Votre numéro peut être enregistré à plusieurs endroits, et le modifier à un endroit ne le change pas ailleurs :
+
+1. <strong>Numéro de téléphone de récupération.</strong> Dans **Sécurité et connexion**, sélectionnez **Numéro de téléphone de récupération** et modifiez-le.
+2. <strong>Validation en deux étapes.</strong> Sur la même page, ouvrez-la et changez-y aussi le numéro.
+3. <strong>Informations personnelles.</strong> Sélectionnez **Téléphone** et voyez quels autres services Google utilisent l’ancien numéro.
+4. <strong>Autres entreprises.</strong> Votre banque, votre application de messagerie et vos boutiques ont aussi l’ancien numéro. Google ne peut pas le changer auprès d’elles.
+
+<Callout type="warn">
+Google peut mettre jusqu’à 7 jours avant de faire confiance à un nouveau numéro. Pendant cette semaine, Google peut encore envoyer des codes à l’ancien. Gardez l’ancienne carte SIM active pendant au moins une ou deux semaines.
+</Callout>
+
+Si vous avez une clé d’accès ou une clé de sécurité à laquelle Google fait déjà confiance, vous pourrez peut-être raccourcir l’attente. Allez sur `myaccount.google.com/security`, ouvrez la nouvelle méthode et cherchez **Approuver**.
+
+## Vous partez à l’étranger
+
+- Votre numéro recevra-t-il des SMS là-bas ? Demandez à votre opérateur téléphonique.
+- Les invites Google ont besoin d’Internet sur le téléphone. Les codes de secours n’ont besoin de rien.
+- Emportez les codes avec vous, mais pas dans le même sac que le téléphone.
+- Une connexion depuis un nouvel endroit peut entraîner des questions supplémentaires. Gardez votre session ouverte sur le téléphone que vous emportez.
+
+## Vous n’avez déjà plus l’ancien téléphone
+
+Dans ce cas, lisez [Se connecter quand vous avez perdu votre téléphone](/fr/howto/lost-2sv-phone/).
+
+<Quiz
+  q="Votre nouvelle carte SIM arrive aujourd’hui. Quand devriez-vous résilier l’ancienne ?"
+  options={["Aujourd’hui, pour ne pas payer deux fois", "Après avoir changé le numéro partout, l’avoir testé et avoir attendu une ou deux semaines"]}
+  answer={2}
+  why="Google peut envoyer des codes à l’ancien numéro jusqu’à 7 jours après un changement. Deux semaines avec une ancienne carte SIM coûtent moins cher qu’un compte perdu."
+/>
+
+<Checkpoint id="guide-5" items={["Vous avez ouvert une session avec le nouveau téléphone avant de vous séparer de l’ancien", "Le numéro est modifié dans Numéro de téléphone de récupération et dans Validation en deux étapes", "L’ancien téléphone n’apparaît plus comme connecté", "Vous savez où se trouvent vos codes de secours"]} />

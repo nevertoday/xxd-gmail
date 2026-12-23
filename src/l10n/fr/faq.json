@@ -1,0 +1,90 @@
+{
+  "start": {
+    "title": "Pour commencer",
+    "items": [
+      [
+        "Est-ce un site de Google ?",
+        "Non. C’est un guide non officiel. Google ne le crée pas, ne le vérifie pas et ne le prend pas en charge. Pour tout ce qui concerne votre propre compte, ce sont les pages d’aide de Google qui font foi."
+      ],
+      [
+        "Avez-vous essayé tout ça avec un vrai compte ?",
+        "Non. Les étapes et les noms des boutons viennent des pages d’aide publiques de Google, consultées à la date que vous voyez à la fin de chaque page. Il se peut que votre écran soit différent. Dans ce cas, fiez-vous à la page de Google et dites-le-moi."
+      ],
+      [
+        "Gmail et un compte Google, est-ce la même chose ?",
+        "Non. C’est au compte que vous vous connectez. Gmail est l’un des services que vous utilisez avec ce compte. Quand vous créez une adresse Gmail, vous obtenez les deux. Plus de détails dans [Compte Google](/fr/wiki/google-account/)."
+      ],
+      [
+        "Dois-je donner un numéro de téléphone ?",
+        "Parfois. Google le présente comme facultatif sur le formulaire de création de compte, mais il peut demander une vérification par téléphone avant que vous créiez un compte ou que vous vous connectiez. Si votre numéro est refusé, lisez [Que faire quand un numéro de téléphone est refusé](/fr/howto/phone-verify-fails/)."
+      ],
+      [
+        "Puis-je avoir plusieurs comptes ?",
+        "Oui. Google indique qu’un compte personnel et un compte professionnel, par exemple, ne posent pas de problème. Ce qu’il interdit, c’est d’utiliser plusieurs comptes pour contourner ses règles. N’oubliez pas que chaque compte a besoin de sa propre protection et que vous devez utiliser chacun d’eux."
+      ]
+    ]
+  },
+  "address": {
+    "title": "Adresse et pays",
+    "items": [
+      [
+        "Puis-je changer mon adresse @gmail.com ?",
+        "Peut-être. Certains comptes proposent désormais cette option, d’autres non. L’ancienne adresse reste alors sur le compte et continue de recevoir des e-mails. Les limites sont indiquées dans [Changer votre adresse @gmail.com](/fr/howto/change-address/)."
+      ],
+      [
+        "Quelqu’un d’autre reçoit mes e-mails parce que son adresse contient un point. Que puis-je faire ?",
+        "Ce n’est pas ce qui se passe. Les points ne comptent pas dans les adresses Gmail, donc toutes les versions avec des points vous appartiennent. Si vous recevez les e-mails d’une personne que vous ne connaissez pas, l’expéditeur a fait une erreur. Dites-le-lui, ou signalez le message comme spam s’il semble suspect."
+      ],
+      [
+        "Puis-je réutiliser mon ancienne adresse après l’avoir supprimée ?",
+        "Pas pour un nouveau compte. Google ne laisse personne enregistrer un nom qui a été utilisé et supprimé, pas même vous. Si vous avez retiré Gmail il y a peu de temps seulement, il se peut que vous puissiez encore récupérer l’adresse dans le même compte."
+      ],
+      [
+        "J’ai déménagé dans un autre pays. Que dois-je changer ?",
+        "D’abord votre numéro de téléphone, s’il change. Le pays de votre compte peut suivre tout seul, ce qui peut prendre environ un an. Le pays de Google Play est un paramètre à part avec ses propres règles. Consultez [Le pays de votre compte](/fr/guide/4-country/)."
+      ]
+    ]
+  },
+  "signin": {
+    "title": "Connexion",
+    "items": [
+      [
+        "Puis-je appeler Google pour récupérer l’accès à mon compte ?",
+        "Non. Google indique que vous ne pouvez pas l’appeler pour obtenir de l’aide à la connexion, et qu’il ne travaille avec aucun service qui propose cela. Utilisez la page de récupération : [Récupérer l’accès après avoir oublié votre mot de passe](/fr/howto/forgot-password/)."
+      ],
+      [
+        "Pourquoi Google me fait-il attendre pendant des jours ?",
+        "Parce qu’il ne peut pas encore savoir si vous êtes bien la personne qui possède le compte ou quelqu’un qui essaie de le voler. Pendant cette attente, il écrit aux adresses e-mail et aux numéros enregistrés sur le compte, pour que la personne qui le détient vraiment puisse dire non. L’attente peut être plus longue quand la validation en deux étapes est activée."
+      ],
+      [
+        "Les codes par SMS sont-ils suffisants ?",
+        "Bien mieux que rien. Google recommande les invites Google plutôt que les SMS, car les numéros de téléphone peuvent être attaqués. Une clé d’accès est encore plus solide. Dans tous les cas, gardez des codes de secours sur papier."
+      ],
+      [
+        "Google me demande de scanner un QR code. Est-ce un piège ?",
+        "Pas forcément. Dans certains cas, Google le fait pour vérifier votre numéro de téléphone. Faites-le uniquement sur une page que vous avez ouverte vous-même. Si le QR code est arrivé dans un e-mail ou une lettre, ne le scannez pas."
+      ]
+    ]
+  },
+  "mail": {
+    "title": "E-mails",
+    "items": [
+      [
+        "Gmail va-t-il arrêter d’afficher mes e-mails Yahoo ou d’autres messageries ?",
+        "Dans un navigateur, oui : Gmail arrête de récupérer les messages d’autres fournisseurs de messagerie en janvier 2027. L’application Gmail sur votre téléphone peut toujours les afficher. Ce que vous pouvez faire est expliqué dans [Continuer à lire une autre boîte de messagerie après janvier 2027](/fr/howto/other-inbox/)."
+      ],
+      [
+        "Puis-je annuler un message que j’ai envoyé ?",
+        "Seulement pendant quelques secondes. **Annuler** apparaît juste après l’envoi. Dans les paramètres, vous pouvez régler ce délai jusqu’à 30 secondes. Après cela, personne ne peut le rappeler."
+      ],
+      [
+        "Pourquoi des messages d’un expéditeur arrivent-ils encore après mon désabonnement ?",
+        "Cela peut prendre quelques jours avant que l’expéditeur vous retire de la liste. En attendant, Gmail les met dans Spam. Un expéditeur peut aussi avoir plusieurs listes. Regardez dans **Gérer les abonnements** pour toutes les voir."
+      ],
+      [
+        "Google va-t-il supprimer mon compte si je ne l’utilise pas ?",
+        "Il se peut qu’il le fasse, après deux ans sans aucune utilisation. Lire un seul e-mail pendant que votre session est ouverte suffit pour que cela compte. Consultez [Garder un compte que vous utilisez rarement](/fr/howto/inactive/)."
+      ]
+    ]
+  }
+}

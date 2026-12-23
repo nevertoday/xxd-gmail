@@ -1,0 +1,96 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 3
+checked: "2026-12-22"
+tldr: Mettez votre téléphone dans un tiroir, connectez-vous sur un ordinateur avec un code de secours et écrivez une courte liste pour le jour où cela arrivera vraiment.
+description: "Leçon trois : un exercice sans risque. Connectez-vous à votre compte Google sans votre téléphone, avant de devoir le faire un jour."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Copy from "@/components/Copy.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+On découvre que ses codes sont introuvables le jour où l’on en a besoin. Vous allez le savoir aujourd’hui, chez vous, pendant que votre session est encore ouverte.
+
+<Fig id="drill" />
+
+Vous avez besoin d’un ordinateur, de votre mot de passe et de la feuille de <Term k="backup-codes" text="codes de secours" /> de la [leçon 2](/fr/start/2-lock-it/).
+
+<Callout type="warn">
+Gardez votre session ouverte dans votre fenêtre de navigateur habituelle pendant tout l’exercice. Ne supprimez aucun appareil, numéro ou méthode. Si quelque chose se passe mal, vous avez toujours une porte ouverte.
+</Callout>
+
+## Première partie : se connecter sans le téléphone
+
+1. Mettez votre téléphone dans un tiroir. Vous n’avez pas le droit de l’utiliser avant d’avoir terminé.
+2. Sur l’ordinateur, ouvrez une fenêtre de navigation privée. Les navigateurs l’appellent Incognito, InPrivate ou navigation privée.
+3. Allez sur `accounts.google.com` et entrez votre adresse e-mail.
+4. Entrez votre mot de passe. Si la page vous demande d’abord une clé d’accès, sélectionnez **Essayer une autre méthode** et cherchez l’option du mot de passe.
+5. Lorsque la deuxième étape vous est demandée, sélectionnez **Essayer une autre méthode**.
+6. Sélectionnez **Saisir l’un de vos codes de secours à huit chiffres** et tapez un code de votre feuille.
+
+<Callout type="ok">
+Votre session est ouverte, et votre téléphone n’a pas quitté le tiroir.
+</Callout>
+
+Rayez le code que vous avez utilisé. Il ne fonctionnera plus. Fermez ensuite la fenêtre de navigation privée.
+
+## Deuxième partie : voir l’accès que vous couperiez
+
+Dans votre fenêtre habituelle :
+
+1. Allez sur `myaccount.google.com` et sélectionnez **Sécurité et connexion**.
+2. Sous **Vos appareils**, sélectionnez **Gérer tous les appareils**.
+3. Trouvez votre téléphone dans la liste et ouvrez-le. Cherchez **Se déconnecter**. <strong>Ne le sélectionnez pas aujourd’hui.</strong>
+
+C’est la première chose à faire quand un téléphone est vraiment perdu. Vous savez maintenant où cela se trouve.
+
+## Troisième partie : écrire la liste
+
+Copiez ce texte, modifiez les mots marqués et gardez-le avec vos codes de secours. N’écrivez pas votre mot de passe sur la même feuille.
+
+<Copy id="lost-phone-list" code={`Si je n’ai plus mon téléphone :
+1. Me connecter sur [[l’ordinateur de la maison]] avec un code de secours.
+2. Aller sur google.com/devices et déconnecter le téléphone perdu.
+3. Changer mon mot de passe Google.
+4. Supprimer la clé d’accès qui était sur le téléphone.
+5. Demander à [[mon opérateur téléphonique]] de bloquer la carte SIM et de transférer mon numéro sur une nouvelle carte.
+6. Appeler [[ma banque]] si j’utilisais le téléphone pour payer.`} />
+
+## Le jour où cela arrivera vraiment
+
+Suivez la liste dans cet ordre. La version complète se trouve dans [Se connecter quand vous avez perdu votre téléphone](/fr/howto/lost-2sv-phone/).
+
+Si vous n’avez aucun code, aucun deuxième appareil et aucune clé d’accès, il ne reste que la page de récupération de Google. Cela peut prendre plusieurs jours, et personne ne peut promettre que cela fonctionnera. Aucun service payant ne peut le faire à votre place. Google indique ne travailler avec aucune entreprise qui propose ce service.
+
+<Quiz
+  q="Vous avez utilisé un code de secours aujourd’hui. Que devriez-vous faire des neuf autres ?"
+  options={["Garder la feuille. Les autres codes fonctionnent toujours", "La jeter. Une seule utilisation annule toute la feuille", "La prendre en photo avec le téléphone, au cas où le papier serait perdu"]}
+  answer={1}
+  why="Seul le code que vous avez utilisé est épuisé. Toute la feuille cesse de fonctionner uniquement lorsque vous créez une nouvelle série. Une photo sur le téléphone n’est d’aucune aide quand c’est le téléphone que vous avez perdu."
+/>
+
+## En cas de blocage
+
+<Q q="On ne m’a jamais demandé de deuxième étape.">
+
+Vous avez probablement utilisé une clé d’accès pour vous connecter, ce qui compte déjà comme les deux étapes, ou cet ordinateur était marqué comme appareil de confiance. Réessayez dans une nouvelle fenêtre de navigation privée et sélectionnez **Essayer une autre méthode** lorsque la page vous propose la clé d’accès.
+
+</Q>
+
+<Q q="L’option pour les codes de secours n’apparaît pas.">
+
+Vérifiez dans votre fenêtre habituelle que la validation en deux étapes est activée et que vous avez bien créé les codes. Une méthode que vous venez d’ajouter peut prendre jusqu’à 7 jours. Attendez une semaine et refaites l’exercice.
+
+</Q>
+
+<Q q="Le code est refusé.">
+
+Chaque code fonctionne une seule fois, et une nouvelle série annule l’ancienne. Assurez-vous d’avoir la feuille la plus récente. En cas de doute, créez une nouvelle série maintenant, tant que votre session est ouverte.
+
+</Q>
+
+<Checkpoint id="lesson-3" items={["Vous avez réussi à vous connecter une fois sans toucher à votre téléphone", "Vous avez rayé le code que vous avez utilisé", "Vous savez où déconnecter un téléphone perdu", "Votre liste est sur papier, avec vos codes"]} />

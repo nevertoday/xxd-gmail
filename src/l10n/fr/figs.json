@@ -1,0 +1,271 @@
+{
+  "one-account": {
+    "root": {
+      "t": "Un seul compte Google",
+      "d": "une seule adresse e-mail, un seul mot de passe"
+    },
+    "kids": [
+      "Gmail",
+      "Drive",
+      "Photos",
+      "YouTube",
+      "Maps",
+      "Sites où vous utilisez « Se connecter avec Google »"
+    ],
+    "cap": "Une seule connexion ouvre tout cela. Protégez le compte, pas seulement les e-mails."
+  },
+  "ways-in": {
+    "layers": [
+      {
+        "t": "Adresse e-mail de récupération",
+        "d": "Google peut vous écrire ailleurs"
+      },
+      {
+        "t": "Numéro de téléphone de récupération",
+        "d": "Google peut vous envoyer un code"
+      },
+      {
+        "t": "Validation en deux étapes",
+        "d": "un mot de passe volé ne suffit pas"
+      },
+      {
+        "t": "Clé d’accès",
+        "d": "se connecter avec votre empreinte digitale, votre visage ou le verrouillage de l’écran"
+      },
+      {
+        "t": "Codes de secours sur papier",
+        "d": "fonctionnent même quand le téléphone n’est plus là"
+      }
+    ],
+    "cap": "Cinq choses à configurer une seule fois. Quand le téléphone n’est plus là, la première et la dernière restent entre vos mains."
+  },
+  "drill": {
+    "steps": [
+      {
+        "t": "Gardez votre session ouverte",
+        "d": "votre fenêtre normale est le filet de sécurité"
+      },
+      {
+        "t": "Ouvrez une fenêtre de navigation privée",
+        "d": "elle ne sait rien de vous"
+      },
+      {
+        "t": "Utilisez un code de secours",
+        "d": "le téléphone reste dans un tiroir"
+      },
+      {
+        "t": "Vous voyez votre boîte de réception",
+        "d": "vous savez maintenant que le papier fonctionne"
+      }
+    ],
+    "cap": "Rien n’est modifié ni supprimé dans cet exercice. Vous testez seulement un moyen d’accès."
+  },
+  "signup": {
+    "steps": [
+      {
+        "t": "Type de compte",
+        "d": "usage personnel, enfant ou entreprise"
+      },
+      {
+        "t": "Adresse e-mail",
+        "d": "une nouvelle adresse Gmail, ou une adresse que vous avez déjà"
+      },
+      {
+        "t": "Mot de passe",
+        "d": "long, et utilisé nulle part ailleurs"
+      },
+      {
+        "t": "Numéro de téléphone",
+        "d": "souvent facultatif, parfois obligatoire"
+      },
+      {
+        "t": "Terminé",
+        "d": "la boîte de réception s’ouvre"
+      }
+    ],
+    "cap": "L’ordre sur votre écran peut être différent. Une vérification par téléphone peut apparaître à tout moment, pour arrêter les spammeurs."
+  },
+  "sorting": {
+    "a": {
+      "who": "Sans filtre",
+      "steps": [
+        "La facture arrive au milieu de quarante newsletters",
+        "Vous la cherchez, chaque mois"
+      ],
+      "end": "Vous en manquez une"
+    },
+    "b": {
+      "who": "Avec un filtre",
+      "steps": [
+        "La facture arrive",
+        "Gmail vérifie votre règle",
+        "Elle reçoit le libellé Factures"
+      ],
+      "end": "Un clic affiche toutes les factures"
+    },
+    "cap": "Vous créez la règle une seule fois. Gmail l’applique aux messages qui arrivent ensuite."
+  },
+  "two-countries": {
+    "layers": [
+      {
+        "t": "Pays de votre compte Google",
+        "d": "quelle société Google vous fournit les services, et quelles conditions s’appliquent"
+      },
+      {
+        "t": "Pays de Google Play",
+        "d": "quelles applications et quels autres contenus vous trouvez dans la boutique"
+      }
+    ],
+    "cap": "Deux paramètres différents. Changer l’un ne permet pas de changer l’autre."
+  },
+  "new-phone": {
+    "steps": [
+      {
+        "t": "Vérifiez vos codes",
+        "d": "retrouvez le papier, ou imprimez une nouvelle série"
+      },
+      {
+        "t": "Configurez le nouveau téléphone",
+        "d": "connectez-vous tant que l’ancien fonctionne encore"
+      },
+      {
+        "t": "Testez-le",
+        "d": "connectez-vous une fois avec le nouveau téléphone"
+      },
+      {
+        "t": "Séparez-vous de l’ancien",
+        "d": "déconnectez-vous dessus, puis effacez-le"
+      }
+    ],
+    "cap": "L’ancien téléphone part en dernier. Tant que le nouveau ne fonctionne pas, l’ancien est votre clé."
+  },
+  "later": {
+    "layers": [
+      {
+        "t": "Une copie pour vous",
+        "d": "Google Takeout : téléchargez vos e-mails et vos fichiers"
+      },
+      {
+        "t": "Un signe de vie",
+        "d": "utilisez le compte au moins une fois tous les deux ans"
+      },
+      {
+        "t": "Un plan pour les autres",
+        "d": "Gestionnaire de compte inactif : qui est prévenu, et qui reçoit quoi"
+      }
+    ],
+    "cap": "Trois choses distinctes. En avoir une ne vous donne pas les autres."
+  },
+  "close-doors": {
+    "high": "d’abord",
+    "low": "ensuite",
+    "rungs": [
+      {
+        "t": "Mot de passe",
+        "d": "changez-le"
+      },
+      {
+        "t": "Appareils",
+        "d": "déconnectez ceux que vous ne connaissez pas"
+      },
+      {
+        "t": "Informations de récupération",
+        "d": "sont-elles toujours à vous ?"
+      },
+      {
+        "t": "Paramètres de messagerie",
+        "d": "transfert, filtres, accès délégués"
+      }
+    ],
+    "cap": "Un nouveau mot de passe seul ne suffit pas. Il se peut que quelqu’un se soit laissé un moyen de revenir."
+  },
+  "fake-mail": {
+    "rows": [
+      {
+        "h": "De",
+        "t": "Sécurité Google <support@example.com>",
+        "n": 1
+      },
+      {
+        "h": "Objet",
+        "t": "Votre compte ferme dans 24 heures",
+        "n": 2
+      }
+    ],
+    "body": [
+      {
+        "t": "Chère cliente, cher client, nous avons remarqué un problème."
+      },
+      {
+        "t": "Confirmez votre mot de passe ici pour garder votre compte.",
+        "n": 3
+      },
+      {
+        "t": "Le bouton mène à : accounts-check.example.com",
+        "n": 4
+      }
+    ],
+    "keys": [
+      "Le nom indique Google, pas l’adresse.",
+      "Il vous presse, pour que vous ne preniez pas le temps de réfléchir.",
+      "Il demande votre mot de passe. Google ne fait pas cela par e-mail.",
+      "Le lien mène ailleurs. Sur un ordinateur, pointez dessus sans cliquer pour voir où il mène."
+    ],
+    "cap": "Un exemple inventé. Les vrais peuvent paraître bien mieux faits que celui-ci."
+  },
+  "alias-parts": {
+    "parts": [
+      {
+        "text": "yourname",
+        "label": "votre propre nom d’utilisateur"
+      },
+      {
+        "text": "+shop",
+        "label": "un mot que vous inventez pour cette seule boutique"
+      },
+      {
+        "text": "@gmail.com",
+        "label": "ne change pas"
+      }
+    ],
+    "cap": "Les e-mails envoyés à cette adresse arrivent dans votre boîte de réception habituelle. Vous n’avez rien à configurer avant."
+  },
+  "to-or-bcc": {
+    "a": {
+      "who": "Vingt personnes dans le champ À",
+      "steps": [
+        "Tout le monde reçoit le message",
+        "Tout le monde voit les vingt adresses"
+      ],
+      "end": "Vous avez révélé les adresses des autres"
+    },
+    "b": {
+      "who": "Vingt personnes dans le champ Cci",
+      "steps": [
+        "Tout le monde reçoit le message",
+        "Personne ne voit les autres noms en Cci"
+      ],
+      "end": "Vous gardez la liste pour vous"
+    },
+    "cap": "Même message, mêmes personnes. Seul le champ est différent."
+  },
+  "other-inbox": {
+    "a": {
+      "who": "Gmail récupère vos e-mails (prend fin)",
+      "steps": [
+        "Les e-mails arrivent à votre autre adresse",
+        "Gmail sur le web va les chercher"
+      ],
+      "end": "S’arrête en janvier 2027"
+    },
+    "b": {
+      "who": "Votre autre fournisseur de messagerie les transfère",
+      "steps": [
+        "Les e-mails arrivent à votre autre adresse",
+        "Ce fournisseur envoie une copie à Gmail"
+      ],
+      "end": "Continue à fonctionner"
+    },
+    "cap": "La différence, c’est qui fait le travail. Le transfert se configure chez l’autre fournisseur de messagerie, pas dans Gmail."
+  }
+}

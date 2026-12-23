@@ -1,0 +1,87 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 4
+checked: "2026-12-22"
+tldr: Google associe votre compte à un pays selon l’endroit où vous l’utilisez. Cela n’a rien à voir avec le pays de Google Play.
+description: Ce que détermine le pays d’un compte Google, comment voir le vôtre, comment demander un changement et pourquoi Google Play est à part.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Certaines personnes changent ce pays parce qu’une application manque dans la boutique, et rien ne se passe. Elles n’ont pas changé le bon paramètre. Il y a deux pays, et ils n’ont pas le même rôle.
+
+<Fig id="two-countries" />
+
+## Ce que détermine le pays de votre compte
+
+Google associe chaque compte à un pays ou une région dans ses conditions d’utilisation. Cela détermine trois choses :
+
+- quelle société Google fournit le service et traite vos données
+- quelle version des conditions s’applique à vous
+- quelles règles locales Google suit pour vous
+
+Par exemple, pour les personnes situées dans l’Espace économique européen et en Suisse, le service est fourni par Google Ireland Limited. Pour le reste du monde, il s’agit de Google LLC, aux États-Unis.
+
+## Comment Google le choisit
+
+Vous ne le choisissez pas dans le formulaire de création de compte.
+
+- <strong>Pour un nouveau compte</strong>, c’est l’endroit où vous avez créé le compte.
+- <strong>Après la première année</strong>, c’est l’endroit où vous utilisez Google d’habitude. Cela veut dire l’endroit où vous avez passé le plus de temps au cours de l’année écoulée.
+
+Des vacances ou un voyage d’affaires ne le changent normalement pas. Si vous déménagez, il peut falloir environ un an pour qu’il change tout seul.
+
+## Voir le vôtre
+
+1. Connectez-vous à votre compte Google.
+2. Ouvrez `policies.google.com/terms`.
+3. Cherchez **Version spécifique au pays** vers le haut de la page.
+
+<Callout type="ok">
+Le nom d’un pays. Si vous n’avez pas ouvert de session, vous voyez le pays dans lequel vous vous trouvez à ce moment-là, alors connectez-vous d’abord.
+</Callout>
+
+## Demander un changement
+
+Si le pays est incorrect, vous pouvez envoyer une demande à Google. Google donne des raisons courantes pour un pays incorrect : vous vivez et travaillez des deux côtés d’une frontière, ou vous utilisez un VPN qui cache l’endroit où vous êtes.
+
+1. Allez sur [la page de Google sur les régions](https://policies.google.com/faq).
+2. Trouvez la question qui explique pourquoi votre compte est associé à une région.
+3. Suivez le lien qui s’y trouve pour demander un changement. Vous devez vous connecter.
+
+<Callout type="warn">
+Le formulaire lui-même ne s’ouvre qu’après votre connexion, il n’a donc pas été vérifié pour ce guide. Cette page ne peut pas vous dire ce qu’il demande ni combien de temps prend une réponse. Google appelle cela une demande, donc ne comptez pas sur un oui.
+</Callout>
+
+Indiquez votre véritable lieu de résidence. N’utilisez pas de VPN pour donner l’impression que vous habitez ailleurs. C’est l’une des raisons que Google lui-même donne pour un pays incorrect.
+
+## Si vous êtes ici à cause d’une application
+
+Dans ce cas, c’est le <strong>pays Google Play</strong> qu’il vous faut. Il a ses propres règles :
+
+- Vous devez vous trouver dans le nouveau pays et avoir un moyen de paiement de ce pays.
+- Vous devez attendre au moins 90 jours entre deux changements. Dans certains cas, il existe d’autres limites.
+- L’argent restant sur votre solde Play reste lié à l’ancien pays.
+- Les membres d’un groupe familial Google ne peuvent pas le modifier.
+
+Google l’explique dans [Comment modifier votre pays Google Play](https://support.google.com/googleplay/answer/7431675).
+
+## Questions fréquentes
+
+<Q q="J’ai déménagé le mois dernier. Dois-je faire quelque chose ?">
+
+Pas pour le pays du compte. Il peut suivre tout seul au bout d’environ un an. Si vous le voulez plus tôt, envoyez la demande. Ce qui est plus urgent, c’est votre numéro de téléphone : lisez [Avant de changer de téléphone ou de numéro](/fr/guide/5-new-phone/).
+
+</Q>
+
+<Quiz
+  q="Vous avez déménagé dans un autre pays et une application n’est pas dans la boutique. Quel pays compte ?"
+  options={["Le pays du compte Google", "Le pays de Google Play", "La langue du téléphone"]}
+  answer={2}
+  why="La boutique suit le pays Google Play. Le pays du compte concerne les conditions d’utilisation et la société Google qui vous fournit le service."
+/>
+
+<Checkpoint id="guide-4" items={["Vous savez dire ce que détermine chacun des deux pays", "Vous avez vu la version spécifique au pays de vos propres conditions", "Vous savez qu’une demande peut être refusée"]} />

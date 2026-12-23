@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: move-mail
+checked: "2026-12-22"
+for: toute personne qui change d’adresse depuis un autre service de messagerie ou une ancienne adresse Gmail
+tldr: Importez les anciens messages une seule fois, transférez les nouveaux, puis changez votre adresse là où c’est important.
+description: Importez vos anciens e-mails et vos contacts dans Gmail, faites suivre les nouveaux messages et ne fermez l’ancienne boîte de messagerie que lorsque plus rien n’en dépend.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+L’erreur, c’est de fermer l’ancienne boîte de messagerie dès que la nouvelle fonctionne. Des mois plus tard, vous avez besoin d’un nouveau mot de passe pour un site, et le lien est envoyé à une adresse qui n’existe plus. Changer de boîte de messagerie se fait en trois parties, et la fermeture est la dernière.
+
+## 1. Importer les anciens messages
+
+C’est une copie faite une seule fois. Elle ne garde pas les deux boîtes de messagerie identiques par la suite.
+
+1. Dans l’ancienne boîte de messagerie, cherchez l’accès POP dans les paramètres et activez-le. Si vous ne le trouvez pas, demandez à votre fournisseur de messagerie.
+2. Ouvrez la nouvelle boîte Gmail sur un ordinateur.
+3. Cliquez sur **Paramètres**, puis sur **Afficher tous les paramètres**.
+4. Ouvrez **Comptes et importation**.
+5. Cliquez sur **Importer le courrier et les contacts** et suivez les étapes.
+6. Cliquez sur **Lancer l’importation**.
+
+Deux limites : les dossiers et les libellés ne sont pas importés, et un compte Outlook ne peut pas être ajouté à Gmail sur le web. Pour Outlook, ajoutez le compte dans l’application Gmail sur votre téléphone.
+
+<Callout type="ok">
+Les anciens messages apparaissent dans la nouvelle boîte de réception. Avec une grande boîte de messagerie, cela prend un certain temps.
+</Callout>
+
+Si l’ancienne boîte de messagerie est aussi un compte Gmail, vous pouvez faire une copie supplémentaire avec Google Takeout. Voir [Faire une sauvegarde et prévoir la suite](/fr/guide/6-backup/).
+
+## 2. Faire suivre les nouveaux messages
+
+Configurez le transfert dans l’<strong>ancienne</strong> boîte de messagerie. Dans la plupart des services, cela se trouve dans les paramètres, sous « Transfert ». Si l’ancienne boîte est Gmail :
+
+1. Ouvrez l’ancienne boîte Gmail sur un ordinateur. Cliquez sur **Paramètres**, puis sur **Afficher tous les paramètres**.
+2. Ouvrez **Transfert et POP/IMAP**.
+3. Cliquez sur **Ajouter une adresse de transfert** et entrez la nouvelle adresse.
+4. Ouvrez le message qui arrive dans la nouvelle boîte de messagerie, et cliquez sur le lien qu’il contient.
+5. Revenez dans les paramètres. Sélectionnez **Transférer une copie des messages reçus à**, et conservez la copie de Gmail dans la boîte de réception.
+6. Cliquez sur **Enregistrer les modifications**.
+
+Les spams ne sont pas transférés. Regardez de temps en temps dans le dossier Spam de l’ancienne boîte de messagerie.
+
+<Callout type="warn">
+Il est possible que vous lisiez que Gmail sur le web peut récupérer tout seul les messages d’une autre boîte de messagerie. Cela s’arrête en janvier 2027. Voir [Continuer à lire une autre boîte de messagerie après janvier 2027](/fr/howto/other-inbox/).
+</Callout>
+
+## 3. Prévenir là où c’est important
+
+Commencez par ce qui peut bloquer votre accès ou vous coûter de l’argent : banque, impôts, assurance, médecin, opérateur téléphonique, boutiques en ligne qui ont votre carte. Puis les amis. Puis tout le reste, chaque fois qu’un message arrive à l’ancienne adresse.
+
+## 4. Attendre avant de fermer
+
+Gardez l’ancienne boîte de messagerie pendant un an. Pendant cette période, tout ce qui arrive une fois par an sera arrivé. Tout ce qui arrive encore à l’ancienne adresse vous montre ce que vous avez oublié.
+
+## Questions fréquentes
+
+<Q q="Puis-je répondre depuis mon ancienne adresse dans la nouvelle boîte Gmail ?">
+
+Oui. Google a confirmé en décembre 2026 que l’option « Envoyer des e-mails en tant que » reste disponible, aussi pour les adresses autres que Gmail. Vous la trouvez dans **Paramètres**, sous **Comptes et importation**.
+
+</Q>
+
+<Q q="Et pour mes contacts ?">
+
+L’importation peut aussi les inclure. Depuis un autre compte Google, ouvrez Google Contacts sur un ordinateur, sélectionnez-les et cliquez sur **Exporter**. Importez ensuite le fichier dans le nouveau compte.
+
+</Q>
+
+<Quiz
+  q="L’importation est terminée. Les messages reçus demain à l’ancienne adresse arrivent-ils aussi dans Gmail ?"
+  options={["Oui, l’importation continue de fonctionner pour toujours", "Uniquement si vous configurez le transfert"]}
+  answer={2}
+  why="L’importation est une copie faite une seule fois. Google ne la laisse active que peu de temps après cela. C’est le transfert qui fait suivre les nouveaux messages."
+/>
+
+<Checkpoint id="move-mail" items={["Les anciens messages sont dans la nouvelle boîte de messagerie", "Un message de test envoyé à l’ancienne adresse arrive dans la nouvelle", "Votre banque a la nouvelle adresse", "L’ancienne boîte de messagerie est toujours ouverte"]} />

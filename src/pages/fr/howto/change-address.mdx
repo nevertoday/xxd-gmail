@@ -1,0 +1,106 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: change-address
+checked: "2026-12-22"
+for: toute personne qui a choisi une adresse il y a des années et le regrette
+tldr: Certains comptes peuvent maintenant passer à une nouvelle adresse @gmail.com et tout garder. Cherchez l’option avant de prévoir quoi que ce soit.
+description: Les règles actuelles de Google pour changer une adresse qui se termine par @gmail.com, ce qui reste, ce qui peut cesser de fonctionner et quoi faire si vous n’avez pas cette option.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Beaucoup de pages sur Internet disent qu’on ne peut jamais changer une adresse se terminant par @gmail.com. La page d’aide de Google décrit maintenant comment faire. Mais tous les comptes n’ont pas cette option, et certaines choses peuvent cesser de fonctionner en cours de route.
+
+## Avez-vous cette option ?
+
+1. Sur un ordinateur, allez sur `myaccount.google.com/google-account-email` et connectez-vous.
+2. Sélectionnez **Informations personnelles**, puis **Adresses e-mail**, puis **Adresse e-mail du compte Google**.
+3. Cherchez **Modifier l’adresse e-mail du compte Google**.
+
+Si vous ne la voyez pas, Google indique que cela pourrait ne pas être possible pour votre compte. La page d’aide n’indique aucun moyen de la demander. Dans ce cas, passez à « Si vous n’avez pas cette option » ci-dessous.
+
+Si votre adresse vient de votre travail ou de votre école, seul l’administrateur peut la changer.
+
+## Ce que fait ce changement
+
+- Votre nouvelle adresse devient l’adresse principale. L’ancienne reste sur le compte comme <Term k="alternate-email" text="adresse e-mail secondaire" />.
+- Les messages envoyés aux deux adresses arrivent dans la même boîte de réception.
+- Vous pouvez vous connecter avec l’une ou l’autre.
+- Vos e-mails, vos photos et vos fichiers sont conservés.
+- Personne d’autre ne pourra jamais obtenir votre ancienne adresse.
+
+## Les limites
+
+- Après un changement, vous ne pouvez pas créer une autre nouvelle adresse @gmail.com pendant 12 mois.
+- Vous pouvez le faire trois fois en tout. Un compte peut donc avoir quatre adresses de ce type au maximum.
+- Vous pouvez revenir à l’ancienne adresse à tout moment.
+- Vous ne pouvez pas supprimer la nouvelle adresse par la suite.
+
+Choisissez donc le nouveau nom comme si c’était le dernier.
+
+## Avant d’appuyer sur le bouton
+
+Google cite certaines choses qui peuvent poser problème :
+
+- <strong>Sites où vous utilisez « Se connecter avec Google ».</strong> Certains peuvent ne pas vous reconnaître. Ajoutez-y d’abord un mot de passe, si le site le permet.
+- <strong>Un Chromebook.</strong> Copiez d’abord les fichiers qui y sont enregistrés. Vous devrez en retirer votre compte, puis l’ajouter à nouveau.
+- <strong>Bureau à distance Chrome.</strong> Vous devez configurer les connexions à nouveau.
+- <strong>Paramètres de certaines applications.</strong> Ils peuvent revenir comme au départ.
+- <strong>Cartes dans Google Pay.</strong> Vous devrez peut-être les ajouter à nouveau.
+
+Google recommande aussi de faire une sauvegarde. [Faire une sauvegarde et prévoir la suite](/fr/guide/6-backup/) montre comment faire.
+
+## Faire le changement
+
+1. Sélectionnez **Modifier l’adresse e-mail du compte Google**.
+2. Saisissez le nouveau nom. Il ne peut pas s’agir d’un nom que quelqu’un utilise ou a utilisé par le passé.
+3. Sélectionnez **Modifier l’adresse e-mail**, puis **Oui, modifier**, et suivez les étapes.
+
+<Callout type="ok">
+Votre compte affiche la nouvelle adresse. L’ancienne est indiquée comme adresse e-mail secondaire.
+</Callout>
+
+Certains effets étranges disparaissent après quelques heures. Si quelque chose d’important ne fonctionne toujours pas, vous pouvez revenir en arrière.
+
+L’ancienne adresse apparaîtra encore à certains endroits, par exemple dans les événements de calendrier créés avant le changement.
+
+## Si vous n’avez pas cette option
+
+Vous pouvez créer un deuxième compte avec une meilleure adresse et faire la transition étape par étape :
+
+1. Créez-le : [Créer votre propre compte](/fr/start/1-your-account/).
+2. Dans l’ancien Gmail, transférez les nouveaux messages vers la nouvelle adresse. [Importer vos anciens e-mails dans Gmail](/fr/howto/move-mail/) explique comment faire.
+3. Changez d’abord l’adresse auprès de votre banque, de votre médecin et des autres services importants.
+4. Gardez l’ancien compte. Connectez-vous de temps en temps pour qu’il reste actif.
+
+Si seul votre <strong>nom</strong> n’est pas le bon, vous n’avez besoin de rien de tout cela. Le nom que les gens voient peut être changé dans votre compte, sans nouvelle adresse.
+
+<Callout type="no">
+Ne supprimez pas l’ancien compte pour « libérer » l’adresse. Personne ne peut enregistrer une adresse supprimée pour un nouveau compte, pas même vous.
+</Callout>
+
+## Questions fréquentes
+
+<Q q="Puis-je ajouter ou supprimer un point dans mon adresse ?">
+
+Vous n’en avez pas besoin. Les messages vous parviennent avec ou sans points. La façon dont l’adresse s’affiche dans votre compte ne peut pas être modifiée de cette manière.
+
+</Q>
+
+<Q q="Tout le monde doit-il connaître ma nouvelle adresse ?">
+
+Non. L’ancienne continue de fonctionner. Dites-le aux gens quand cela vous arrange.
+
+</Q>
+
+<Quiz
+  q="Vous avez changé d’adresse le mois dernier et la nouvelle ne vous plaît déjà plus. Que pouvez-vous faire maintenant ?"
+  options={["Créer une troisième adresse aujourd’hui", "Revenir à l’ancienne adresse", "Supprimer la nouvelle adresse"]}
+  answer={2}
+  why="Il est possible de revenir en arrière à tout moment. Pour une autre nouvelle adresse, il faut attendre 12 mois, et une nouvelle adresse ne peut pas être supprimée."
+/>
+
+<Checkpoint id="change-address" items={["Vous savez si votre compte a cette option", "Vous savez sur quels sites vous vous connectez avec Google", "Si vous avez fait le changement, les messages envoyés aux deux adresses arrivent"]} />

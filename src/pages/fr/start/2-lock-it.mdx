@@ -1,0 +1,109 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 2
+checked: "2026-12-22"
+tldr: Ajoutez une adresse e-mail et un numéro de téléphone de récupération, activez la validation en deux étapes, créez une clé d’accès et imprimez vos codes de secours.
+description: "Leçon deux : configurez tout ce qui empêche une personne inconnue d’entrer dans votre compte Google et vous permet d’y revenir."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Pour l’instant, un seul mot de passe ouvre votre compte. Si une personne inconnue l’apprend, elle y entre. Si vous l’oubliez, il se peut que vous n’y ayez plus accès. Cette leçon règle ces deux problèmes, et cela ne fonctionne qu’à l’avance : <mark>vous ne pouvez pas ajouter d’informations de récupération quand vous n’avez plus accès à votre compte.</mark>
+
+<Fig id="ways-in" />
+
+Faites cela sur un ordinateur ou un téléphone qui vous appartient. Les cinq paramètres se trouvent sur une seule page.
+
+## Ouvrir la bonne page
+
+1. Allez sur `myaccount.google.com`.
+2. Sélectionnez **Sécurité et connexion**.
+3. Trouvez la partie intitulée **Comment vous connecter à Google**.
+
+Google peut vous redemander votre mot de passe. C’est normal sur cette page.
+
+## 1. Ajouter une adresse e-mail de récupération
+
+Sélectionnez **Adresse e-mail de récupération** et saisissez une autre de vos adresses e-mail. Utilisez une adresse que vous ouvrez régulièrement, et pas l’adresse Gmail elle-même.
+
+Si vous n’avez pas d’autre adresse, demandez-vous qui pourrait vous aider en cas de coup dur. L’étape 5 ci-dessous a aussi une réponse à cela.
+
+## 2. Ajouter un numéro de téléphone de récupération
+
+Sélectionnez **Numéro de téléphone de récupération** et saisissez votre propre numéro de mobile. Il devrait recevoir des SMS, n’appartenir qu’à vous et rester avec vous.
+
+<Callout type="warn">
+N’entrez pas ici le numéro d’un ami ou d’une amie, d’un commerce ou de votre employeur. La personne qui détient ce téléphone peut recevoir vos codes.
+</Callout>
+
+## 3. Activer la validation en deux étapes
+
+Sélectionnez **Activer la validation en deux étapes** et suivez les étapes. Désormais, un mot de passe seul ne suffit plus. Google demande une deuxième preuve, par exemple une <Term k="google-prompt" text="invite Google" /> sur votre téléphone.
+
+Deux règles vont avec :
+
+- Si une invite apparaît alors que vous n’êtes pas en train de vous connecter, appuyez sur **Non**.
+- Ne lisez jamais un code à qui que ce soit. Google indique qu’il ne vous appellera pas pour vérifier un code.
+
+## 4. Créer une clé d’accès
+
+Une <Term k="passkey" text="clé d’accès" /> vous permet de vous connecter avec votre empreinte digitale, votre visage ou le verrouillage de l’écran. Vous ne pouvez pas la saisir sur une fausse page, car il n’y a rien à taper.
+
+1. Sur votre propre téléphone ou ordinateur, allez sur `myaccount.google.com/signinoptions/passkeys`.
+2. Sélectionnez **Créer une clé d’accès** et déverrouillez l’appareil lorsqu’il vous le demande.
+
+<Callout type="no">
+Ne créez jamais de clé d’accès sur un appareil partagé. Toute personne qui peut déverrouiller cet appareil peut alors ouvrir votre compte, même après votre déconnexion.
+</Callout>
+
+## 5. Imprimer vos codes de secours
+
+Les <Term k="backup-codes" text="codes de secours" /> servent pour le jour où le téléphone n’est plus là. Chacun fonctionne une seule fois.
+
+1. Sous **Comment vous connecter à Google**, sélectionnez **Validation en deux étapes**.
+2. Sous **Codes de secours**, sélectionnez **Continuer**, puis **Générez des codes de secours**.
+3. Sélectionnez **Imprimer**, ou recopiez-les à la main.
+4. Mettez le papier là où vous gardez votre passeport. Pas dans la coque de votre téléphone, et pas uniquement en photo sur le téléphone.
+
+<Callout type="ok">
+Une feuille avec 10 codes, de 8 chiffres chacun. Si vous créez un jour une nouvelle série, l’ancienne feuille cesse de fonctionner. Jetez-la.
+</Callout>
+
+Si vous avez aussi une personne en qui vous avez entièrement confiance, ajoutez-la comme <Term k="recovery-contact" text="contact pour la récupération" />. Elle peut confirmer qu’il s’agit bien de vous. Elle ne peut pas ouvrir votre compte ni voir vos messages.
+
+## Certains de ces réglages demandent une semaine
+
+Les nouvelles informations de récupération et les nouvelles méthodes de connexion peuvent prendre jusqu’à 7 jours avant que Google s’y fie. Cela vous protège : si quelqu’un vole votre compte et change votre numéro de téléphone, cette personne ne peut pas l’utiliser tout de suite. Cela veut aussi dire qu’il est trop tard pour configurer tout cela sur le chemin de l’aéroport.
+
+<Quiz
+  q="Quelqu’un vous appelle et vous dit : « Ici Google. Lisez-moi le code que nous venons de vous envoyer. » Que faites-vous ?"
+  options={["Lire le code, car la personne qui appelle connaissait mon nom", "Lui demander d’abord son numéro d’employé", "Raccrocher, et ne lire le code à personne"]}
+  answer={3}
+  why="Google ne vous appelle pas pour vérifier un code. La personne qui appelle essaie de se connecter à votre place et a besoin de ce code pour terminer."
+/>
+
+## Si vous n’y arrivez pas
+
+<Q q="Je ne trouve pas l’un de ces paramètres.">
+
+Google indique que toutes les options ne sont pas disponibles dans chaque région, sur chaque compte ou sur chaque appareil. Configurez celles que vous avez. Si votre adresse vient de votre travail ou de votre école, c’est la personne qui administre le service qui décide.
+
+</Q>
+
+<Q q="Ai-je encore besoin de mon mot de passe après avoir créé une clé d’accès ?">
+
+Oui. Une clé d’accès s’ajoute à côté du mot de passe. Elle ne supprime ni votre mot de passe ni aucune autre méthode. Vous pouvez toujours choisir de vous connecter avec le mot de passe.
+
+</Q>
+
+<Q q="Devrais-je aussi utiliser une application d’authentification ?">
+
+Vous le pouvez. Une application comme Google Authenticator crée des codes sans Internet ni réseau mobile, ce qui aide quand vous voyagez. C’est un plus. Faites d’abord les cinq étapes.
+
+</Q>
+
+<Checkpoint id="lesson-2" items={["L’adresse e-mail et le numéro de téléphone de récupération vous appartiennent et sont à jour", "La validation en deux étapes est activée", "Vous avez une clé d’accès sur un appareil que personne d’autre n’utilise", "Vos codes de secours sont sur papier, et ne sont pas gardés avec votre téléphone"]} />

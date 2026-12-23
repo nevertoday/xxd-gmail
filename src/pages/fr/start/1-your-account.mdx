@@ -1,0 +1,95 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 1
+checked: "2026-12-22"
+tldr: Ouvrez la page de création de compte de Google elle-même, choisissez un compte personnel et prenez un nom que vous pourrez garder.
+description: "Leçon 1 : créez un compte Google avec une adresse Gmail sur la page de Google elle-même et apprenez à quoi sert ce compte."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Beaucoup de gens ont une adresse Gmail que quelqu’un d’autre a créée pour eux : un vendeur, un enfant, un ami. Puis un jour, Google pose une question à laquelle seule cette personne peut répondre. Cette leçon vous permet d’avoir un compte que vous avez créé vous-même, avec vos propres informations.
+
+Préparez ceci :
+
+- votre propre téléphone portable
+- une autre adresse e-mail que vous pouvez ouvrir, si vous en avez une
+- un stylo et du papier
+
+## D’abord, deux noms pour deux choses
+
+Google le dit clairement : un compte Gmail et un compte Google sont deux choses distinctes. Le <Term k="google-account" text="compte Google" /> est le compte auquel vous vous connectez. Gmail est un service que vous pouvez utiliser avec ce compte.
+
+Quand vous créez une adresse Gmail, vous obtenez les deux en même temps. C’est pour cela que les gens les confondent.
+
+<Fig id="one-account" />
+
+## Créer le compte
+
+1. Si vous avez déjà ouvert une session avec un compte Google sur cet appareil, déconnectez-vous d’abord.
+2. Tapez vous-même `accounts.google.com` dans le navigateur. Ne partez pas d’un lien dans un message ou une publicité.
+3. Sélectionnez **Créer un compte**, puis **Pour mon usage personnel**.
+4. Entrez votre nom, votre date de naissance et les autres informations demandées. Donnez vos vraies informations. Google indique que des informations exactes aident à garder le compte en sécurité.
+5. Choisissez votre adresse. Prenez une adresse que Google suggère, ou créez la vôtre.
+6. Choisissez un mot de passe et suivez les étapes jusqu’à la fin.
+
+Il se peut que Google vous demande de confirmer un numéro de téléphone en cours de route. C’est normal. Si votre numéro est refusé, lisez [Que faire quand un numéro de téléphone est refusé](/fr/howto/phone-verify-fails/).
+
+## Choisir une adresse que vous pouvez dire à voix haute
+
+Vous donnerez cette adresse à une banque, à un médecin et à une école. Gardez-la courte et sobre. Votre nom avec un nombre convient très bien.
+
+- Elle comporte de 6 à 30 caractères : des lettres, des chiffres et des points.
+- Les points ne comptent pas. `yourname@gmail.com` et `your.name@gmail.com` sont la même adresse, et les deux vous parviennent.
+- Si un nom est refusé, il se peut qu’il soit déjà utilisé, trop proche d’un nom existant, ou qu’il ait été supprimé par quelqu’un dans le passé. Choisissez-en un autre.
+
+<Callout type="warn">
+Ne mettez ni votre année de naissance ni votre numéro de téléphone dans l’adresse. Toutes les personnes à qui vous écrivez le verront.
+</Callout>
+
+## Choisir un mot de passe que vous n’utilisez nulle part ailleurs
+
+Si vous utilisez le même mot de passe à deux endroits, une fuite dans une petite boutique ouvre aussi vos e-mails. Donnez-lui au moins 12 caractères. Quelques mots qui n’ont de sens que pour vous sont plus faciles à retenir qu’un mélange au hasard.
+
+Vous pouvez le noter. Gardez le papier dans un endroit fermé à clé, pas sur le bureau.
+
+## Voir le résultat
+
+Ouvrez `mail.google.com`. Sélectionnez ensuite votre photo ou votre initiale en haut à droite.
+
+<Callout type="ok">
+Votre boîte de réception et votre nouvelle adresse se terminant par `@gmail.com` à côté de votre nom. Cette adresse est l’adresse e-mail de votre compte Google.
+</Callout>
+
+<Quiz
+  q="Vous supprimez l’application Gmail de votre téléphone. Qu’arrive-t-il à votre compte Google ?"
+  options={["Il est supprimé aussi", "Rien. Le compte est toujours là", "Il est bloqué jusqu’à ce que vous réinstalliez l’application"]}
+  answer={2}
+  why="L’application n’est qu’une fenêtre sur vos e-mails. Le compte est chez Google. Vous pouvez l’ouvrir depuis n’importe quel navigateur."
+/>
+
+## Si vous bloquez
+
+<Q q="J’ai déjà une adresse Gmail. Ai-je besoin d’une nouvelle adresse ?">
+
+Non, si vous pouvez vous y connecter vous-même et que vous avez défini le mot de passe. Utilisez ce compte pour les trois leçons. Si quelqu’un d’autre l’a créé, changez d’abord le mot de passe et vérifiez les informations de récupération à la leçon 2.
+
+</Q>
+
+<Q q="Puis-je utiliser une adresse qui n’est pas une adresse Gmail ?">
+
+Oui. Vous pouvez créer un compte Google avec une adresse e-mail que vous avez déjà. Vous avez alors un compte Google sans Gmail. Pour ces leçons, choisissez une adresse Gmail.
+
+</Q>
+
+<Q q="Quel âge dois-je avoir ?">
+
+Dans la plupart des pays, 13 ans. Dans certains, c’est plus élevé. Google tient [une liste par pays](https://support.google.com/accounts/answer/1350409). Pour un enfant plus jeune, un parent peut créer un compte avec Family Link.
+
+</Q>
+
+<Checkpoint id="lesson-1" items={["Vous pouvez ouvrir votre boîte de réception sur <code>mail.google.com</code>", "Vous avez choisi le mot de passe vous-même et vous ne l’utilisez nulle part ailleurs", "Vous pouvez expliquer la différence entre Gmail et un compte Google"]} />

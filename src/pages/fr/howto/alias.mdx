@@ -1,0 +1,62 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: alias
+checked: "2026-12-22"
+for: toute personne qui s’inscrit sur des boutiques, à des newsletters et à des offres d’essai
+tldr: Ajoutez un signe plus et un mot avant l’@. Les messages vous parviennent quand même, et un filtre peut les trier.
+description: Utilisez des adresses avec un signe plus dans Gmail pour trier vos inscriptions, voir d’où viennent les messages indésirables et savoir ce qu’elles ne peuvent pas faire.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quand vous donnez la même adresse à cinquante sites et que des publicités commencent à arriver, vous ne pouvez pas savoir lequel l’a transmise. Donnez à chacun une adresse légèrement différente, et le message lui-même vous le dit.
+
+## Comment ça fonctionne
+
+Gmail ignore un signe plus et tout ce qui suit, jusqu’à l’@.
+
+<Fig id="alias-parts" />
+
+Si votre adresse est `yourname@gmail.com`, les messages envoyés à `yourname+shop@gmail.com` et à `yourname+shopping@gmail.com` vous parviennent aussi. Vous n’avez pas besoin de créer ces adresses. Tapez-en simplement une dans le formulaire.
+
+## Trier les messages
+
+1. Dans Gmail sur un ordinateur, ouvrez les options de recherche dans la barre de recherche.
+2. Dans le champ **À**, saisissez l’adresse complète avec le signe plus.
+3. Cliquez sur **Créer un filtre**.
+4. Choisissez un <Term k="label" text="libellé" />, ou faites en sorte que les messages ignorent la boîte de réception. Cliquez ensuite sur **Créer un filtre**.
+
+<Callout type="ok">
+Commandez quelque chose, ou demandez à recevoir une newsletter. Les messages arrivent avec le libellé déjà appliqué.
+</Callout>
+
+Si de la publicité envoyée par des inconnus arrive à `yourname+shop@gmail.com`, vous savez d’où ils ont eu cette adresse. Un autre filtre envoie dans la corbeille tout ce qui est destiné à cette adresse.
+
+## Ce que ça ne peut pas faire
+
+- <strong>Cette adresse ne vous cache pas.</strong> N’importe qui peut retirer la partie avec le signe plus et voir votre vraie adresse.
+- <strong>Certains sites la refusent.</strong> Leurs formulaires n’acceptent pas de signe plus.
+- <strong>Ce n’est pas un deuxième compte.</strong> Tout arrive dans la même boîte de réception, avec le même mot de passe.
+
+<Callout type="warn">
+Notez quelle adresse vous avez utilisée pour les sites qui comptent. Quand vous les appellerez, ils vous demanderont exactement celle-là. Pour votre banque, utilisez votre adresse de base.
+</Callout>
+
+## Questions fréquentes
+
+<Q q="Puis-je aussi utiliser des points pour cela ?">
+
+Les messages avec des points en plus vous parviennent aussi. Mais un mot comme « shop » est beaucoup plus facile à reconnaître et à filtrer.
+
+</Q>
+
+<Q q="Puis-je envoyer des e-mails depuis une adresse avec un signe plus ?">
+
+Gmail peut envoyer des e-mails depuis d’autres adresses qui vous appartiennent. Vous les ajoutez dans **Paramètres**, puis **Afficher tous les paramètres**, puis **Comptes et importation**, sous « Envoyer des e-mails en tant que ».
+
+</Q>
+
+<Checkpoint id="alias" items={["Vous avez utilisé une adresse avec un signe plus pour une inscription", "Un filtre applique un libellé à ces messages", "Votre banque a toujours votre adresse de base"]} />
