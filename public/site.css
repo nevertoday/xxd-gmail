@@ -259,6 +259,9 @@
   /* 第一节是回目录的链接：手机上不让它被挤成「How-t」；链接自己不裁切，基线才和后面两节对齐 */
   .xxd-breadcrumbs > li:first-child { flex: none; max-width: none; }
   .xxd-breadcrumbs > li > a { overflow: visible; }
+  /* 后两节一样地收缩：系数加起来不到 1 时，浏览器只收回一部分，长标题会冲出屏幕、没有省略号 */
+  .xxd-breadcrumbs > li:not(:first-child) { flex-shrink: 1; }
+  .xxd-breadcrumbs > li:not(:first-child):last-child { max-width: none; }
   a.xxd-badge { text-decoration: none; color: inherit; }
   /* 一句话长的标签（适合什么情况）放不下就折行，不裁掉 */
   .step-head__meta .xxd-badge { max-width: 100%; height: auto; min-height: 20px; padding-block: 2px; line-height: 16px; white-space: normal; overflow: visible; }
