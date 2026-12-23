@@ -6,9 +6,9 @@ export const SITE = {
   domain: "gmail.xiaoxiaodong.ai",
   /** 本地预览端口。package.json 的 dev、preview 要一致 */
   port: 4551,
-  /** 以后开源用的仓库地址。REPO_PUBLIC 是 false 时，整站不出现它，提问入口是作者的 X（见 docs/MAINTAINING.md「以后开源的时候」） */
+  /** 公开仓库的地址。repoPublic 是 false 时，整站不出现它，提问入口只有作者的 X（见 docs/MAINTAINING.md「公开仓库」） */
   repo: "https://github.com/nevertoday/xxd-gmail",
-  repoPublic: false,
+  repoPublic: true,
   author: "https://x.com/xiaoxiaodong",
   /** 全站资料核对到哪一天（页脚、Wiki 和常见问题页尾）。单篇的日期写在各篇 frontmatter 的 checked */
   checked: "2026-12-22",

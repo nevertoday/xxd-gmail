@@ -52,7 +52,7 @@ Gmail 新手站，写给不懂技术、只会收发邮件的人。**非官方**�
 
 ## 发布
 
-域名 `gmail.xiaoxiaodong.ai`，Cloudflare Workers 静态资源，Worker 叫 `xxd-gmail-site`。还没有发布过。每次都要站长同意：
+域名 `gmail.xiaoxiaodong.ai`，Cloudflare Workers 静态资源，Worker 叫 `xxd-gmail-site`。2026-12-22 第一次发布。每次都要站长同意：
 
 1. `git status` 干净，`npm ci`。
 2. `node scripts/l10n.mjs export`、`npm run og`，有改动先提交。
@@ -62,8 +62,10 @@ Gmail 新手站，写给不懂技术、只会收发邮件的人。**非官方**�
 6. 看线上每种语言的首页、一篇内页、打错的地址、`/sitemap.xml`。
 7. 出了问题：`npx wrangler rollback --name xxd-gmail-site`。
 
-## 以后开源的时候
+## 公开仓库
 
-`src/data/site.js` 的 `repoPublic` 改成 `true`，页脚、顶栏、提问入口的仓库链接一起出现。改之前查一遍历史里没有密钥和个人信息。
+仓库是公开的：<https://github.com/nevertoday/xxd-gmail>。推送之前看一遍要推的提交，不能有密钥、邮箱、本机路径和内部说明。
+
+`src/data/site.js` 的 `repoPublic` 管页脚、顶栏、提问入口的仓库链接：`true` 一起出现，`false` 整站都不出现。
 
 不要加预取（speculation rules、`rel=prefetch`）：Cloudflare 对 Worker 托管的站会拒绝。
