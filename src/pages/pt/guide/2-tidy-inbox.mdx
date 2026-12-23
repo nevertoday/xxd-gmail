@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 2
+checked: "2026-12-22"
+need: um computador. Os filtros são feitos lá
+tldr: Cancele a inscrição do que você não lê, bloqueie o que não para de chegar e deixe um filtro colocar um marcador nas mensagens que importam.
+description: Pare de receber boletins por e-mail, bloqueie remetentes e use marcadores e filtros no Gmail para encontrar facilmente as mensagens importantes.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Uma caixa de entrada cheia não é só feia. A mensagem do banco também está lá dentro, embaixo de quarenta ofertas. Quando você para de ler com atenção, deixa passar a verdadeira ou acredita em uma falsa.
+
+Faça estas quatro coisas em ordem. Cada uma deixa a próxima menor.
+
+## 1. Pare de receber boletins por e-mail
+
+O Gmail pode mostrar todas as suas inscrições ativas de e-mail em um só lugar.
+
+1. No computador, abra o Gmail.
+2. À esquerda, clique em **Mais** e depois em **Gerenciar inscrições**.
+3. Ao lado de quem envia mensagens que você não lê mais, clique em **Cancelar inscrição**.
+
+O Gmail pede para quem envia tirar você da lista. Isso pode levar alguns dias. Até lá, as novas mensagens dessa lista vão para o Spam. Em alguns casos, você precisa terminar o pedido no site de quem envia.
+
+<Callout type="warn">
+Cancele a inscrição apenas de quem você conhece. Se uma mensagem parecer falsa, não toque em nenhum link dela, nem em “cancelar inscrição”. Denuncie como spam.
+</Callout>
+
+## 2. Bloqueie quem não para de enviar
+
+Abra uma das mensagens. No canto superior direito, clique nos três pontinhos ao lado de Responder e depois em **Bloquear**. Todas as futuras mensagens desse endereço vão para o Spam.
+
+Bloquear não é a mesma coisa que cancelar a inscrição. Você continua na lista de quem envia. Você só não vê as mensagens na sua caixa de entrada.
+
+## 3. Crie alguns marcadores
+
+Um <Term k="label" text="marcador" /> é um nome que você coloca nas mensagens. Não é uma pasta: uma mensagem pode ter dois marcadores e ainda continuar na sua caixa de entrada.
+
+1. No Gmail, no computador, encontre **Marcadores** à esquerda. Ao lado, clique em **Criar novo marcador**.
+2. Digite um nome, por exemplo, Faturas.
+3. Clique em **Criar**.
+
+Comece com três: Faturas, Família, Viagens. Com vinte marcadores, você vai parar de usar.
+
+<Callout type="warn">
+Quando você apaga uma mensagem, ela some de todos os marcadores e da caixa de entrada. Um marcador não é uma segunda cópia.
+</Callout>
+
+## 4. Deixe um filtro fazer o trabalho
+
+Um <Term k="filter" text="filtro" /> olha as mensagens novas e faz o que você mandou.
+
+<Fig id="sorting" />
+
+1. Marque a caixa ao lado de uma mensagem, por exemplo, a sua conta de luz.
+2. Na parte de cima, clique nos três pontinhos e depois em **Filtrar mensagens assim**.
+3. Confira o que o filtro procura. Normalmente, é o endereço do remetente.
+4. Clique em **Criar filtro**.
+5. Escolha o que deve acontecer: aplicar o marcador Faturas. Depois, clique em **Criar filtro** de novo.
+
+Você pode alterar ou excluir filtros depois. Clique em **Configurações**, depois em **Ver todas as configurações** e, em seguida, em **Filtros e endereços bloqueados**.
+
+<Callout type="ok">
+A próxima fatura já chega com o marcador dela. Clique no marcador à esquerda e você vê todas as faturas juntas.
+</Callout>
+
+Tenha cuidado com filtros que excluem ou encaminham mensagens. Um filtro continua funcionando muito tempo depois que você esqueceu dele. Se alguma mensagem sumir, olhe os seus filtros primeiro.
+
+## Se a caixa de e-mail estiver cheia
+
+As mensagens param de chegar quando o seu armazenamento está cheio. Veja [Liberar espaço quando o armazenamento estiver cheio](/pt/howto/storage-full/).
+
+<Quiz
+  q="Você bloqueou uma loja. Ainda está na lista de e-mails dela?"
+  options={["Não. Bloquear tira você da lista", "Sim. As mensagens continuam chegando, mas vão para o Spam"]}
+  answer={2}
+  why="Bloquear acontece na sua caixa de e-mail. Apenas cancelar a inscrição pede para quem envia parar."
+/>
+
+<Checkpoint id="guide-2" items={["Você cancelou a inscrição de pelo menos cinco remetentes", "Você tem dois ou três marcadores, não vinte", "Um filtro coloca um marcador nas mensagens que importam", "Você sabe onde fica a lista dos seus filtros"]} />

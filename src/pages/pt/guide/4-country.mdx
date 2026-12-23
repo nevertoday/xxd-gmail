@@ -1,0 +1,87 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 4
+checked: "2026-12-22"
+tldr: O Google vincula sua conta a um país pelo lugar onde você a usa. Isso não tem nada a ver com o país no Google Play.
+description: O que o país de uma Conta do Google decide, como ver o seu, como pedir uma alteração e por que o Google Play é separado.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+As pessoas mudam esse país porque um app não aparece na loja, e nada acontece. Elas mudaram a coisa errada. Existem dois países, e eles têm funções diferentes.
+
+<Fig id="two-countries" />
+
+## O que o país da sua conta decide
+
+O Google vincula cada conta a um país ou a uma região nos seus Termos de Serviço. Esse país decide três coisas:
+
+- qual empresa do Google presta o serviço e lida com os seus dados
+- qual versão dos termos se aplica a você
+- quais regras locais o Google segue para você
+
+Por exemplo, as pessoas no Espaço Econômico Europeu e na Suíça são atendidas pela Google Ireland Limited. Para o restante do mundo, é a Google LLC, nos Estados Unidos.
+
+## Como o Google escolhe esse país
+
+Você não escolhe esse país no formulário de criação da conta.
+
+- <strong>Para uma conta nova</strong>, é o lugar onde você criou a conta.
+- <strong>Depois do primeiro ano</strong>, é o lugar onde você costuma usar o Google. Isso quer dizer onde você passou mais tempo no último ano.
+
+Uma viagem de férias ou a trabalho normalmente não muda esse país. Se você se mudar, ele pode levar cerca de um ano para mudar sozinho.
+
+## Veja o seu país
+
+1. Faça login na sua Conta do Google.
+2. Abra `policies.google.com/terms`.
+3. Procure **Versão específica** perto do topo.
+
+<Callout type="ok">
+O nome de um país. Se você estiver com a conta desconectada, vai ver o país em que está nesse momento, então faça login primeiro.
+</Callout>
+
+## Peça uma alteração
+
+Se o país estiver errado, você pode enviar um pedido ao Google. O Google lista motivos comuns para o país estar errado: você mora e trabalha em lados opostos de uma fronteira, ou usa uma VPN que esconde onde você está.
+
+1. Acesse a [página do Google sobre regiões](https://policies.google.com/faq).
+2. Encontre a pergunta sobre por que sua conta está associada a uma região.
+3. Siga o link que está lá para pedir uma alteração. Você precisa fazer login.
+
+<Callout type="warn">
+O formulário em si só abre depois que você faz login, então ele não foi conferido para este guia. Esta página não pode dizer o que ele pede nem quanto tempo leva uma resposta. O Google chama isso de pedido, então não conte com um sim.
+</Callout>
+
+Informe o lugar onde você mora de verdade. Não use uma VPN para parecer que você mora em outro lugar. Esse é um dos motivos que o próprio Google dá para o país estar errado.
+
+## Se você veio aqui por causa de um app
+
+Então o que você procura é o <strong>país do Google Play</strong>. Ele tem regras próprias:
+
+- Você precisa estar no novo país e ter uma forma de pagamento de lá.
+- Você tem que esperar pelo menos 90 dias entre uma alteração e outra. Em alguns casos, existem mais limites.
+- O dinheiro que sobrar no seu saldo do Play fica no país antigo.
+- Quem faz parte de um grupo família do Google não pode mudar esse país.
+
+O Google explica isso em [Como mudar o país do Google Play](https://support.google.com/googleplay/answer/7431675).
+
+## Perguntas que as pessoas fazem
+
+<Q q="Eu me mudei no mês passado. Preciso fazer alguma coisa?">
+
+Para o país da conta, não. Ele pode acompanhar a mudança sozinho em cerca de um ano. Se você quiser antes, envie o pedido. Mais urgente é o seu número de telefone: leia [Antes de trocar de celular ou de número](/pt/guide/5-new-phone/).
+
+</Q>
+
+<Quiz
+  q="Você se mudou para outro país e um app não aparece na loja. Qual país importa?"
+  options={["O país da Conta do Google", "O país do Google Play", "O idioma do celular"]}
+  answer={2}
+  why="A loja segue o país do Play. O país da conta tem a ver com os termos e com qual empresa do Google atende você."
+/>
+
+<Checkpoint id="guide-4" items={["Você consegue dizer o que cada um dos dois países decide", "Você já viu a versão específica dos seus termos", "Você sabe que um pedido pode ser recusado"]} />

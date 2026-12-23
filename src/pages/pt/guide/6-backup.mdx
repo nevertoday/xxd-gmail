@@ -1,0 +1,89 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 6
+checked: "2026-12-22"
+tldr: Baixe uma cópia com o Google Takeout e informe ao Gerenciador de Contas Inativas quem deve receber o quê.
+description: Faça sua própria cópia dos seus dados do Google, mantenha a conta ativa e decida o que acontece com ela se você não puder mais usá-la.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Seus e-mails e fotos estão no Google, e em nenhum outro lugar. Se você perder a conta, não há uma segunda cópia. E, se algo acontecer com você, sua família não consegue simplesmente fazer login: o Google não entrega senhas, nem mesmo nessa situação.
+
+<Fig id="later" />
+
+## 1. Faça sua própria cópia
+
+O Google Takeout empacota seus dados em arquivos que você pode baixar.
+
+1. Acesse `takeout.google.com` e faça login.
+2. Todos os serviços que guardam seus dados estão selecionados. Desmarque os que você não precisa. Para começar, mantenha seus e-mails, seus contatos e suas fotos.
+3. Selecione **Próxima etapa**.
+4. Escolha como receber a cópia. **Enviar link de download por e-mail** é a opção mais simples.
+5. Selecione **Criar exportação**.
+6. Aguarde o e-mail. Isso pode levar minutos ou dias, dependendo de quanta coisa você tem.
+7. Baixe os arquivos para o seu próprio computador ou para um HD externo.
+
+<Callout type="ok">
+São um ou mais arquivos ZIP. Abra o arquivo chamado archive_browser.html para ver o que há dentro.
+</Callout>
+
+Três coisas para saber:
+
+- O link funciona por cerca de 7 dias. Depois disso, você pede uma nova exportação.
+- Uma exportação é uma cópia. Nada é apagado da sua conta.
+- Se você salvar no Google Drive, ela usa o seu espaço e continua dentro da conta que você quer proteger.
+
+<Callout type="warn">
+Esses arquivos guardam todos os seus e-mails e podem ser lidos por qualquer pessoa que os abrir. Não baixe esses arquivos em um computador compartilhado. Guarde o HD externo onde você guarda documentos importantes.
+</Callout>
+
+Você também pode escolher **Exportações programadas**: uma a cada 2 meses durante um ano. Lembre-se de baixar cada uma.
+
+## 2. Mantenha a conta ativa
+
+O Google pode excluir uma conta pessoal que ninguém usa há dois anos, com tudo o que está nela. Ler um e-mail com a sessão aberta conta como uso. Se você tem uma segunda conta que quase não abre, leia [Manter uma conta que você quase não usa](/pt/howto/inactive/).
+
+## 3. Decida o que acontece depois
+
+O Gerenciador de Contas Inativas é a ferramenta do Google para o dia em que você parar de usar a conta, por qualquer motivo.
+
+1. Acesse `myaccount.google.com/inactive`.
+2. Escolha quanto tempo o Google deve esperar antes de agir.
+3. Escolha até 10 pessoas que devem ser avisadas.
+4. Para cada pessoa, escolha se ela recebe apenas uma mensagem ou também parte dos seus dados. Você pode dar coisas diferentes para pessoas diferentes.
+5. Adicione um número de celular para cada pessoa que for receber dados. O Google usa esse número para confirmar que é a pessoa certa quem está baixando.
+
+Essas pessoas não ficam sabendo de nada enquanto você faz a configuração. Elas só recebem uma mensagem quando o plano começa. Por isso, avise por conta própria, ou elas podem achar que essa mensagem é falsa.
+
+O Google também diz que esse plano não cancela as próprias regras dele sobre contas inativas e cheias.
+
+## Sem um plano
+
+Familiares podem enviar um pedido ao Google após um falecimento. O Google analisa cada um com cuidado. Em alguns casos, ele fecha a conta ou entrega parte do conteúdo. Ele nunca entrega senhas. É demorado, em um momento em que ninguém quer mais formulários.
+
+## Perguntas que as pessoas fazem
+
+<Q q="Devo deixar minha senha em um envelope lacrado?">
+
+Essa decisão é sua, mas tem um ponto fraco. Com a verificação em duas etapas ativada, a senha sozinha não basta, e os códigos podem estar desatualizados. O plano na sua conta continua funcionando quando a sua senha muda.
+
+</Q>
+
+<Q q="Com que frequência devo fazer uma cópia?">
+
+Pergunte-se quanto você suportaria perder. Para a maioria das pessoas, duas vezes por ano é um bom começo. Faça isso junto com a verificação de segurança em [Configurações de segurança, uma por uma](/pt/guide/3-security/).
+
+</Q>
+
+<Quiz
+  q="Você exportou tudo para o Google Drive. Isso é uma cópia de segurança caso você perca a conta?"
+  options={["Sim, porque está na nuvem", "Não. Se a conta ficar fechada para você, esse Drive também fica"]}
+  answer={2}
+  why="Uma cópia de segurança tem que ficar em um lugar que o problema não alcança. Baixe a cópia ou envie para outro serviço."
+/>
+
+<Checkpoint id="guide-6" items={["Você tem uma exportação no seu próprio computador ou em um HD externo, e já a abriu", "Você tem um plano no Gerenciador de Contas Inativas, ou decidiu que não quer um", "As pessoas incluídas no plano sabem disso"]} />

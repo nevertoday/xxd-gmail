@@ -1,0 +1,109 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 2
+checked: "2026-12-22"
+tldr: Adicione um e-mail de recuperação e um telefone de recuperação, ative a verificação em duas etapas, crie uma chave de acesso e imprima seus códigos de backup.
+description: "Lição 2: configure tudo o que mantém uma pessoa desconhecida fora da sua Conta do Google e permite que você volte a entrar."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Neste momento, apenas uma senha abre a sua conta. Se uma pessoa desconhecida descobrir essa senha, ela entra. Se você esquecer, pode ficar sem acesso. Esta lição resolve as duas coisas, e só funciona com antecedência: <mark>você não consegue adicionar dados de recuperação enquanto estiver sem acesso à conta.</mark>
+
+<Fig id="ways-in" />
+
+Faça isso em um computador ou celular que seja seu. Todas as cinco configurações estão em uma única página.
+
+## Abra a página certa
+
+1. Acesse `myaccount.google.com`.
+2. Selecione **Segurança e login**.
+3. Encontre a parte chamada **Como você faz login no Google**.
+
+O Google pode pedir sua senha novamente. Isso é normal nesta página.
+
+## 1. Adicione um e-mail de recuperação
+
+Selecione **E-mail de recuperação** e digite outro endereço seu. Use um que você abra com frequência, e não o próprio endereço do Gmail.
+
+Se você não tiver outro endereço, pergunte-se quem poderia ajudar você em um dia difícil. O Passo 5 abaixo também tem uma resposta para isso.
+
+## 2. Adicione um telefone de recuperação
+
+Selecione **Telefone de recuperação** e digite o seu próprio número de celular. Ele deveria receber mensagens de texto, pertencer só a você e ficar com você.
+
+<Callout type="warn">
+Não digite aqui o número de uma pessoa amiga, de uma loja ou de quem emprega você. Quem estiver com esse celular pode receber os seus códigos.
+</Callout>
+
+## 3. Ative a verificação em duas etapas
+
+Selecione **Ativar a verificação em duas etapas** e siga os passos. A partir de agora, apenas a senha não basta. O Google pede uma segunda confirmação, por exemplo uma <Term k="google-prompt" text="solicitação do Google" /> no seu celular.
+
+Isso vem com duas regras:
+
+- Se uma solicitação aparecer e você não estiver fazendo login, toque em **Não**.
+- Nunca leia um código para ninguém. O Google diz que não vai ligar para você para conferir um código.
+
+## 4. Crie uma chave de acesso
+
+Uma <Term k="passkey" text="chave de acesso" /> permite que você faça login com sua impressão digital, seu rosto ou seu bloqueio de tela. Você não consegue digitar isso em uma página falsa, porque não há nada para digitar.
+
+1. No seu próprio celular ou computador, acesse `myaccount.google.com/signinoptions/passkeys`.
+2. Selecione **Criar uma chave de acesso** e desbloqueie o dispositivo quando ele pedir.
+
+<Callout type="no">
+Nunca crie uma chave de acesso em um dispositivo compartilhado. Qualquer pessoa que consiga desbloquear esse dispositivo passa a poder abrir a sua conta, mesmo depois que você sair.
+</Callout>
+
+## 5. Imprima seus códigos de backup
+
+Os <Term k="backup-codes" text="códigos de backup" /> servem para o dia em que você ficar sem o celular. Cada um funciona uma só vez.
+
+1. Em **Como você faz login no Google**, selecione **Verificação em duas etapas**.
+2. Em **Códigos de backup**, selecione **Continuar** e depois **Receber códigos de backup**.
+3. Selecione **Imprimir** ou copie os códigos à mão.
+4. Coloque o papel onde você guarda seu passaporte. Não na capinha do celular, e não apenas como uma foto no celular.
+
+<Callout type="ok">
+Uma folha com 10 códigos, de 8 dígitos cada. Se você criar um novo conjunto alguma vez, a folha antiga para de funcionar. Jogue essa folha fora.
+</Callout>
+
+Se você também tiver alguém em quem confie totalmente, adicione essa pessoa como <Term k="recovery-contact" text="contato de recuperação" />. Essa pessoa pode confirmar que é você. Ela não consegue abrir a sua conta nem ver os seus e-mails.
+
+## Parte disso leva uma semana
+
+Novos dados de recuperação e novos métodos de login podem levar até 7 dias antes que o Google confie neles. Isso protege você: quem roubar a sua conta e trocar o seu número de telefone não consegue usar esse número na hora. Isso também significa que configurar isso a caminho do aeroporto já é tarde demais.
+
+<Quiz
+  q="Alguém liga e diz: “Aqui é do Google. Leia para mim o código que acabamos de enviar para você.” O que você faz?"
+  options={["Ler o código, porque quem ligou sabia meu nome", "Pedir primeiro o número de identificação dessa pessoa na empresa", "Desligar e não ler o código para ninguém"]}
+  answer={3}
+  why="O Google não liga para você para conferir um código. Quem ligou está tentando fazer login como você e precisa desse código para terminar."
+/>
+
+## Se você não conseguir avançar
+
+<Q q="Não consigo encontrar uma dessas configurações.">
+
+O Google diz que nem toda opção está disponível em todas as regiões, em todas as contas ou em todos os dispositivos. Configure as que você tiver. Se o seu endereço for do trabalho ou da escola, quem administra decide.
+
+</Q>
+
+<Q q="Ainda preciso da minha senha depois de criar uma chave de acesso?">
+
+Sim. A chave de acesso é adicionada ao lado da senha. Ela não remove sua senha nem qualquer outro método. Você ainda pode escolher fazer login com a senha.
+
+</Q>
+
+<Q q="Também deveria usar um app autenticador?">
+
+Você pode. Um app como o Google Authenticator gera códigos sem internet nem sinal de celular, o que ajuda quando você viaja. É um extra. Faça os cinco passos primeiro.
+
+</Q>
+
+<Checkpoint id="lesson-2" items={["O e-mail de recuperação e o telefone de recuperação são seus e estão atualizados", "A verificação em duas etapas está ativada", "Você tem uma chave de acesso em um dispositivo que só você usa", "Seus códigos de backup estão em papel, e não guardados com o celular"]} />

@@ -1,0 +1,82 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: other-inbox
+checked: "2026-12-22"
+for: quem lê uma caixa de e-mail do Yahoo, do Outlook ou de outro provedor dentro do Gmail no navegador
+tldr: O Gmail na web para de buscar e-mails de outros provedores em janeiro de 2027. Configure o encaminhamento no outro provedor ou use o app do Gmail.
+description: O que termina em janeiro de 2027 com o Gmailify e o POP, o que não é afetado e como continuar recebendo e-mails do seu outro endereço.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Talvez você não receba uma mensagem de erro. Os e-mails do seu outro endereço simplesmente param de aparecer no Gmail, e você pode achar que ninguém está escrevendo.
+
+## O que termina
+
+Em janeiro de 2027, o Google remove duas coisas do Gmail:
+
+- <strong>“Verificar o e-mail de outras contas”.</strong> O Gmail na web buscava e-mails de outro provedor para você. O nome técnico é POP.
+- <strong>Gmailify.</strong> Ele dava alguns recursos do Gmail a uma caixa de e-mail de outro provedor, como proteção contra spam.
+
+Já não é possível fazer novas configurações. As existentes funcionam até o fim.
+
+## O que não muda
+
+- As mensagens que já foram buscadas continuam no Gmail.
+- “Enviar e-mail como” continua funcionando. Você pode seguir enviando e-mails pelo seu outro endereço.
+- Outros apps de e-mail, como Outlook, Apple Mail ou Thunderbird, ainda conseguem abrir o seu Gmail.
+- O app do Gmail no Android, iPhone e iPad ainda consegue mostrar sua outra caixa de e-mail.
+- A importação de e-mails antigos feita uma só vez continua disponível.
+
+O Google tinha planejado encerrar o “Enviar e-mail como” para outros provedores também. Em dezembro de 2026, o Google mudou esse plano. Artigos mais antigos ainda podem dizer o contrário.
+
+## Isso afeta você?
+
+1. Abra o Gmail em um computador.
+2. Clique em **Configurações** e depois em **Ver todas as configurações**.
+3. Abra **Contas e importação**.
+4. Olhe em **Verificar o e-mail de outras contas**.
+
+Se houver algum endereço listado ali, você precisa agir. Se estiver vazio, não precisa fazer nada.
+
+## Escolha o que fazer em vez disso
+
+<Fig id="other-inbox" />
+
+<strong>Você quer tudo em uma só caixa de entrada.</strong> Configure o encaminhamento no outro provedor. Procure por “Encaminhamento” nas configurações dele e digite o seu endereço do Gmail.
+
+<strong>Você lê principalmente no celular.</strong> Adicione a outra caixa de e-mail ao app do Gmail: toque na sua foto no canto superior direito e depois em **Adicionar outra conta**. Você pode ver todos os e-mails juntos em **Todas as Caixas de entrada**.
+
+<strong>Você não se importa de usar dois lugares.</strong> Abra o site ou o app do outro provedor.
+
+Com o encaminhamento, as duas caixas de e-mail não sabem uma da outra. Se você apagar uma mensagem no Gmail, ela continua na outra. Por isso, dê uma olhada lá de vez em quando, senão ela vai encher.
+
+<Callout type="ok">
+Escreva para o seu outro endereço usando o celular de uma pessoa amiga ou outra conta. A mensagem aparece onde você agora espera.
+</Callout>
+
+## Perguntas que as pessoas fazem
+
+<Q q="Meu próprio endereço do Gmail é afetado?">
+
+Não. Os e-mails para o seu endereço @gmail.com chegam como antes. Isso vale apenas para e-mails de outros provedores.
+
+</Q>
+
+<Q q="Meu provedor não oferece encaminhamento.">
+
+Então, adicione essa caixa de e-mail ao app do Gmail no seu celular. Em um computador, use o próprio site do provedor ou um programa de e-mail.
+
+</Q>
+
+<Quiz
+  q="Você lê seus e-mails do Yahoo no app do Gmail no seu celular. O que acontece em janeiro de 2027?"
+  options={["Para de funcionar", "Continua funcionando", "Você precisa criar um novo endereço do Yahoo"]}
+  answer={2}
+  why="O fim vale para o Gmail em um navegador da web. O app se conecta de outro jeito, e o Google diz que isso continua. Recursos especiais do Gmailify, como a proteção contra spam do Gmail, não se aplicam mais a essa caixa de e-mail."
+/>
+
+<Checkpoint id="other-inbox" items={["Você olhou em “Verificar o e-mail de outras contas”", "Você escolheu uma das três maneiras", "Uma mensagem de teste para o seu outro endereço chegou até você"]} />

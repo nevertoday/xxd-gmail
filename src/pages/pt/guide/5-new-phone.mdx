@@ -1,0 +1,63 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 5
+checked: "2026-12-22"
+tldr: Configure o celular novo ou o número novo enquanto o antigo ainda funciona, espere uma semana e só depois abra mão do antigo.
+description: A ordem segura para trocar de celular ou de número de telefone e não ficar sem acesso à sua Conta do Google.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+A história de sempre é assim. Alguém vende o celular antigo, coloca um chip novo no aparelho novo e abre o Gmail. O Google envia o código para o número antigo. Esse número agora não pertence a ninguém, ou pertence a uma pessoa desconhecida.
+
+É só a ordem que está errada. <mark>O antigo fica por último.</mark>
+
+<Fig id="new-phone" />
+
+## Você troca de celular e mantém o número
+
+1. <strong>Encontre seus <Term k="backup-codes" text="códigos de backup" />.</strong> Se não encontrar, crie um novo conjunto agora.
+2. <strong>Faça login no celular novo</strong> enquanto o antigo ainda estiver ao seu lado. Uma <Term k="google-prompt" text="solicitação do Google" /> pode aparecer no antigo. Toque em **Sim**.
+3. <strong>Transfira seu app autenticador</strong>, se você usar um. Confira no celular novo se ele mostra os códigos antes de apagar o antigo.
+4. <strong>Crie uma <Term k="passkey" text="chave de acesso" /> no celular novo.</strong> Pode levar até 7 dias para você conseguir fazer login com ela.
+5. <strong>Faça um teste.</strong> Em um computador, abra uma janela anônima e faça login com a ajuda do celular novo.
+6. <strong>Saia da conta no celular antigo.</strong> Acesse `google.com/devices`, escolha o celular antigo e selecione **Sair**. Se ele aparecer mais de uma vez, saia em cada uma delas.
+7. <strong>Apague o celular antigo</strong>, depois venda ou dê para alguém.
+
+## Você troca de número
+
+Comece enquanto o chip antigo ainda funciona. Seu número pode estar salvo em vários lugares, e mudar em um não muda nos outros:
+
+1. <strong>Telefone de recuperação.</strong> Em **Segurança e login**, selecione **Telefone de recuperação** e edite o número.
+2. <strong>Verificação em duas etapas.</strong> Na mesma página, abra essa opção e troque o número lá também.
+3. <strong>Informações pessoais.</strong> Selecione **Telefone** e veja quais outros serviços do Google usam o número antigo.
+4. <strong>Outras empresas.</strong> Seu banco, seu app de mensagens e as lojas onde você compra também têm o número antigo. O Google não consegue mudar o número lá.
+
+<Callout type="warn">
+O Google pode precisar de até 7 dias para confiar em um número novo. Durante essa semana, ele ainda pode enviar códigos para o número antigo. Mantenha o chip antigo funcionando por pelo menos uma ou duas semanas.
+</Callout>
+
+Se você tiver uma chave de acesso ou uma chave de segurança em que o Google já confie, pode ser que você consiga diminuir a espera. Acesse `myaccount.google.com/security`, abra o novo método e procure **Aprovar**.
+
+## Você vai para o exterior
+
+- Seu número vai receber mensagens de texto lá? Pergunte à sua empresa de telefonia.
+- As solicitações do Google precisam de internet no celular. Os códigos de backup não precisam de nada.
+- Leve os códigos com você, mas não na mesma bolsa que o celular.
+- Fazer login de um lugar novo pode gerar perguntas extras. Continue com a sessão aberta no celular que você levar.
+
+## O celular antigo já não está com você
+
+Então leia [Fazer login quando você perde o celular](/pt/howto/lost-2sv-phone/).
+
+<Quiz
+  q="Seu chip novo chega hoje. Quando você deveria cancelar o antigo?"
+  options={["Hoje, para não pagar duas vezes", "Depois de mudar o número em todos os lugares, testar e esperar uma ou duas semanas"]}
+  answer={2}
+  why="O Google pode enviar códigos para o número antigo por até 7 dias depois de uma mudança. Duas semanas de um chip antigo custam menos do que uma conta perdida."
+/>
+
+<Checkpoint id="guide-5" items={["Você fez login com o celular novo antes de abrir mão do antigo", "O número foi alterado em Telefone de recuperação e em Verificação em duas etapas", "O celular antigo não aparece mais com a sessão aberta", "Você sabe onde estão seus códigos de backup"]} />

@@ -1,0 +1,109 @@
+{
+  "brand": {
+    "name": "Gmail para iniciantes · não oficial",
+    "desc": "Um guia não oficial do Gmail para iniciantes: crie sua própria conta, proteja-a bem, volte à conta quando algo der errado e mantenha a caixa de entrada organizada.",
+    "searchPh": "Pesquisar tarefas, termos, perguntas…",
+    "foot": "Este é um site não oficial. Ele não é feito, aprovado nem apoiado pelo Google. Gmail e Google são marcas registradas da Google LLC. O que este site diz foi conferido nas páginas de ajuda públicas do Google em {date}. Se houver diferença entre os dois, {help} é que está certa.",
+    "footHelp": "a própria ajuda do Google"
+  },
+  "officials": {
+    "help": [
+      "Ajuda do Gmail",
+      "Respostas do próprio Google sobre o Gmail"
+    ],
+    "account": [
+      "Ajuda da Conta do Google",
+      "Login, senhas, recuperação, segurança"
+    ],
+    "security": [
+      "Página de segurança da sua conta",
+      "Abre a sua própria Conta do Google; você faz login lá"
+    ],
+    "recovery": [
+      "Recuperação de conta",
+      "Formulário do próprio Google para voltar à conta"
+    ]
+  },
+  "home": {
+    "h1": "Tenha seu próprio Gmail, proteja sua conta e sempre encontre um jeito de voltar a ela",
+    "lead": [
+      "Sua senha do Gmail abre muito mais do que seus e-mails. ",
+      "Configure agora as formas de voltar à conta, enquanto você ainda consegue fazer login",
+      ". Este site mostra como fazer isso, um pequeno passo de cada vez."
+    ],
+    "cta": "Comece pela lição 1",
+    "ctaMore": "Estou com um problema agora",
+    "note": "Este é um site não oficial. Ele nunca pede para você fazer login e nunca precisa da sua senha ou de um código.",
+    "painH": "Isso parece com você?",
+    "PAIN": [
+      "Você tem um endereço do Gmail porque um celular ou um app pediu, e você nunca olhou as configurações dele.",
+      "Você não tem certeza se “Gmail” e “Conta do Google” são a mesma coisa.",
+      "Você está prestes a trocar de celular ou de número, e se pergunta o que vai parar de funcionar.",
+      "Um e-mail diz que sua conta vai ser encerrada hoje, e você não sabe dizer se ele é verdadeiro."
+    ],
+    "painEnd": "Você não precisa entender de tecnologia para resolver isso. Você precisa de cerca de uma hora, uma única vez, e da ordem certa.",
+    "lessonsH": "Três lições, uma conta",
+    "lessonsP": "Faça na ordem. Todas as três usam a mesma conta: você cria, protege e depois testa a proteção.",
+    "lessonsLabel": "Três lições",
+    "lessonDone": "Concluída",
+    "lessonsAllDone": "Todas as três lições estão concluídas. A partir daqui, consulte os assuntos quando precisar.",
+    "laterH": "Quando você precisar de mais",
+    "laterP": "O guia completo explica cada parte em ordem. Cada guia prático resolve um problema. A wiki explica uma palavra de cada vez.",
+    "laterGuide": "Guia completo",
+    "laterHowto": "Guias práticos",
+    "laterWiki": "Wiki",
+    "fitH": "É para você?",
+    "yesH": "Sim, se",
+    "noH": "Não é aqui, se",
+    "YES": [
+      "você usa o Gmail só para ler e enviar e-mails, e nunca abriu as configurações de segurança",
+      "você quer criar seu primeiro endereço do Gmail",
+      "você ajuda mãe ou pai, filho ou filha, ou uma pessoa amiga com a conta"
+    ],
+    "NO": [
+      "seu endereço vem de uma empresa ou escola: lá, a pessoa que administra define as regras, então pergunte a ela primeiro",
+      "você quer gerenciar uma lista de e-mails ou enviar e-mails de marketing",
+      "você quer que alguém recupere uma conta para você: só a própria página de recuperação do Google consegue fazer isso"
+    ],
+    "officialH": "Onde ficam as páginas oficiais",
+    "officialP": "Este site explica. O Google decide. Para ver a regra atual, vá sempre à fonte:"
+  },
+  "faq": {
+    "h": "Perguntas frequentes",
+    "p": [
+      "Respostas curtas para as perguntas que as pessoas mais fazem. Não encontrou a sua? ",
+      "Pergunte para mim",
+      ", ou aperte ",
+      " para pesquisar em todo o site."
+    ]
+  },
+  "wiki": {
+    "like": "Pense nisso assim",
+    "here": "Na sua conta"
+  },
+  "askHelp": {
+    "summary": "Travou? Copie isso e peça ajuda",
+    "lead": "Envie isso para alguém em quem você confia ou cole em um assistente de IA. Esse texto diz em qual página você está e o que você já fez. Nunca inclua uma senha, um código ou um código de backup. Ninguém que estiver ajudando você precisa disso.",
+    "title": "Copie esta mensagem",
+    "checks": "Quando esta página estiver concluída, cada um destes pontos deve ser verdadeiro:",
+    "prompt": "Estou seguindo um guia do Gmail para iniciantes e travei. Por favor, explique com palavras simples, um passo de cada vez.\nA página é “{title}”: {url}\nO que deve ficar pronto nesta página: {tldr}\nPrimeiro, me pergunte o que estou vendo na minha tela. Use as próprias páginas de ajuda do Google (support.google.com) para os nomes dos botões e as regras. Não me peça senhas nem códigos, e não me mande para nenhum serviço de recuperação pago."
+  },
+  "contact": {
+    "h": "Dúvidas e sugestões",
+    "p": "Algo aqui não ficou claro, está desatualizado ou está faltando? Me avise. Eu posso corrigir este site. Eu não consigo ver, abrir nem recuperar a Conta do Google de ninguém.",
+    "faq": [
+      "Antes de perguntar, dê uma olhada nas ",
+      "Perguntas frequentes",
+      ". Sua resposta pode estar lá."
+    ],
+    "btnX": "Pergunte para mim no X",
+    "btnGh": "Pergunte no GitHub",
+    "x": "Quem escreveu este site está no X",
+    "privacy": "Nunca publique sua senha, códigos, número de telefone ou endereço de e-mail completo. Cubra esses dados nas capturas de tela também."
+  },
+  "og": {
+    "l1": "Tenha seu próprio Gmail,",
+    "l2": "e garanta que ele continue seu",
+    "sub": "Três lições curtas, em palavras simples"
+  }
+}

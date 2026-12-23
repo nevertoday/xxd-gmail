@@ -1,0 +1,70 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: third-party
+checked: "2026-12-22"
+for: quem já clicou em “Fazer Login com o Google” ou “Permitir”
+tldr: Abra a página dos seus apps vinculados e remova o que você não usa ou não conhece.
+description: Veja quais apps e sites estão conectados à sua Conta do Google, o que cada tipo de vínculo significa e como remover um deles com segurança.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Três anos atrás, você testou um app que organiza seus e-mails. Você apagou o app do celular no mesmo dia. Mas a permissão continua lá, e pode ser que o app ainda consiga ler seus e-mails. Apagar um app não desfaz o que você permitiu.
+
+## Abra a lista
+
+Acesse `myaccount.google.com/linkedapps`.
+
+Você vai encontrar diferentes tipos de vínculo:
+
+| Tipo | O que significa |
+| --- | --- |
+| Fazer Login com o Google | O site sabe seu nome, seu e-mail e sua foto. Você usa o Google para fazer login lá |
+| Acesso à sua Conta do Google | O app pode usar alguns dos seus dados, por exemplo, sua agenda ou seus e-mails |
+| Conta vinculada | O Google tem algum acesso à sua conta em outra empresa |
+
+O segundo tipo merece mais atenção.
+
+## Remova o acesso
+
+1. Selecione **Acesso à sua Conta do Google**.
+2. Selecione um app e, depois, **Ver detalhes**. Leia o que ele pode acessar.
+3. Se você não precisar dele, selecione **Remover acesso** e confirme.
+
+Percorra a lista de cima a baixo. Para cada <Term k="linked-app" text="app vinculado" />, pergunte: eu uso esse app, sei quem faz e ele precisa disso?
+
+<Callout type="warn">
+Remover o acesso não apaga o que o app já copiou. Se isso for importante, escreva para a empresa e peça para ela apagar seus dados.
+</Callout>
+
+## Antes de remover “Fazer Login com o Google”
+
+Se você remover esse vínculo, o Google para de fazer login para você naquele site. Sua conta e seus dados continuam lá, mas pode ser que você não consiga mais entrar.
+
+Então, primeiro abra o site e procure nas configurações dele uma forma de adicionar uma senha. Teste a senha. Depois, selecione **Parar de usar o recurso Fazer Login com o Google**.
+
+<Callout type="ok">
+Uma lista curta. Você conhece todos os nomes que estão nela.
+</Callout>
+
+## Da próxima vez que um app pedir
+
+Leia a página antes de selecionar **Permitir**. Um app de lanterna não precisa dos seus e-mails. Se ele pedir mais do que precisa, não permita e procure outro app.
+
+## Perguntas que as pessoas fazem
+
+<Q q="Um app faz mau uso dos meus dados. O que posso fazer?">
+
+Primeiro, remova o acesso dele. Na página de detalhes do app, também há **Denunciar app**.
+
+</Q>
+
+<Q q="“Fazer Login com o Google” é perigoso?">
+
+É prático, e o site não recebe sua senha do Google. O preço é que você depende de uma só conta. Se você perder essa conta, também perde a forma de entrar nesses sites.
+
+</Q>
+
+<Checkpoint id="third-party" items={["Você olhou todos os apps que têm acesso à sua conta", "Você removeu os que não usa ou não conhece", "Antes de remover um vínculo de login, você garantiu que consegue entrar de outra forma"]} />

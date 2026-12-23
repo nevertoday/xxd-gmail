@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 3
+checked: "2026-12-22"
+tldr: Percorra a página de segurança de cima a baixo uma vez e faça a verificação de segurança no final.
+description: O que cada configuração da página de segurança da Conta do Google faz, quais ativar primeiro e o que conferir duas vezes por ano.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Muita gente abre a página de segurança pela primeira vez depois que algo ruim aconteceu. Em pânico, cada palavra ali parece assustadora. Passe pela página uma vez em um dia tranquilo e você vai saber o que é normal.
+
+Se você já fez [Proteja sua conta e adicione formas de voltar a ela](/pt/start/2-lock-it/), a maior parte do trabalho já ficou para trás. Aqui você aprende para que serve cada parte.
+
+Abra `myaccount.google.com` e selecione **Segurança e login**.
+
+## Como você faz login no Google
+
+| Configuração | Para que serve |
+| --- | --- |
+| Senha | A primeira confirmação. Longa e que não é usada em nenhum outro lugar |
+| Verificação em duas etapas | Pede uma segunda confirmação depois da senha |
+| Chaves de acesso e de segurança | Fazer login desbloqueando o seu próprio dispositivo |
+| Telefone de recuperação | O Google pode enviar um código ou um aviso para você |
+| E-mail de recuperação | O Google pode entrar em contato com você quando você estiver sem acesso ao Gmail |
+| Contatos de recuperação | Pessoas que podem confirmar que é você |
+
+Talvez você não veja todas essas opções. O Google diz que algumas dependem da sua região, da sua conta ou do seu dispositivo.
+
+## Nem todas as segundas etapas são igualmente fortes
+
+Qualquer segunda etapa é melhor do que nenhuma. Mas elas não são iguais:
+
+- <strong>Mais forte: uma chave de acesso ou uma chave de segurança física.</strong> Uma página falsa não consegue roubá-la.
+- <strong>Boa: uma <Term k="google-prompt" text="solicitação do Google" /> no seu celular.</strong> Ela mostra o dispositivo e o local de quem está fazendo login. Leia antes de tocar.
+- <strong>Mais fraca: um código por SMS ou ligação.</strong> O Google diz que esses códigos podem ser atacados pelo seu número de telefone. Use se você não tiver nada melhor.
+- <strong>Para emergências: <Term k="backup-codes" text="códigos de backup" /> no papel.</strong>
+
+Tenha duas opções que não dependam do mesmo celular.
+
+## Ocorrências de segurança recentes
+
+Esta lista mostra logins e alterações, como um novo telefone de recuperação. Para cada item, pergunte: fui eu? Se não foi você, selecione **Não fui eu** e siga os passos.
+
+## Seus dispositivos
+
+Aqui você vê onde sua conta está conectada, ou esteve conectada nas últimas semanas. Um celular pode aparecer várias vezes. Isso é normal, porque cada navegador ou app conta como uma <Term k="session" text="sessão" /> própria. Veja mais em [Ver quem entrou na sua conta](/pt/howto/who-signed-in/).
+
+## Apps e sites de outras empresas
+
+Cada <Term k="linked-app" text="app vinculado" /> é uma porta a mais. Feche as que você não usa. Veja mais em [Remover apps que podem acessar sua conta](/pt/howto/third-party/).
+
+## Termine com a verificação de segurança
+
+Acesse `myaccount.google.com/security-checkup`. O Google confere suas configurações e diz o que corrigir. A cor indica a gravidade:
+
+- azul é uma dica
+- amarelo é importante
+- vermelho é urgente
+- um escudo verde significa que não é preciso fazer nada agora
+
+<Callout type="tip">
+Marque uma data na sua agenda duas vezes por ano, por exemplo, em janeiro e em julho. Faça três perguntas: o número de telefone ainda é meu, ainda consigo abrir o e-mail de recuperação e onde estão os meus códigos de backup?
+</Callout>
+
+## Se você vir um aviso
+
+O Google pode desativar um método de login que pareça suspeito e avisar você. Depois, você tem 30 dias para dizer que foi você quem adicionou esse método. Depois disso, ele é removido. Por isso, leia esses avisos, mas não use o link da mensagem. Abra `myaccount.google.com` por conta própria.
+
+Se alguma coisa aqui não for sua, vá direto para [Recuperar uma conta em que outra pessoa entrou](/pt/howto/hacked/).
+
+<Quiz
+  q="Sua única segunda etapa é uma solicitação do Google no seu celular. O que você deveria adicionar primeiro?"
+  options={["Um código por SMS para o mesmo celular", "Códigos de backup no papel", "Uma senha mais longa"]}
+  answer={2}
+  why="Um código por SMS precisa do mesmo celular. Quando você perde o celular, os dois somem. O papel está em outro lugar."
+/>
+
+<Checkpoint id="guide-3" items={["Você tem duas segundas etapas que não dependem do mesmo celular", "Você conhece cada dispositivo da lista", "A verificação de segurança não mostra nada em amarelo nem em vermelho", "A próxima verificação está na sua agenda"]} />

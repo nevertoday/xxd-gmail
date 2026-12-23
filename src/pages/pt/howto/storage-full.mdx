@@ -1,0 +1,80 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: storage-full
+checked: "2026-12-22"
+for: quem vê “armazenamento cheio” ou está com o e-mail parado
+tldr: Esvazie a Lixeira e o Spam primeiro. Depois, procure anexos grandes, vídeos e cópias de segurança do celular.
+description: Por que o Gmail para de funcionar quando o armazenamento do Google está cheio, como liberar espaço rápido sem perder o que importa e como manter esse espaço livre.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quando seu armazenamento está cheio, o Gmail não fica apenas lento. Você não consegue enviar mensagens, e as mensagens para você voltam para quem enviou. O convite ou a fatura nunca chega até você.
+
+## O problema pode não ser o seu e-mail
+
+O Gmail, o Drive e o Fotos compartilham o mesmo espaço. As cópias de segurança do celular também contam e, no Android, as do WhatsApp também. Por isso, alguns vídeos longos podem fazer seu e-mail parar.
+
+Acesse `one.google.com/storage/management` para ver quanto espaço você tem e o que está usando esse espaço.
+
+## Libere um pouco de espaço agora
+
+1. No Gmail pelo computador, abra a **Lixeira** à esquerda. Clique em **Esvaziar lixeira agora**.
+2. Abra **Spam**. Clique em **Excluir todas as mensagens de spam agora**.
+3. Esvazie também a lixeira do Drive e do Fotos, se você usar esses serviços.
+
+O que está na Lixeira continua ocupando espaço até ser apagado de vez. Dê uma olhada antes de esvaziar.
+
+<Callout type="warn">
+Depois disso, você não consegue recuperar esses itens. Se você não tiver certeza sobre algo, baixe antes.
+</Callout>
+
+## Encontre os itens grandes
+
+Digite uma destas buscas na caixa de pesquisa do Gmail:
+
+| Busca | O que encontra |
+| --- | --- |
+| `has:attachment larger:10M` | mensagens com anexos grandes |
+| `older_than:2y has:attachment` | mensagens com anexos, com mais de dois anos |
+
+Apague o que você não precisa e esvazie a Lixeira de novo.
+
+No Drive, selecione **Armazenamento** à esquerda. Os arquivos aparecem listados com os maiores primeiro. No Fotos, procure vídeos longos e capturas de tela.
+
+No Android, as cópias de segurança do WhatsApp podem ser grandes. No WhatsApp, desative **Incluir vídeos** nas configurações de cópia de segurança das conversas. Mude isso primeiro. Se você só apagar a cópia de segurança, a próxima vai ficar do mesmo tamanho.
+
+<Callout type="ok">
+O número na página de armazenamento diminui. O Google diz que isso pode levar de 48 a 72 horas depois que você apaga muitos arquivos de uma vez.
+</Callout>
+
+## Se você deixar o armazenamento cheio
+
+Se você ficar acima do limite por dois anos, o Google pode excluir seu conteúdo no Gmail, no Drive e no Fotos. O Google diz que vai avisar você pelo menos três meses antes. Essas mensagens vão para uma conta que talvez você não esteja lendo, então não espere por elas.
+
+Você também pode comprar mais espaço. Os preços variam conforme o país e mudam, então confira em `one.google.com`. Faça uma limpeza primeiro. Pode ser que você perceba que não precisa de mais espaço.
+
+## Perguntas que as pessoas fazem
+
+<Q q="As mensagens que voltaram se perderam?">
+
+Para você, sim. Quem enviou recebeu um aviso de que a mensagem não chegou. Peça que enviem de novo o que for importante.
+
+</Q>
+
+<Q q="Fiz uma limpeza, e o espaço encheu de novo na mesma hora.">
+
+Então algo ainda está sendo salvo automaticamente como cópia de segurança, normalmente fotos ou vídeos do celular. Confira as configurações de cópia de segurança antes de apagar mais coisas. O Google explica as regras em [sua página sobre armazenamento](https://support.google.com/googleone/answer/9312312).
+
+</Q>
+
+<Quiz
+  q="Você apagou 500 e-mails grandes, e o armazenamento continua cheio. O que você provavelmente esqueceu?"
+  options={["Reiniciar o celular", "Esvaziar a Lixeira", "Mudar a senha"]}
+  answer={2}
+  why="Os e-mails apagados vão para a Lixeira e continuam ocupando espaço lá. Depois de esvaziar, dê um tempo para o Google fazer a contagem de novo."
+/>
+
+<Checkpoint id="storage-full" items={["A Lixeira e o Spam estão vazios", "Você sabe o que ocupa mais espaço", "Os e-mails voltaram a chegar. Você testou escrevendo para o seu próprio e-mail"]} />

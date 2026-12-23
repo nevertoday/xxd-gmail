@@ -1,0 +1,106 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: change-address
+checked: "2026-12-22"
+for: quem escolheu um endereço há anos e se arrepende
+tldr: Algumas contas agora podem mudar para um novo endereço @gmail.com e manter tudo. Procure essa opção antes de fazer planos.
+description: As regras atuais do Google para mudar um endereço que termina em @gmail.com, o que continua igual, o que pode parar de funcionar e o que fazer se você não tiver essa opção.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Muitas páginas na internet dizem que um endereço terminado em @gmail.com nunca pode ser mudado. A página de ajuda do Google agora descreve como fazer isso. Mas nem toda conta tem essa opção, e algumas coisas podem parar de funcionar no caminho.
+
+## Você tem essa opção?
+
+1. No computador, acesse `myaccount.google.com/google-account-email` e faça login.
+2. Selecione **Informações pessoais**, depois **E-mail** e depois **E-mail da Conta do Google**.
+3. Procure **Mudar e-mail da Conta do Google**.
+
+Se essa opção não aparecer, o Google diz que talvez isso não seja possível para a sua conta. A página de ajuda não cita nenhum jeito de pedir isso. Nesse caso, vá para “Se você não tiver essa opção” abaixo.
+
+Se o seu endereço vier do trabalho ou da escola, só quem administra as contas pode mudá-lo.
+
+## O que a mudança faz
+
+- Seu novo endereço passa a ser o principal. O antigo continua na conta como um <Term k="alternate-email" text="e-mail alternativo" />.
+- As mensagens enviadas para os dois endereços chegam na mesma caixa de entrada.
+- Você pode fazer login com qualquer um dos dois.
+- Suas mensagens, fotos e arquivos continuam na conta.
+- Nenhuma outra pessoa jamais poderá ficar com o seu endereço antigo.
+
+## Os limites
+
+- Depois de uma mudança, você não pode criar outro endereço @gmail.com novo por 12 meses.
+- Você pode fazer isso três vezes no total. Assim, uma conta pode ter no máximo quatro endereços desse tipo.
+- Você pode voltar para o endereço antigo a qualquer momento.
+- Você não pode excluir o endereço novo depois.
+
+Por isso, escolha o novo nome como se fosse o último.
+
+## Antes de apertar o botão
+
+O Google cita algumas coisas que podem causar problemas:
+
+- <strong>Sites em que você usa “Fazer Login com o Google”.</strong> Alguns podem não reconhecer você. Adicione uma senha lá antes, se o site permitir.
+- <strong>Um Chromebook.</strong> Copie primeiro os arquivos salvos nele. Você vai ter que remover a sua conta dele e adicioná-la novamente.
+- <strong>Área de trabalho remota do Chrome.</strong> Você tem que configurar as conexões novamente.
+- <strong>Configurações em alguns apps.</strong> Elas podem voltar a ficar como estavam no começo.
+- <strong>Cartões no Google Pay.</strong> Talvez você tenha que adicioná-los novamente.
+
+O Google também recomenda fazer uma cópia de segurança. A página [Faça uma cópia de segurança e planeje o futuro](/pt/guide/6-backup/) mostra como fazer isso.
+
+## Faça a mudança
+
+1. Selecione **Mudar e-mail da Conta do Google**.
+2. Digite o novo nome. Ele não pode ser um nome que alguém usa ou usou no passado.
+3. Selecione **Mudar e-mail**, depois **Sim, mudar o e-mail** e siga as etapas.
+
+<Callout type="ok">
+Sua conta mostra o novo endereço. O antigo aparece listado como um e-mail alternativo.
+</Callout>
+
+Alguns efeitos estranhos somem depois de algumas horas. Se algo importante continuar sem funcionar, você pode voltar para o endereço antigo.
+
+O endereço antigo ainda vai aparecer em alguns lugares, por exemplo, em eventos da agenda criados antes da mudança.
+
+## Se você não tiver essa opção
+
+Você pode criar uma segunda conta com um endereço melhor e fazer a mudança passo a passo:
+
+1. Crie a conta: [Crie sua própria conta](/pt/start/1-your-account/).
+2. No Gmail antigo, encaminhe as mensagens novas para o endereço novo. A página [Trazer seus e-mails antigos para o Gmail](/pt/howto/move-mail/) explica isso.
+3. Mude o endereço primeiro no seu banco, no consultório médico e em outros lugares importantes.
+4. Mantenha a conta antiga. Faça login de vez em quando para que ela continue ativa.
+
+Se apenas o seu <strong>nome</strong> estiver errado, você não precisa de nada disso. O nome que as pessoas veem pode ser mudado na sua conta, sem um novo endereço.
+
+<Callout type="no">
+Não exclua a conta antiga para “liberar” o endereço. Ninguém pode registrar um endereço excluído para uma conta nova, e isso inclui você.
+</Callout>
+
+## Perguntas que as pessoas fazem
+
+<Q q="Posso adicionar ou remover um ponto no meu endereço?">
+
+Você não precisa. As mensagens chegam até você com ou sem pontos. A forma como o endereço é mostrado na sua conta não pode ser mudada desse jeito.
+
+</Q>
+
+<Q q="Todo mundo precisa saber o meu endereço novo?">
+
+Não. O antigo continua funcionando. Avise as pessoas quando for melhor para você.
+
+</Q>
+
+<Quiz
+  q="Você mudou o seu endereço no mês passado e já não gostou do novo. O que você pode fazer agora?"
+  options={["Criar um terceiro endereço hoje", "Voltar para o endereço antigo", "Excluir o endereço novo"]}
+  answer={2}
+  why="Você pode voltar a qualquer momento. Para criar outro endereço novo, tem que esperar 12 meses, e um endereço novo não pode ser excluído."
+/>
+
+<Checkpoint id="change-address" items={["Você sabe se a sua conta tem essa opção", "Você sabe em quais sites faz login com o Google", "Se você fez a mudança, as mensagens enviadas para os dois endereços chegam"]} />

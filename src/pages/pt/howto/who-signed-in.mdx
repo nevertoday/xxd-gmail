@@ -1,0 +1,65 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: who-signed-in
+checked: "2026-12-22"
+for: quem se pergunta se outra pessoa está lendo seus e-mails
+tldr: Veja a lista dos seus dispositivos e Detalhes no canto inferior direito do Gmail. Saia da conta no que não for seu.
+description: Como ler a lista de dispositivos e o histórico de login da sua Conta do Google sem se assustar com registros normais.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quem lê seus e-mails nem sempre deixa rastro na caixa de entrada. Mas a conta guarda uma lista. Há dois lugares para olhar, e os dois também mostram coisas inofensivas que parecem estranhas.
+
+## A lista de dispositivos
+
+1. Acesse `google.com/devices`.
+2. Veja cada registro: qual dispositivo, qual lugar, qual horário.
+3. Selecione um registro para ver mais.
+
+Você vê onde está com a sessão aberta agora e onde esteve nas últimas semanas.
+
+## O histórico de login no Gmail
+
+1. Abra o Gmail em um computador.
+2. Role para baixo. No canto inferior direito, clique em **Detalhes**.
+
+Uma página se abre com os últimos 10 endereços IP e as localizações aproximadas que usaram sua caixa de e-mail. Ela também mostra como os e-mails foram lidos: em um navegador, em um celular ou por meio de outro app de e-mail.
+
+## Estranho, mas costuma ser normal
+
+- <strong>O mesmo celular três vezes.</strong> Cada navegador ou app pode ter a própria <Term k="session" text="sessão" />.
+- <strong>Uma cidade próxima, não a sua.</strong> O lugar é apenas aproximado. Para um celular, pode ser a localização da sua empresa de telefonia.
+- <strong>Um horário em que você estava dormindo.</strong> Os apps buscam e-mails sozinhos.
+- <strong>Um dispositivo que você redefiniu no mês passado.</strong> Ele pode continuar na lista por um tempo.
+
+## Não é normal
+
+- um tipo de dispositivo que você nunca teve
+- um país onde você não esteve, quando você não usa VPN
+- um app de e-mail que você nunca configurou
+
+<Callout type="tip">
+Não tem certeza? Saia da conta nesse registro. Se era seu, é só fazer login de novo. Isso leva um minuto.
+</Callout>
+
+## Sair da conta em um dispositivo
+
+Selecione o dispositivo na lista e depois **Sair**. Se o mesmo nome de dispositivo aparecer várias vezes, saia de todos eles.
+
+Se você encontrou mesmo uma pessoa desconhecida, não pare por aqui. Mude sua senha e continue com [Recuperar uma conta em que outra pessoa entrou](/pt/howto/hacked/).
+
+<Callout type="ok">
+Você consegue dizer de quem é cada registro.
+</Callout>
+
+<Quiz
+  q="Seu próprio celular aparece duas vezes na lista. O que isso significa?"
+  options={["Alguém copiou seu celular", "Muito provavelmente, dois apps ou navegadores estão com a sessão aberta nele", "Sua conta foi invadida"]}
+  answer={2}
+  why="A lista conta sessões, não apenas dispositivos. Veja os detalhes e saia daquela de que você não tem certeza."
+/>
+
+<Checkpoint id="who-signed-in" items={["Você olhou a lista de dispositivos e Detalhes no Gmail", "Você saiu da conta em todos os dispositivos que não usa mais", "Nada na lista é um mistério"]} />

@@ -1,0 +1,182 @@
+{
+  "lessons": {
+    "1-your-account": {
+      "title": "Crie sua própria conta",
+      "minutes": "Cerca de 15 minutos",
+      "sum": "Você tem seu próprio endereço do Gmail e sabe a qual conta ele pertence."
+    },
+    "2-lock-it": {
+      "title": "Proteja sua conta e adicione formas de voltar a ela",
+      "minutes": "Cerca de 10 minutos",
+      "sum": "Uma senha roubada não basta mais para entrar, e você tem formas de voltar à conta que não precisam do seu celular."
+    },
+    "3-lost-phone": {
+      "title": "Treine o que fazer se perder o celular",
+      "minutes": "Cerca de 15 minutos",
+      "sum": "Você fez login uma vez sem o celular e tem uma lista curta para o dia em que isso acontecer de verdade."
+    }
+  },
+  "steps": {
+    "0-what-it-holds": {
+      "title": "O que sua conta guarda",
+      "minutes": "Cerca de 6 minutos",
+      "sum": "Você consegue dizer o que uma Conta do Google abre e por que perdê-la é pior do que perder seus e-mails."
+    },
+    "1-sign-up": {
+      "title": "Criação da conta e verificação do número de telefone",
+      "minutes": "Cerca de 10 minutos",
+      "sum": "Você sabe para que serve cada pergunta do formulário para criar a conta e o que fazer quando um número de telefone é recusado."
+    },
+    "2-tidy-inbox": {
+      "title": "Organize sua caixa de entrada",
+      "minutes": "Cerca de 20 minutos",
+      "sum": "Boletins por e-mail que você não lê param de chegar, e as mensagens que importam ganham um marcador próprio sozinhas."
+    },
+    "3-security": {
+      "title": "Configurações de segurança, uma por uma",
+      "minutes": "Cerca de 15 minutos",
+      "sum": "Você viu cada configuração de segurança uma vez e sabe o que ela protege."
+    },
+    "4-country": {
+      "title": "O país da sua conta",
+      "minutes": "Cerca de 8 minutos",
+      "sum": "Você consegue ver a qual país sua conta pertence e sabe como pedir uma mudança."
+    },
+    "5-new-phone": {
+      "title": "Antes de trocar de celular ou de número",
+      "minutes": "Cerca de 12 minutos",
+      "sum": "Você muda para um celular ou número novo sem perder sua forma de entrar."
+    },
+    "6-backup": {
+      "title": "Faça uma cópia de segurança e planeje o futuro",
+      "minutes": "Cerca de 12 minutos",
+      "sum": "Você tem sua própria cópia dos seus e-mails e decidiu quem fica com o quê se você parar de usar a conta."
+    }
+  },
+  "howtoGroups": {
+    "signin": "Entrar na conta",
+    "safety": "Manter outras pessoas de fora",
+    "address": "Seu endereço",
+    "mail": "E-mail no dia a dia"
+  },
+  "howto": {
+    "phone-verify-fails": {
+      "title": "O que fazer quando um número de telefone é recusado",
+      "sum": "Você sabe o que a mensagem significa e o que pode fazer em seguida."
+    },
+    "forgot-password": {
+      "title": "Voltar à conta depois de esquecer a senha",
+      "sum": "Você preenche o formulário de recuperação do Google do jeito que dá a você a melhor chance."
+    },
+    "lost-2sv-phone": {
+      "title": "Fazer login quando você perde o celular",
+      "sum": "Você entra usando outro método e depois tira o acesso do celular perdido."
+    },
+    "hacked": {
+      "title": "Recuperar uma conta em que outra pessoa entrou",
+      "sum": "Você fecha todas as formas de entrar que a outra pessoa pode ter deixado abertas."
+    },
+    "who-signed-in": {
+      "title": "Ver quem entrou na sua conta",
+      "sum": "Você consegue diferenciar seus próprios dispositivos dos de alguém que você não conhece e sair da conta em um dispositivo."
+    },
+    "third-party": {
+      "title": "Remover apps que podem acessar sua conta",
+      "sum": "Só os apps que você ainda usa têm acesso."
+    },
+    "phishing": {
+      "title": "Identificar um e-mail falso",
+      "sum": "Você confere quatro coisas antes de acreditar em uma mensagem."
+    },
+    "bought-accounts": {
+      "title": "Por que uma conta comprada não é sua",
+      "sum": "Você sabe o que pode dar errado com uma conta comprada e o que fazer se você já usa uma."
+    },
+    "change-address": {
+      "title": "Mudar seu endereço @gmail.com",
+      "sum": "Você sabe se sua conta pode fazer isso, o que muda e o que continua igual."
+    },
+    "alias": {
+      "title": "Usar um endereço diferente para cada cadastro",
+      "sum": "Você consegue ver quem repassou seu endereço e filtrar essas mensagens de uma vez só."
+    },
+    "inactive": {
+      "title": "Manter uma conta que você quase não usa",
+      "sum": "A conta é considerada ativa, e o Google consegue falar com você caso ela deixe de ser."
+    },
+    "hide-addresses": {
+      "title": "Enviar e-mail para várias pessoas sem mostrar os endereços delas",
+      "sum": "Todo mundo recebe a mensagem, e ninguém vê quem mais recebeu."
+    },
+    "storage-full": {
+      "title": "Liberar espaço quando o armazenamento estiver cheio",
+      "sum": "Os e-mails voltam a chegar, e você sabe o que estava ocupando o espaço."
+    },
+    "move-mail": {
+      "title": "Trazer seus e-mails antigos para o Gmail",
+      "sum": "Suas mensagens antigas ficam no Gmail, e as novas passam a chegar lá também."
+    },
+    "other-inbox": {
+      "title": "Continuar lendo outra caixa de e-mail depois de janeiro de 2027",
+      "sum": "Os e-mails do seu outro endereço continuam chegando para você depois que o Gmail parar de buscá-los."
+    }
+  },
+  "glossary": {
+    "google-account": {
+      "label": "Conta do Google",
+      "tip": "A conta que você usa para fazer login no Google. O Gmail é um dos serviços dentro dela."
+    },
+    "recovery-email": {
+      "label": "e-mail de recuperação",
+      "tip": "Outro endereço de e-mail seu. O Google usa esse endereço para falar com você quando você não consegue fazer login."
+    },
+    "recovery-phone": {
+      "label": "telefone de recuperação",
+      "tip": "Seu próprio número de celular. O Google pode enviar um código para ele quando você fica sem acesso à conta."
+    },
+    "recovery-contact": {
+      "label": "contato de recuperação",
+      "tip": "Uma pessoa de sua confiança que pode confirmar que é realmente você. Essa pessoa não consegue abrir sua conta."
+    },
+    "two-step": {
+      "label": "verificação em duas etapas",
+      "tip": "Depois da senha, o Google pede uma segunda confirmação, como um toque no seu celular."
+    },
+    "passkey": {
+      "label": "chave de acesso",
+      "tip": "Uma forma de fazer login com sua impressão digital, seu rosto ou seu bloqueio de tela em vez de uma senha."
+    },
+    "backup-codes": {
+      "label": "códigos de backup",
+      "tip": "Um conjunto de códigos de uso único que você guarda no papel. Cada um funciona uma vez, sem o seu celular."
+    },
+    "google-prompt": {
+      "label": "solicitação do Google",
+      "tip": "Uma mensagem no seu celular que pergunta se é você quem está fazendo login. Você toca em Sim ou Não."
+    },
+    "alternate-email": {
+      "label": "e-mail alternativo",
+      "tip": "Outro endereço da mesma conta que você também pode usar para fazer login."
+    },
+    "label": {
+      "label": "marcador",
+      "tip": "Um nome que você coloca nas mensagens para encontrá-las juntas. Uma mensagem pode ter vários."
+    },
+    "filter": {
+      "label": "filtro",
+      "tip": "Uma regra que o Gmail aplica às novas mensagens para você."
+    },
+    "phishing": {
+      "label": "phishing",
+      "tip": "Uma mensagem ou página que finge ser alguém em quem você confia, para roubar seus dados."
+    },
+    "linked-app": {
+      "label": "app vinculado",
+      "tip": "Um app ou site de outra empresa que está conectado à sua Conta do Google."
+    },
+    "session": {
+      "label": "sessão",
+      "tip": "Um período em que você fica com login feito, em um navegador ou app. Um dispositivo pode ter várias."
+    }
+  }
+}

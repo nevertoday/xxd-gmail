@@ -1,0 +1,54 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 0
+checked: "2026-12-22"
+tldr: Uma conta abre muitas coisas. Proteja a conta, não só o e-mail.
+description: O que uma Conta do Google abre, o que acontece quando você a perde e como ver o que a sua conta guarda.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+As pessoas dizem: “Eu só tenho alguns e-mails antigos lá”. Depois perdem a conta, e as fotos, os contatos e o login de vinte outros sites vão junto. Tire alguns minutos para ver o que a sua conta realmente guarda.
+
+## Uma chave, muitas portas
+
+Sua <Term k="google-account" text="Conta do Google" /> é onde você faz login. Por trás dela estão Gmail, Drive, Fotos, YouTube, Google Play, Agenda e outros serviços.
+
+<Fig id="one-account" />
+
+Se o Google desativar a conta ou você não conseguir entrar, todos eles fecham juntos. Quando você exclui a conta, perde os e-mails, os arquivos, as agendas e as fotos que estão nela, e também os apps e filmes que você comprou com ela.
+
+## As portas que não são do Google
+
+Dois tipos de portas são fáceis de esquecer:
+
+- <strong>Sites com um botão “Fazer Login com o Google”.</strong> Neles, você não tem uma senha separada. Sem a Conta do Google, você não consegue usar esse botão.
+- <strong>Sites que conhecem você pelo seu endereço do Gmail.</strong> Quando você esquece uma senha lá, eles enviam o link de redefinição para o seu e-mail. Quem lê seus e-mails pode redefinir essas senhas.
+
+É por isso que a senha do seu e-mail importa mais do que quase qualquer outra senha que você tem.
+
+## Veja o que a sua conta guarda
+
+1. Acesse `myaccount.google.com` e selecione **Dados e privacidade**. Veja quais serviços do Google você usa.
+2. Acesse `myaccount.google.com/linkedapps`. Esses são os apps e sites de outras empresas que estão conectados à sua conta.
+3. Pesquise a palavra “senha” na sua caixa de entrada. Os remetentes que você vê são lugares onde o seu endereço do Gmail abre uma porta.
+
+<Callout type="ok">
+Uma lista maior do que você esperava. Anote as três coisas dela que mais fariam falta para você.
+</Callout>
+
+## Contas pessoais, de trabalho e de escola
+
+Este guia é sobre contas pessoais. Se o seu endereço vem de uma empresa ou de uma escola, uma pessoa responsável pela administração cuida dele. Essa pessoa pode conseguir abri-lo ou desativá-lo. Não guarde suas fotos particulares nem a sua única cópia de um documento lá.
+
+<Quiz
+  q="Alguém que quer roubar você consegue ler seu Gmail, mas não sabe a senha da sua loja online. A loja está segura?"
+  options={["Sim, porque as senhas são diferentes", "Não. Essa pessoa pode pedir uma nova senha para a loja, e o link vai para o seu e-mail"]}
+  answer={2}
+  why="Muitos sites confiam na sua caixa de entrada. É por isso que a caixa de entrada precisa da melhor fechadura."
+/>
+
+<Checkpoint id="guide-0" items={["Você consegue dizer três coisas que a sua conta abre, além do e-mail", "Você já olhou a lista de apps vinculados", "Você sabe se a sua conta é pessoal ou se pertence ao trabalho ou à escola"]} />

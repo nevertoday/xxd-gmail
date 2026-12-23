@@ -1,0 +1,60 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: phishing
+checked: "2026-12-22"
+for: qualquer pessoa que receba uma mensagem preocupante
+tldr: Não use o link da mensagem. Abra o site por conta própria e veja lá.
+description: Quatro coisas para conferir em um e-mail suspeito, um hábito que protege você mesmo quando você não repara nelas e o que fazer se você já clicou.
+---
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Uma mensagem falsa bem feita parece exatamente igual à verdadeira. Por isso, não dependa de encontrar erros de ortografia nem imagens ruins. Confie em um hábito que funciona mesmo quando a mensagem falsa é perfeita.
+
+## O hábito
+
+<mark>Nunca digite uma senha em uma página para onde uma mensagem levou você.</mark> Feche a mensagem. Digite o endereço do site por conta própria ou abra o app dele. Se houver um problema de verdade, você vai ver isso lá.
+
+Para uma mensagem que parece vir do Google, acesse `myaccount.google.com/notifications`. Os avisos de segurança verdadeiros estão listados nessa página.
+
+## Quatro coisas para observar
+
+<Fig id="fake-mail" />
+
+1. <strong>Quem enviou de verdade?</strong> Olhe o endereço completo, não só o nome.
+2. <strong>Ela apressa você?</strong> “Hoje”, “último aviso”, “sua conta será encerrada”.
+3. <strong>O que ela quer?</strong> Uma senha, um código, um número de cartão, um pagamento ou um download.
+4. <strong>Para onde o link vai?</strong> No computador, deixe o ponteiro em cima dele sem clicar. No celular, não tente. Use o hábito acima.
+
+Uma dessas coisas já é motivo para parar. Mas uma mensagem que passa pelas quatro ainda pode ser falsa.
+
+## A mensagem vem de alguém que você conhece
+
+Então a conta dessa pessoa pode estar em outras mãos. Se uma pessoa próxima precisar de repente de dinheiro ou de um código, ligue para ela no número que você já tem. Não responda à mensagem.
+
+## Denuncie a mensagem
+
+1. No Gmail pelo computador, abra a mensagem.
+2. Ao lado de Responder, clique nos três pontos.
+3. Clique em **Denunciar phishing**.
+
+O Google recebe uma cópia da mensagem e usa isso para proteger outras pessoas. Para propaganda comum que você nunca pediu, **Denunciar spam** já basta.
+
+## Se você já clicou
+
+- <strong>Você só olhou.</strong> Feche a página. Não baixe nem permita nada.
+- <strong>Você digitou sua senha.</strong> Troque a senha agora, no site verdadeiro. Depois, leia [Recuperar uma conta em que outra pessoa entrou](/pt/howto/hacked/).
+- <strong>Você informou um código ou tocou em Sim em uma solicitação.</strong> Alguém pode estar na sua conta agora mesmo. Primeiro, saia da conta nos dispositivos desconhecidos e depois troque a senha.
+- <strong>Você informou os dados do cartão.</strong> Ligue para o seu banco, no número impresso no cartão.
+
+Você não precisa ter vergonha. Essas mensagens são feitas por pessoas que fazem isso o dia inteiro.
+
+<Quiz
+  q="Um e-mail do “Google” diz que sua conta será encerrada hoje. O logotipo está certo e o texto está perfeito. O que você faz?"
+  options={["Clicar no botão, porque parece verdadeiro", "Responder e perguntar se é verdadeiro", "Fechar o e-mail e abrir myaccount.google.com por conta própria"]}
+  answer={3}
+  why="Qualquer pessoa pode copiar um logotipo. Se houver algo errado com sua conta, você também vai ver isso quando entrar lá por conta própria."
+/>
+
+<Checkpoint id="phishing" items={["Você consegue ver o endereço completo de quem enviou", "Você sabe onde o Google lista seus avisos de segurança verdadeiros", "Você abre os sites por conta própria em vez de usar links em mensagens"]} />

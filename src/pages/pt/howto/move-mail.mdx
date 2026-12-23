@@ -1,0 +1,81 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: move-mail
+checked: "2026-12-22"
+for: quem está mudando de outro serviço de e-mail ou de um endereço antigo do Gmail
+tldr: Importe as mensagens antigas uma vez, encaminhe as novas e depois mude seu endereço nos lugares importantes.
+description: Traga e-mails antigos e contatos para o Gmail, faça os novos e-mails chegarem até você e feche a caixa de e-mail antiga só quando nada depender dela.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+O erro é fechar a caixa de e-mail antiga assim que a nova começa a funcionar. Meses depois, você precisa de uma nova senha para algum site, e o link vai para um endereço que não existe mais. A mudança tem três partes, e fechar é a última.
+
+## 1. Traga as mensagens antigas
+
+Esta é uma cópia feita uma só vez. Ela não mantém as duas caixas de e-mail iguais depois.
+
+1. Na caixa de e-mail antiga, procure o acesso POP nas configurações e ative essa opção. Se não encontrar, pergunte ao seu provedor.
+2. Abra o novo Gmail em um computador.
+3. Clique em **Configurações** e depois em **Ver todas as configurações**.
+4. Abra **Contas e importação**.
+5. Clique em **Importar mensagens e contatos** e siga os passos.
+6. Clique em **Iniciar importação**.
+
+Dois limites: pastas e marcadores não vêm junto, e uma conta do Outlook não pode ser adicionada ao Gmail na web. Para o Outlook, adicione a conta no app do Gmail no seu celular.
+
+<Callout type="ok">
+As mensagens antigas aparecem na nova caixa de entrada. Com uma caixa de e-mail grande, isso demora um pouco.
+</Callout>
+
+Se a caixa de e-mail antiga também for uma conta do Gmail, você pode fazer uma cópia extra com o Google Takeout. Veja [Faça uma cópia de segurança e planeje o futuro](/pt/guide/6-backup/).
+
+## 2. Faça as novas mensagens chegarem até você
+
+Configure o encaminhamento na caixa de e-mail <strong>antiga</strong>. Na maioria dos serviços, isso fica nas configurações, em “Encaminhamento”. Se a antiga for do Gmail:
+
+1. Abra o Gmail antigo em um computador. Clique em **Configurações** e depois em **Ver todas as configurações**.
+2. Abra **Encaminhamento e POP/IMAP**.
+3. Clique em **Adicionar um endereço de encaminhamento** e digite o novo endereço.
+4. Abra a mensagem que chegar na nova caixa de e-mail e clique no link que está nela.
+5. Volte para as configurações. Selecione **Encaminhar uma cópia dos e-mails recebidos para** e mantenha a cópia do Gmail na caixa de entrada.
+6. Clique em **Salvar alterações**.
+
+O spam não é encaminhado. Dê uma olhada na pasta Spam da caixa de e-mail antiga de vez em quando.
+
+<Callout type="warn">
+Pode ser que você leia que o Gmail na web consegue buscar e-mails de outra caixa de e-mail sozinho. Isso acaba em janeiro de 2027. Veja [Continuar lendo outra caixa de e-mail depois de janeiro de 2027](/pt/howto/other-inbox/).
+</Callout>
+
+## 3. Avise os lugares importantes
+
+Comece pelos que podem deixar você sem acesso ou custar dinheiro: banco, órgão de impostos, seguradora, consultório médico, empresa de telefonia, lojas online com seu cartão. Depois, os amigos. Depois, todo o resto, sempre que chegar uma mensagem no endereço antigo.
+
+## 4. Espere antes de fechar
+
+Mantenha a caixa de e-mail antiga por um ano. Nesse período, tudo o que chega uma vez por ano já terá chegado. O que ainda chegar no endereço antigo mostra o que você esqueceu.
+
+## Perguntas que as pessoas fazem
+
+<Q q="Posso responder usando meu endereço antigo no novo Gmail?">
+
+Sim. O Google confirmou em dezembro de 2026 que a opção “Enviar e-mail como” continua disponível, também para endereços que não são do Gmail. Você encontra isso em **Configurações**, em **Contas e importação**.
+
+</Q>
+
+<Q q="E os meus contatos?">
+
+A importação também pode trazer seus contatos. Em outra Conta do Google, abra o Contatos do Google em um computador, selecione os contatos e clique em **Exportar**. Depois, importe o arquivo na nova conta.
+
+</Q>
+
+<Quiz
+  q="A importação terminou. As mensagens que chegarem ao endereço antigo amanhã também vêm para o Gmail?"
+  options={["Sim, a importação continua funcionando para sempre", "Só se você configurar o encaminhamento"]}
+  answer={2}
+  why="A importação é uma cópia feita uma só vez. Depois disso, o Google só mantém a importação funcionando por pouco tempo. O encaminhamento é o que faz os novos e-mails chegarem até você."
+/>
+
+<Checkpoint id="move-mail" items={["As mensagens antigas estão na nova caixa de e-mail", "Uma mensagem de teste para o endereço antigo chega na nova caixa de e-mail", "Seu banco tem o novo endereço", "A caixa de e-mail antiga ainda está aberta"]} />

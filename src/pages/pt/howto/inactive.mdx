@@ -1,0 +1,76 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: inactive
+checked: "2026-12-22"
+for: qualquer pessoa com uma segunda conta, ou uma conta antiga
+tldr: Entre na conta e faça algo pelo menos uma vez a cada dois anos. Uma vez por ano é mais fácil de lembrar.
+description: O que o Google considera como uso de uma conta, quando uma conta sem uso pode ser excluída e como mantê-la com um lembrete por ano.
+---
+import Callout from "@/components/Callout.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+A conta com as fotos de dez anos atrás costuma ser a que ninguém abre. O Google pode excluir uma conta pessoal, e tudo o que está nela, quando ela não é usada por dois anos.
+
+## O que conta como uso da conta
+
+Você precisa estar com a sessão aberta nessa conta. Depois, qualquer uma destas ações já basta:
+
+- ler ou enviar um e-mail
+- usar o Google Drive
+- assistir a um vídeo no YouTube
+- compartilhar uma foto
+- baixar um app
+- pesquisar no Google
+- usar “Fazer Login com o Google” em outro site
+
+Isso vale para a conta, não para o celular. Se você tiver três contas em um celular, use cada uma delas.
+
+## Mantenha a conta usando um lembrete
+
+1. Faça login na conta antiga hoje. Se não conseguir, veja [Voltar à conta depois de esquecer a senha](/pt/howto/forgot-password/).
+2. Abra um e-mail. Isso já basta por enquanto.
+3. Confira se o <strong>e-mail de recuperação</strong> é um endereço que você realmente lê. O Google envia os avisos para a própria conta e para esse endereço.
+4. Coloque uma data anual na sua agenda: “Abrir a conta antiga”.
+
+<Callout type="ok">
+Você está com a sessão aberta na conta antiga, e sua agenda vai lembrar você no ano que vem.
+</Callout>
+
+## Exceções do Google
+
+Algumas contas contam como ativas mesmo sem isso. Por exemplo, uma conta com uma assinatura ativa do Google, com saldo em um vale-presente ou que foi usada para comprar um livro ou um filme. Uma conta que gerencia a conta de uma criança com o Family Link também conta.
+
+Não conte com uma exceção se o conteúdo for importante para você. Fazer login uma vez por ano é mais seguro.
+
+## Melhor do que manter a conta
+
+Se você só quer as fotos e os e-mails, tire tudo de lá. O guia [Faça uma cópia de segurança e planeje o futuro](/pt/guide/6-backup/) mostra como baixar tudo. Depois disso, não importa mais o que aconteça com a conta antiga.
+
+<Callout type="warn">
+Uma conta cheia tem uma regra própria. Se você ficar acima do limite de armazenamento por dois anos, o Google pode excluir conteúdo, mesmo que você faça login todos os dias. Veja [Liberar espaço quando o armazenamento estiver cheio](/pt/howto/storage-full/).
+</Callout>
+
+## Perguntas que as pessoas fazem
+
+<Q q="Isso vale para uma conta de trabalho ou escola?">
+
+Não. Essa regra é para contas pessoais. Para as outras, pergunte a quem administra essas contas o que acontece com contas que não são usadas.
+
+</Q>
+
+<Q q="Minha conta foi excluída. Consigo recuperá-la?">
+
+Talvez, se não faz muito tempo. Tente logo a página de recuperação do Google. Depois de algum tempo, não é mais possível.
+
+</Q>
+
+<Quiz
+  q="Seu celular tem duas Contas do Google. Você lê e-mails em uma delas todos os dias. A outra está segura?"
+  options={["Sim, elas estão no mesmo celular", "Não. Cada conta precisa ser usada"]}
+  answer={2}
+  why="O Google olha para a conta, não para o dispositivo. Mude para a outra de vez em quando e abra um e-mail lá."
+/>
+
+<Checkpoint id="inactive" items={["Você fez login em todas as contas que quer manter", "Cada uma tem um e-mail de recuperação que você lê", "Você tem um lembrete anual"]} />

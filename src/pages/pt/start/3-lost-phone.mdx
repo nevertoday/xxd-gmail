@@ -1,0 +1,96 @@
+---
+layout: "@/layouts/Lesson.astro"
+lesson: 3
+checked: "2026-12-22"
+tldr: Coloque seu celular em uma gaveta, faça login em um computador com um código de backup e escreva uma lista curta para o dia em que acontecer de verdade.
+description: "Lição 3: um exercício seguro. Faça login na sua Conta do Google sem o celular, antes de um dia precisar."
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Fig from "@/components/Fig.astro";
+import Copy from "@/components/Copy.astro";
+import Q from "@/components/Q.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+As pessoas descobrem que estão sem seus códigos no dia em que precisam deles. Você vai descobrir hoje, em casa, enquanto ainda está com a sessão aberta.
+
+<Fig id="drill" />
+
+Você precisa de um computador, da sua senha e da folha de <Term k="backup-codes" text="códigos de backup" /> da [lição 2](/pt/start/2-lock-it/).
+
+<Callout type="warn">
+Mantenha a janela normal do seu navegador com a sessão aberta durante todo o exercício. Não remova nenhum dispositivo, número ou método. Se algo der errado, você ainda tem uma porta aberta.
+</Callout>
+
+## Parte um: fazer login sem o celular
+
+1. Coloque seu celular em uma gaveta. Você não pode usar o aparelho até terminar.
+2. No computador, abra uma janela anônima. Os navegadores chamam isso de navegação anônima, InPrivate ou navegação privativa.
+3. Acesse `accounts.google.com` e digite seu endereço de e-mail.
+4. Digite sua senha. Se pedir uma chave de acesso primeiro, selecione **Tentar de outro jeito** e procure a opção de senha.
+5. Quando pedir a segunda etapa, selecione **Tentar de outro jeito**.
+6. Selecione **Digite um dos seus códigos alternativos de oito dígitos** e digite um código da sua folha.
+
+<Callout type="ok">
+Você entrou na conta, e seu celular nem saiu da gaveta.
+</Callout>
+
+Risque o código que você usou. Ele não vai funcionar de novo. Depois, feche a janela anônima.
+
+## Parte dois: ver o que você desconectaria
+
+Na sua janela normal:
+
+1. Acesse `myaccount.google.com` e selecione **Segurança e login**.
+2. Em **Seus dispositivos**, selecione **Gerenciar todos os dispositivos**.
+3. Encontre seu celular na lista e abra o item. Procure por **Sair**. <strong>Não selecione essa opção hoje.</strong>
+
+Essa é a primeira coisa a fazer quando se perde o celular de verdade. Agora você sabe onde essa opção fica.
+
+## Parte três: escrever a lista
+
+Copie isto, troque as palavras marcadas e guarde junto com os seus códigos de backup. Não escreva sua senha na mesma folha.
+
+<Copy id="lost-phone-list" code={`Se meu celular sumir:
+1. Fazer login no [[computador de casa]] com um código de backup.
+2. Acessar google.com/devices e sair da conta no celular perdido.
+3. Mudar minha senha do Google.
+4. Remover a chave de acesso que estava no celular.
+5. Pedir para [[minha empresa de telefonia]] bloquear o chip e passar meu número para um novo.
+6. Ligar para [[meu banco]] se eu usava o celular para pagar.`} />
+
+## Quando esse dia chegar de verdade
+
+Siga a lista nessa ordem. A versão completa está em [Fazer login quando você perde o celular](/pt/howto/lost-2sv-phone/).
+
+Se você não tiver nenhum código, nenhum segundo dispositivo e nenhuma chave de acesso, só resta a página de recuperação do próprio Google. Isso pode levar dias, e ninguém pode prometer que vai funcionar. Nenhum serviço pago consegue fazer isso por você. O Google diz que não trabalha com nenhuma empresa que ofereça isso.
+
+<Quiz
+  q="Você usou um código de backup hoje. O que você deveria fazer com os outros nove?"
+  options={["Guardar a folha. Os outros códigos ainda funcionam", "Jogar fora. Um uso cancela a folha inteira", "Tirar uma foto dela com o celular, caso o papel se perca"]}
+  answer={1}
+  why="Só o código que você usou é gasto. A folha inteira só para de funcionar quando você cria um novo conjunto. Uma foto no celular não ajuda quando o que você perdeu foi o celular."
+/>
+
+## Se você travar
+
+<Q q="Em nenhum momento pediu a segunda etapa.">
+
+Você provavelmente fez login com uma chave de acesso, o que já conta como as duas etapas, ou este computador foi marcado como confiável. Tente de novo em uma nova janela anônima e selecione **Tentar de outro jeito** quando oferecer a chave de acesso.
+
+</Q>
+
+<Q q="A opção de códigos de backup não aparece.">
+
+Confira na sua janela normal se a verificação em duas etapas está ativada e se você criou os códigos. Um método que você acabou de adicionar pode precisar de até 7 dias. Espere uma semana e faça o exercício novamente.
+
+</Q>
+
+<Q q="O código é recusado.">
+
+Cada código funciona uma vez, e um novo conjunto cancela o antigo. Confira se você está com a folha mais recente. Se não tiver certeza, crie um novo conjunto agora, enquanto está com a sessão aberta.
+
+</Q>
+
+<Checkpoint id="lesson-3" items={["Você fez login uma vez sem tocar no celular", "Você riscou o código que usou", "Você sabe onde sair da conta em um celular perdido", "Sua lista está no papel, junto com seus códigos"]} />

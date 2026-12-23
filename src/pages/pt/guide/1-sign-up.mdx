@@ -1,0 +1,71 @@
+---
+layout: "@/layouts/Guide.astro"
+step: 1
+checked: "2026-12-22"
+tldr: Informe seus dados reais, escolha o endereço com cuidado e use um número de telefone que você ainda terá no ano que vem.
+description: Para que serve cada pergunta do formulário para criar uma conta no Google, o que o Google diz sobre números de telefone e como manter a nova conta.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Quiz from "@/components/Quiz.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Um formulário para criar uma conta parece algo que você quer terminar logo. Mas os dados que você informa hoje são os que o Google pode pedir no dia em que você ficar sem acesso à conta. Uma data de nascimento inventada é fácil de digitar e difícil de lembrar.
+
+Se você nunca criou uma conta, comece por [Crie sua própria conta](/pt/start/1-your-account/). Esta página explica os motivos por trás do formulário.
+
+<Fig id="signup" />
+
+## Qual tipo de conta escolher
+
+- **Para uso pessoal**: para você. Este guia é sobre este tipo.
+- **Para uma criança**: o pai ou a mãe cria e gerencia a conta.
+- **Para trabalho ou negócios**: o Google indica um produto pago, o Google Workspace, que pode atender melhor a uma empresa.
+
+Cada país tem uma idade mínima para gerenciar a própria conta. Veja a [lista do Google](https://support.google.com/accounts/answer/1350409).
+
+## O endereço de e-mail
+
+Seu endereço vai aparecer em formulários por anos. O Google define alguns limites:
+
+- 6 a 30 caracteres, com letras, números e pontos
+- sem traços, sublinhados ou sinais de mais
+- sem dois pontos seguidos e sem ponto no começo ou no fim
+
+Se o nome que você quer já estiver em uso, não espere por ele. O Google não libera um nome que alguém usou e apagou.
+
+Pode ser que você consiga mudar o endereço depois, mas nem toda conta pode fazer isso. Leia [Mudar seu endereço @gmail.com](/pt/howto/change-address/). É melhor escolher bem agora.
+
+## O número de telefone
+
+As páginas de ajuda do Google dizem duas coisas que parecem se contradizer. As duas são verdade:
+
+- No formulário para criar uma conta, adicionar um número de telefone é descrito como opcional.
+- Às vezes, o Google exige uma verificação por telefone antes que você possa criar uma conta ou fazer login. Ele diz que isso serve para barrar quem envia spam e confirmar que você é uma pessoa real.
+
+Então o formulário pode deixar você pular essa parte, ou pode não deixar. Essa decisão é do Google, não sua.
+
+Se o Google pedir, ele envia um código por SMS ou por ligação. Sua empresa de telefonia pode cobrar por isso como uma mensagem ou ligação normal. Em alguns casos, em vez disso, você escaneia um código QR com o celular.
+
+<Callout type="no">
+Não use sites que emprestam um número de telefone para um código. Outra pessoa fica com esse número depois de você. Se o Google enviar um código para esse número de novo algum dia, quem recebe é essa pessoa, não você.
+</Callout>
+
+Um número não pode ser usado em uma quantidade ilimitada de contas. O Google limita isso e não divulga essa quantidade. Se o seu for recusado, veja [O que fazer quando um número de telefone é recusado](/pt/howto/phone-verify-fails/).
+
+## Não finja estar em outro lugar
+
+Alguns guias dizem para você esconder sua localização ou informar um endereço de outro país para que a criação da conta seja mais tranquila. Isso gera problemas depois. Quando você fica sem acesso à conta, o Google orienta você a tentar de um lugar onde costuma fazer login. Se a sua conta só tiver visto um lugar inventado, você não consegue ir até lá.
+
+## Logo depois de criar a conta
+
+Uma conta só com senha não está pronta. Faça o que está em [Proteja sua conta e adicione formas de voltar a ela](/pt/start/2-lock-it/) no mesmo dia. Algumas das proteções levam até uma semana para passar a valer.
+
+<Quiz
+  q="Qual número de telefone você deveria usar como telefone de recuperação?"
+  options={["Qualquer número que consiga receber um código hoje", "Seu próprio número de celular, que você usa todos os dias", "O número do lugar onde você trabalha, porque ele nunca muda"]}
+  answer={2}
+  why="Você vai precisar dele em um dia ruim, talvez daqui a anos. Ele tem que estar na sua mão nessa hora."
+/>
+
+<Checkpoint id="guide-1" items={["O nome e a data de nascimento na conta são dados que você ainda consegue informar daqui a cinco anos", "O número de telefone é seu mesmo", "Você sabe por que o Google pode pedir uma verificação por telefone"]} />

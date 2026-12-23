@@ -1,0 +1,62 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: alias
+checked: "2026-12-22"
+for: quem faz cadastro em lojas, boletins por e-mail e períodos de teste
+tldr: Adicione um sinal de mais e uma palavra antes do @. As mensagens chegam até você mesmo assim, e um filtro pode organizá-las.
+description: Use endereços com sinal de mais no Gmail para organizar os cadastros e ver de onde vêm as mensagens indesejadas, e saiba o que eles não conseguem fazer.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Quando você dá o mesmo endereço para cinquenta sites e começa a chegar propaganda, você não consegue saber qual deles passou o endereço adiante. Dê um endereço um pouco diferente para cada um, e a própria mensagem conta para você.
+
+## Como funciona
+
+O Gmail ignora um sinal de mais e tudo o que vem depois dele, até o @.
+
+<Fig id="alias-parts" />
+
+Se o seu endereço for `yourname@gmail.com`, as mensagens enviadas para `yourname+shop@gmail.com` e `yourname+shopping@gmail.com` também chegam até você. Você não precisa criar esses endereços. É só digitar um deles no formulário.
+
+## Organize as mensagens
+
+1. No Gmail em um computador, abra as opções de pesquisa na caixa de pesquisa.
+2. No campo **Para**, digite o endereço completo com o sinal de mais.
+3. Clique em **Criar filtro**.
+4. Escolha um <Term k="label" text="marcador" /> ou deixe as mensagens pularem a caixa de entrada. Depois, clique em **Criar filtro**.
+
+<Callout type="ok">
+Faça um pedido ou peça para receber um boletim por e-mail. A mensagem chega com o marcador já aplicado.
+</Callout>
+
+Se chegar propaganda de quem você não conhece em `yourname+shop@gmail.com`, você sabe de onde conseguiram esse endereço. Mais um filtro envia para a Lixeira tudo o que for para esse endereço.
+
+## O que um endereço com sinal de mais não consegue fazer
+
+- <strong>Ele não esconde você.</strong> Qualquer pessoa pode tirar a parte do sinal de mais e ver o seu endereço real.
+- <strong>Alguns sites recusam esse endereço.</strong> Os formulários deles não aceitam um sinal de mais.
+- <strong>Não é uma segunda conta.</strong> Tudo chega na mesma caixa de entrada, com a mesma senha.
+
+<Callout type="warn">
+Anote qual endereço você usou nos sites importantes. Quando você ligar para eles, vão pedir exatamente esse endereço. Para o seu banco, use o seu endereço normal.
+</Callout>
+
+## Perguntas que as pessoas fazem
+
+<Q q="Também posso usar pontos para isso?">
+
+Mensagens com pontos extras também chegam até você. Mas uma palavra como “loja” é muito mais fácil de reconhecer e filtrar.
+
+</Q>
+
+<Q q="Posso enviar e-mail de um endereço com sinal de mais?">
+
+O Gmail consegue enviar e-mails de outros endereços que são seus. Você adiciona esses endereços em **Configurações**, depois em **Ver todas as configurações**, depois em **Contas e importação**, na seção “Enviar e-mail como”.
+
+</Q>
+
+<Checkpoint id="alias" items={["Você usou um endereço com sinal de mais em um cadastro", "Um filtro coloca um marcador nessas mensagens", "Seu banco continua com o seu endereço normal"]} />

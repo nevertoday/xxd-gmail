@@ -1,0 +1,69 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: lost-2sv-phone
+checked: "2026-12-22"
+for: quem perdeu o celular, teve o aparelho roubado ou está com ele quebrado
+tldr: Entre na conta com um código de backup ou outro dispositivo, saia da conta no celular perdido e depois troque sua senha.
+description: O que fazer na primeira hora depois de perder o celular que você usa na verificação em duas etapas e como fazer login sem ele.
+---
+import Callout from "@/components/Callout.astro";
+import Term from "@/components/Term.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Um celular perdido traz dois problemas. Você não consegue acessar seus códigos, e outra pessoa pode estar com um dispositivo com a sessão aberta na sua conta. Resolva nessa ordem: primeiro entre na conta e depois corte o acesso do celular à conta.
+
+## 1. Entre na conta
+
+Acesse `accounts.google.com` em um computador ou dispositivo emprestado. Se não for seu, use uma janela anônima. Digite seu endereço de e-mail e sua senha. Quando o Google pedir a segunda etapa, selecione **Tentar de outro jeito** e use a primeira opção desta lista que você tiver:
+
+1. um dispositivo que ainda esteja com a sessão aberta, como um tablet ou seu computador de casa
+2. um <Term k="backup-codes" text="código de backup" />
+3. uma <Term k="passkey" text="chave de acesso" /> em outro dispositivo, ou uma chave de segurança física
+4. outro número de telefone que você adicionou antes à verificação em duas etapas
+5. um computador em que você já marcou **Não perguntar novamente neste computador**
+
+Não tem nenhuma dessas opções? Peça à sua empresa de telefonia um novo chip com o seu número antigo. Quando as mensagens de texto chegarem nele, você consegue receber os códigos de novo.
+
+Se isso também não funcionar, use a página de recuperação do Google. Os passos estão em [Voltar à conta depois de esquecer a senha](/pt/howto/forgot-password/). Com a verificação em duas etapas ativada, o Google pode precisar de vários dias para confirmar que é você.
+
+## 2. Corte o acesso do celular à conta
+
+Faça isso assim que entrar:
+
+1. Acesse `google.com/devices`.
+2. Selecione o celular perdido e depois **Sair**. Se ele aparecer várias vezes, saia da conta em cada item.
+3. Troque sua senha do Google.
+4. Em **Chaves de acesso e de segurança**, remova a chave de acesso que estava no celular.
+
+<Callout type="ok">
+O celular perdido não aparece mais com a sessão aberta.
+</Callout>
+
+## 3. Fora do Google
+
+- Peça à sua empresa de telefonia para bloquear o chip perdido.
+- Avise seu banco se você usava o celular para pagar.
+- Se o celular foi roubado, faça um boletim de ocorrência na polícia. Uma seguradora pode pedir o boletim.
+
+## 4. Prepare-se para a próxima vez
+
+- Crie um novo conjunto de códigos de backup. O conjunto antigo para de funcionar.
+- Configure as solicitações do Google e uma chave de acesso no novo celular.
+- Pratique uma vez: [Treine o que fazer se perder o celular](/pt/start/3-lost-phone/).
+
+## Perguntas que as pessoas fazem
+
+<Q q="A pessoa que está com meu celular consegue abrir minha conta?">
+
+Sim, se ela conseguir desbloquear o celular. É por isso que o bloqueio de tela é importante e por isso sair da conta no celular vem antes de tudo.
+
+</Q>
+
+<Q q="O celular está só quebrado, não foi roubado.">
+
+Então você não precisa ter pressa. Entre na conta de outra forma e configure o novo celular. Saia da conta no celular quebrado antes de entregar o aparelho para conserto ou reciclagem.
+
+</Q>
+
+<Checkpoint id="lost-2sv-phone" items={["Você conseguiu entrar sem o celular perdido", "O celular perdido está com a conta desconectada", "A senha é nova", "Você tem um novo conjunto de códigos de backup"]} />

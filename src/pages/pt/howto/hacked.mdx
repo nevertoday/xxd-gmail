@@ -1,0 +1,84 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: hacked
+checked: "2026-12-22"
+for: qualquer pessoa que veja e-mails, dispositivos ou alterações que não são dela
+tldr: Entre na conta, troque a senha, tire os dispositivos desconhecidos e depois confira todas as configurações que quem invadiu pode ter mudado.
+description: Passos para recuperar uma Conta do Google invadida, incluindo as configurações do Gmail que as pessoas esquecem de conferir.
+---
+import Callout from "@/components/Callout.astro";
+import Fig from "@/components/Fig.astro";
+import Q from "@/components/Q.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+
+Muita gente troca a senha e acha que acabou. Uma semana depois, ainda saem e-mails da conta, porque quem invadiu tinha configurado o encaminhamento. Uma senha nova é o primeiro passo, não o último.
+
+Estes são sinais para levar a sério:
+
+- um login ou um dispositivo que você não reconhece
+- amigos recebem e-mails estranhos seus
+- você para de receber e-mails, ou faltam mensagens
+- seu telefone de recuperação ou seu e-mail de recuperação foi alterado
+
+<Fig id="close-doors" />
+
+## 1. Entre na conta
+
+Se a sua senha ainda funcionar, faça login em `myaccount.google.com`. Se não funcionar, use a página de recuperação do Google. Como fazer isso direito está em [Voltar à conta depois de esquecer a senha](/pt/howto/forgot-password/). Aja rápido: se quem invadiu mudou seus dados de recuperação, o Google ainda pode enviar códigos para os antigos por 7 dias.
+
+## 2. Troque a senha
+
+Em **Segurança e login**, selecione **Senha**. Escolha uma que você nunca tenha usado. Depois, troque a senha em todos os sites em que você usou a mesma, começando pelo seu banco.
+
+## 3. Tire quem não deveria estar na conta
+
+1. Em **Seus dispositivos**, selecione **Gerenciar todos os dispositivos**. Saia de tudo o que você não reconhece.
+2. Em **Ocorrências de segurança recentes**, responda **Não fui eu** para cada ocorrência em que não foi você.
+3. Confira o telefone de recuperação, o e-mail de recuperação, os contatos de recuperação e as chaves de acesso. Remova o que não é seu.
+4. Remova os apps vinculados que você não reconhece. Veja [Remover apps que podem acessar sua conta](/pt/howto/third-party/).
+
+## 4. Confira as configurações do Gmail
+
+Esta é a parte que as pessoas esquecem. No Gmail em um computador, clique em **Configurações**, depois em **Ver todas as configurações** e olhe cada um destes itens:
+
+- <strong>Encaminhamento.</strong> Seus e-mails estão sendo enviados para um endereço que você não conhece?
+- <strong>Filtros e endereços bloqueados.</strong> Um filtro pode esconder ou excluir e-mails do seu banco.
+- <strong>Delegação.</strong> Outra pessoa recebeu acesso à sua caixa de e-mail?
+- <strong>Enviar e-mail como, e seu nome.</strong> Eles ainda são seus?
+- <strong>Resposta automática de férias.</strong> Há alguma resposta automática que você não escreveu?
+
+Olhe também em Enviados e na Lixeira. Eles podem mostrar o que a pessoa fez.
+
+<Callout type="ok">
+Cada endereço, dispositivo, app e regra na sua conta é algo que você colocou lá.
+</Callout>
+
+## 5. Feche a porta de vez
+
+Ative a verificação em duas etapas e imprima novos códigos de backup: [Proteja sua conta e adicione formas de voltar a ela](/pt/start/2-lock-it/).
+
+## 6. Pense além da conta
+
+- Avise seu banco se dados de cartão ou dados bancários estavam nos seus e-mails ou salvos na conta.
+- Avise seus contatos de que mensagens suas podem ter sido falsas.
+- Verifique se há algum programa malicioso no seu computador. Se ele continuar lá, também pode ler a senha nova.
+
+<Callout type="no">
+Não responda a alguém que escreva para você se oferecendo para “hackear a conta de volta”. Muitas vezes, isso é o segundo golpe.
+</Callout>
+
+## Perguntas que as pessoas fazem
+
+<Q q="Devo excluir a conta e começar de novo?">
+
+Agora não. Enquanto a conta existir, você consegue ver o que foi aberto, salvo ou pago. O Google sugere usar a verificação de segurança para conferir isso antes de excluir qualquer coisa.
+
+</Q>
+
+<Q q="Como entraram na conta?">
+
+Muitas vezes, por uma página falsa, uma senha que vazou em outro lugar ou um programa malicioso. Pode ser que você nunca descubra. Os passos acima são os mesmos.
+
+</Q>
+
+<Checkpoint id="hacked" items={["A senha é nova, aqui e em todo lugar onde você usava a antiga", "Não sobrou nenhum dispositivo, app, dado de recuperação ou chave de acesso que você não reconheça", "Encaminhamento, filtros e delegação foram conferidos", "A verificação em duas etapas está ativada"]} />

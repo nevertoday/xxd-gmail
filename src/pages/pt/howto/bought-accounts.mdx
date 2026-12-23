@@ -1,0 +1,57 @@
+---
+layout: "@/layouts/HowTo.astro"
+slug: bought-accounts
+checked: "2026-12-22"
+for: quem recebeu a oferta de uma conta pronta ou já usa uma
+tldr: Quem vendeu criou a conta, então pode pegá-la de volta. Crie sua própria conta e transfira o que importa.
+description: Por que Contas do Google compradas e emprestadas param de funcionar, o que está em risco e como passar para uma conta sua.
+---
+import Callout from "@/components/Callout.astro";
+import Checkpoint from "@/components/Checkpoint.astro";
+import Quiz from "@/components/Quiz.astro";
+
+Uma conta pronta custa pouco e funciona na hora. Então, alguns meses depois, ela pede um código que vai para um celular que você nunca viu. Seus e-mails, suas fotos e os apps pelos quais você pagou estão atrás dessa pergunta.
+
+## O que pode dar errado
+
+- <strong>Quem vendeu sabe as respostas.</strong> Essa pessoa sabe a primeira senha, a data de nascimento e talvez o telefone de recuperação. A página de recuperação do Google ajuda quem consegue responder. E essa é a pessoa que vendeu.
+- <strong>Pode ser uma conta roubada.</strong> A pessoa a quem a conta realmente pertence pode pedir ao Google para devolvê-la.
+- <strong>Pode ter sido feita por um programa.</strong> O Google diz para não usar programas para criar contas falsas. Ele encontra contas feitas para abuso e as desativa.
+- <strong>A conta pode ter um passado.</strong> Se alguém enviou spam com ela, você herda o problema.
+
+O Google também diz que você não deveria usar a conta de outra pessoa, a menos que essa pessoa tenha permitido isso claramente. E você não pode vender nenhuma parte dos serviços dele.
+
+Trocar a senha e o número de telefone deixa a conta mais segura, mas não a torna sua. Você ainda não consegue saber quem mais tem dados de recuperação antigos ou como a conta foi criada.
+
+## Você já usa uma
+
+Não entre em pânico e não espere. Faça a mudança enquanto ela ainda funciona:
+
+1. Crie sua própria conta: [Crie sua própria conta](/pt/start/1-your-account/).
+2. Proteja a conta: [Proteja sua conta e adicione formas de voltar a ela](/pt/start/2-lock-it/).
+3. Troque seu endereço de e-mail no banco e em todos os sites importantes pelo novo.
+4. Copie o que é seu. A página [Faça uma cópia de segurança e planeje o futuro](/pt/guide/6-backup/) mostra como baixar esses dados.
+5. Pare de usar a conta antiga. Remova seu cartão e seus dados pessoais dela.
+
+Apps e filmes pagos com a conta antiga ficam nessa conta. Compare isso com o preço de perder tudo em um dia que você não escolheu.
+
+<Callout type="warn">
+Nunca use uma conta comprada para o seu banco, seus impostos, seu trabalho ou a única cópia das suas fotos.
+</Callout>
+
+## Se você queria uma conta porque a criação falhou
+
+Então o problema real é a criação da conta. Leia [O que fazer quando um número de telefone é recusado](/pt/howto/phone-verify-fails/). Leva mais tempo do que comprar, mas você faz isso só uma vez.
+
+<Quiz
+  q="Você comprou uma conta e trocou a senha, o telefone e o e-mail dela. Agora ela é sua?"
+  options={["Sim, todos os dados são meus", "Não. Outra pessoa criou a conta e conhece o histórico dela"]}
+  answer={2}
+  why="A recuperação leva em conta mais do que os dados atuais. Você não consegue verificar quem criou a conta ou o que foi feito com ela."
+/>
+
+<Callout type="ok">
+Seus sites importantes têm um endereço que você criou por conta própria, e não ficou nada seu na conta comprada.
+</Callout>
+
+<Checkpoint id="bought-accounts" items={["Seu banco e seus sites importantes usam um endereço que você criou por conta própria", "Seus próprios dados foram copiados da conta comprada", "Seu cartão foi removido dela"]} />
