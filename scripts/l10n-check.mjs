@@ -16,7 +16,7 @@ import { L10N_DIR } from "../src/l10n/load.js";
 import { templates, pageUnits, shells, PAGE_DIRS } from "./l10n-units.mjs";
 import { scan, sig, components, frontmatter } from "./l10n-mdx.mjs";
 
-const HAN_RUN = /[㐀-鿿豈-﫿]+/g, KANA = /[぀-ヿ]/;
+const HAN_RUN = /[\u3400-\u9fff\uf900-\ufaff]+/g, KANA = /[぀-ヿ]/;
 const SIMP = /[这们个为时过说还对开关设见现间问题边从进远选连运长门发东车书习买话语请读写觉观让认记许论识译该详试误课调谁资输转软较达适递钟钱错键锁队阶际难顶项顺须预领频颜风飞验应带帮库广异张强录归总惯户护报择损换据无旧显术机权条来极构标样档检历测浏满灯灵热爱状独环电监盘码确离种积稳笔简类纪约级线组细终经结给统继续维编网联脑节获虽补装规视览计订讨访证评词贴费]/g;
 const TRAD = /[這們個為時過說還對開關設見現間問題邊從進遠選連運長門發東車書習買話語請讀寫覺觀讓認記許論識譯該詳試誤課調誰資輸轉軟較達適遞鐘錢錯鍵鎖隊階際難頂項順須預領頻顏風飛驗應帶幫庫廣異張強錄歸總慣戶護報擇損換據無舊顯術機權條來極構標樣檔檢歷測瀏滿燈靈熱愛狀獨環電監盤碼確離種積穩筆簡類紀約級線組細終經結給統繼續維編網聯腦節獲雖補裝規視覽計訂討訪證評詞貼費]/g;
 const flat = (s, n = 46) => { const t = String(s).replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n) + "…" : t; };

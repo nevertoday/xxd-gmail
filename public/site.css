@@ -122,6 +122,9 @@
   .home h1 { margin: 0; font: var(--weight-strong) var(--text-xxl) / 1.3 var(--font-title); text-wrap: balance; }
   .home__lead { margin: var(--space-3) 0 0; color: var(--muted); font-size: var(--text-md); line-height: 28px; }
   .home__cta { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-5); }
+  /* 按钮上会带课名（「接着上次：…」），窄屏放不下就换行，不截断 */
+  .home__cta .xxd-btn { height: auto; min-height: 40px; max-width: 100%; padding-block: var(--space-2); white-space: normal; text-align: start; }
+  .home__cta .xxd-btn > span { overflow: visible; white-space: normal; }
   .home section { margin-top: var(--space-8); }
   .home h2 { margin: 0 0 var(--space-3); font: var(--weight-strong) var(--text-lg) / 1.4 var(--font-title); }
   .home h2 + p { margin: -6px 0 var(--space-4); color: var(--muted); font-size: var(--text-sm); line-height: 20px; }
