@@ -166,6 +166,7 @@ The words Google itself uses in this language. Use them in ordinary sentences to
 | session | сеанс | accounts/3067630, mail/8154 |
 | Security Checkup | Проверку безопасности | mail/1366858, policies.google.com/terms |
 | Inactive Account Manager | На всякий случай | accounts/3036546, accounts/troubleshooter/6357590 |
+| Google Takeout | Google Архиватор | accounts/3024190 |
 | Advanced Protection Program | Дополнительной защиты | accounts/3024190, accounts/46526 |
 | sign in | войти | accounts/7026266, accounts/12849458 |
 

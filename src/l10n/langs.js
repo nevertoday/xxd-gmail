@@ -16,7 +16,7 @@ export const ALL_LANGS = [
   { code: "fr", name: "Français", html: "fr", live: true },
   { code: "es", name: "Español", html: "es", live: true },
   { code: "pt", name: "Português", html: "pt-BR", live: true },
-  { code: "ru", name: "Русский", html: "ru", live: false },
+  { code: "ru", name: "Русский", html: "ru", live: true },
 ];
 const PREVIEW = new Set((globalThis.process?.env?.L10N_FULL || "").split(",").map((x) => x.trim()).filter(Boolean));
 /** 网站现在有的语言 */
